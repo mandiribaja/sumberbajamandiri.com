@@ -1,6 +1,7 @@
 ---
 title: "Jual Baja CNP di Duren Tiga Jakarta"
 date: "2024-07-21"
+lastmod: "2026-11-28"
 categories: "cnp-unp"
 toc: true
 draft: false
@@ -9,35 +10,21 @@ description: "Jual Baja CNP di Duren Tiga Jakarta – Selamat datang di Sumber B
 meta_title: "Jual Baja CNP di Duren Tiga Jakarta | Sumber Baja Mandiri"
 focus_keyphrase: "jual baja cnp di duren tiga jakarta"
 ---
+**Jual Baja CNP di Duren Tiga Jakarta** – Kami, Sumber Baja Mandiri, adalah penyedia solusi material konstruksi terpercaya di Duren Tiga Jakarta. Dengan pengalaman bertahun-tahun, kami berkomitmen menyediakan besi dan baja berkualitas tinggi untuk beragam kebutuhan proyek Anda. Kebutuhan konstruksi Anda? Percayakan kepada kami.
 
-**Jual Baja CNP di Duren Tiga Jakarta** – Selamat datang di Sumber Baja Mandiri Kami yaitu pemasok bahan besi terbaik dengan harga terjangkau. Tim kami sangat senang dapat memperkenalkan barang kami kepada Anda dan siap membantu dalam memenuhi kebutuhan material besi Anda.
-
-Perusahaan kami memahami bahwa sebagai konsumen yang cerdas, Anda biasanya mencari bahan besi yang handal dan dapat diandalkan dengan harga yang terjangkau. Oleh karena itu kami hadir untuk memberikan alternatif terbaik untuk permintaan bahan besi Anda. Dari tulangan beton, rebar (baja tulangan)ulir, besi polos, besi hollow, besi baja, tabung besi, hingga besi siku, tim kami menyediakan semua jenis material besi yang Anda butuhkan untuk proyek konstruksi Anda.
+Kami memahami betul kebutuhan Anda akan material yang kuat, tahan lama, dan sesuai anggaran. Itulah mengapa kami menyediakan rangkaian lengkap produk besi, mulai dari besi beton, wiremesh, hingga baja profil. Tim kami selalu siap membantu Anda menemukan solusi terbaik untuk setiap tahap pembangunan.
 
 ![Jual Baja CNP di Duren Tiga Jakarta](/images/cnp-unp/besi-inp-cnp-unp-12.png)
 
-## Beberapa jenis besi yang kami jual di Duren Tiga Jakarta
+## Ragam Pilihan Besi Konstruksi di Duren Tiga Jakarta
 
-Di bawah ini adalah beberapa jenis besi yang bisa Anda dapatkan dengan stok yang melimpah yang memadai dari beberapa merek beton. Cocok sekali untuk membantu proyek konstruksi bangunan para konsumen dan ini deskripsi spesifikasi secara lengkapnya.
+Berikut adalah berbagai jenis besi yang tersedia di *stock* kami, siap memenuhi kebutuhan konstruksi Anda di Duren Tiga Jakarta dan sekitarnya. Kami menyediakan produk dari berbagai merek ternama dengan spesifikasi lengkap.
 
 ![Jual Baja CNP di Duren Tiga Jakarta](/images/polos-ulir/besi-polos-ulir-12.png)
 
-### Besi Beton Polos
+### Besi Beton Polos: Fondasi Kuat untuk Masa Depan
 
-Besi beton polos adalah jenis besi beton yang enggak memiliki penguatan atau reinforcement pada permukaannya. Berikut ini adalah ukuran dan detail besi beton polos yang ada:
-
-| Diameter (mm) | Berat (kg/m) | Panjang (m) |
-| --- | --- | --- |
-| 6 | 0.222 | 6 – 12 |
-| 8 | 0.395 | 6 – 12 |
-| 10 | 0.617 | 6 – 12 |
-| 12 | 0.888 | 6 – 12 |
-| 16 | 1.58 | 6 – 12 |
-| 20 | 2.47 | 6 – 12 |
-
-### Besi Beton Ulir
-
-Material beton ulir adalah varian besi beton yang memiliki penguatan pada permukaannya. Tulangan ini berbentuk spiral, sehingga menguatkan konstruksi beton. Berikut ini adalah ukuran dan keterangan besi beton ulir yang dapat diperoleh:
+Besi beton polos, tanpa tekstur ulir pada permukaannya, merupakan pilihan populer untuk berbagai aplikasi konstruksi. Berikut detail ukuran yang tersedia:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -48,13 +35,26 @@ Material beton ulir adalah varian besi beton yang memiliki penguatan pada permuk
 | 16 | 1.58 | 6 – 12 |
 | 20 | 2.47 | 6 – 12 |
 
-Harap dicatat dimensi dan keterangan besi beton polos dan ulir dapat berubah-ubah sesuai pada keperluan konstruksi pengerjaan Anda. Silakan hubungi tim kami di telp atau email yang tersedia di situs kami untuk detail informasi mengenai produk kami atau untuk konsultasi mengenai permintaan konstruksi Anda.
+### Besi Beton Ulir: Kekuatan dan Keandalan Konstruksi
 
-### Besi Wiremesh
+Besi beton ulir, dengan permukaannya yang memiliki spiral, menawarkan kekuatan tarik yang lebih besar dan ikatan yang lebih baik dengan beton. Berikut spesifikasi lengkap besi beton ulir:
+
+| Diameter (mm) | Berat (kg/m) | Panjang (m) |
+| --- | --- | --- |
+| 6 | 0.222 | 6 – 12 |
+| 8 | 0.395 | 6 – 12 |
+| 10 | 0.617 | 6 – 12 |
+| 12 | 0.888 | 6 – 12 |
+| 16 | 1.58 | 6 – 12 |
+| 20 | 2.47 | 6 – 12 |
+
+Penting untuk diingat bahwa dimensi dan spesifikasi besi beton polos dan ulir dapat disesuaikan dengan kebutuhan spesifik proyek Anda. Jangan ragu untuk menghubungi tim kami melalui telepon atau email yang tertera di situs web kami untuk informasi detail atau konsultasi.
+
+### Wiremesh: Penguat Beton yang Efisien
 
 ![Jual Baja CNP di Duren Tiga Jakarta](/images/wiremesh/wiremesh-ulir-9.png)
 
-Material baja wiremesh adalah jenis besi berbentuk lembaran dengan susunan kawat baja yang dihubungkan dengan cara disusun dan dilas membentuk jaring-jaring. Wiremesh sering digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut adalah dimensi dan detail besi wiremesh yang tersedia:
+Wiremesh, atau jaring kawat baja, adalah material baja yang dibentuk dengan menyusun dan mengelas kawat-kawat baja. Material ini ideal untuk memperkuat struktur beton seperti lantai, kolom, dan dinding. Detail ukuran wiremesh yang kami sediakan adalah sebagai berikut: 
 
 | Ukuran (mm) | Berat (kg/m2) | Panjang (m) | Lebar (m) |
 | --- | --- | --- | --- |
@@ -65,48 +65,48 @@ Material baja wiremesh adalah jenis besi berbentuk lembaran dengan susunan kawat
 | 10 x 10 | 16.67 | 2.4 – 5.4 | 1.2 – 2.4 |
 | 12 x 12 | 23.53 | 2.4 – 5.4 | 1.2 – 2.4 |
 
-Harap dicatat bahwa ukuran dan spesifikasi besi wiremesh dapat bervariasi tergantung pada tuntutan proyek konstruksi Anda. Silakan hubungi tim kami di nomor telepon atau email yang tersedia di halaman web kami untuk detail mengenai produk kami atau untuk diskusi mengenai tuntutan konstruksi Anda.
+Perlu diperhatikan bahwa ukuran dan spesifikasi wiremesh dapat bervariasi tergantung pada kebutuhan proyek Anda. Untuk informasi lebih lanjut dan konsultasi, silakan hubungi tim kami melalui nomor telepon atau email yang tersedia di situs web kami.
 
-#### Dimensi Material besi Wiremesh untuk Cor Dak Lantai
+#### Aplikasi Wiremesh untuk Cor Dak Lantai
 
-Material besi wiremesh biasanya digunakan sebagai penguat pada konstruksi beton seperti pelat lantai, kolom, dan dinding. Untuk cor dak lantai, ukuran besi wiremesh yang cocok tergantung pada muatan yang akan ditopang oleh lantai tersebut. Di bawah ini adalah beberapa ukuran besi wiremesh yang cocok untuk cor dak lantai:
+Penggunaan wiremesh pada cor dak lantai sangat penting untuk meningkatkan kekuatan dan daya tahan lantai. Berikut beberapa ukuran wiremesh yang umum digunakan:
 
-- Ukuran 5 x 5 dengan tebal besi 6 mm
-- Ukuran 6 x 6 dengan tebal besi 6 – 7 mm
-- Ukuran 7 x 7 dengan tebal besi 7 – 8 mm
-- Ukuran 8 x 8 dengan tebal besi 8 – 9 mm
+- Ukuran 5 x 5 mm dengan tebal besi 6 mm
+- Ukuran 6 x 6 mm dengan tebal besi 6 – 7 mm
+- Ukuran 7 x 7 mm dengan tebal besi 7 – 8 mm
+- Ukuran 8 x 8 mm dengan tebal besi 8 – 9 mm
 
-Harap dicatat bahwa dimensi besi wiremesh yang sesuai untuk cor dak lantai dapat berbeda bergantung pada muatan yang dibebankan dan persyaratan proyek konstruksi Anda. Silakan hubungi tim kami di nomor telepon atau surel yang tersedia di website kami untuk keteranga tambahan tentang produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Pemilihan ukuran yang tepat bergantung pada beban yang akan ditopang oleh lantai. Konsultasikan dengan tim kami di nomor telepon atau email yang tersedia di situs web kami untuk mendapatkan rekomendasi yang paling sesuai dengan kebutuhan proyek Anda.
 
-#### Dimensi Besi Wiremesh pada Pagar
+#### Pemanfaatan Wiremesh pada Konstruksi Pagar
 
-Material besi wiremesh dapat digunakan sebagai komponen untuk membuat pagar. Ukuran besi wiremesh yang cocok untuk pagar bergantung pada fungsi dan persyaratan pagar tersebut. Berikut adalah beberapa dimensi besi wiremesh yang cocok untuk membuat pagar:
+Wiremesh juga menjadi pilihan ideal untuk pembuatan pagar yang kuat dan tahan lama. Berikut beberapa ukuran yang direkomendasikan:
 
-- Ukuran 5 x 5 dengan tebal besi 4 – 5 mm
-- Ukuran 6 x 6 dengan tebal besi 5 – 6 mm
-- Ukuran 7 x 7 dengan tebal besi 6 – 7 mm
-- Ukuran 8 x 8 dengan tebal besi 7 – 8 mm
+- Ukuran 5 x 5 mm dengan tebal besi 4 – 5 mm
+- Ukuran 6 x 6 mm dengan tebal besi 5 – 6 mm
+- Ukuran 7 x 7 mm dengan tebal besi 6 – 7 mm
+- Ukuran 8 x 8 mm dengan tebal besi 7 – 8 mm
 
-Harap dicatat bahwa dimensi besi wiremesh yang sesuai untuk pagar dapat bervariasi tergantung pada tujuan dan kebutuhan pagar Anda. Anda bisa hubungi tim kami di nomor telepon atau surel yang tersedia di situs web kami untuk informasi lebih lanjut mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Pilihan ukuran akan bergantung pada fungsi dan persyaratan pagar Anda. Jangan ragu untuk menghubungi tim kami di nomor telepon atau email yang tertera di situs web kami untuk mendapatkan informasi lebih lanjut.
 
-### Material besi Hollow
+### Baja Hollow: Solusi Ringan dan Kuat untuk Struktur Bangunan
 
 ![Jual Baja CNP di Duren Tiga Jakarta](/images/hollow/besi-hollow-11.png)
 
-Material besi besi hollow merupakan jenis besi kosong dengan bentuk penampang yang variatif, seperti persegi dan persegi panjang. Besi hollow sering digunakan sebagai bahan konstruksi untuk struktur bangunan seperti kolom, balok, dan rangka atap. Berikut adalah beberapa dimensi besi hollow yang umum digunakan:
+Baja hollow, dengan bentuk penampang yang berongga (persegi atau persegi panjang), menawarkan kombinasi ideal antara kekuatan dan ringan. Material ini sering digunakan sebagai elemen struktural pada bangunan seperti kolom, balok, dan rangka atap. Berikut adalah dimensi baja hollow yang tersedia:
 
-- Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Panjang Ukuran 30 x 60 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Panjang Ukuran 40 x 60 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Panjang Ukuran 50 x 100 mm dengan tebal 1.8 – 3.0 mm
-- Besi Hollow Persegi Ukuran 20 x 20 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Ukuran 25 x 25 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Ukuran 30 x 30 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
+- Baja Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
+- Baja Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
+- Baja Hollow Persegi Panjang Ukuran 30 x 60 mm dengan tebal 1.2 – 2.3 mm
+- Baja Hollow Persegi Panjang Ukuran 40 x 60 mm dengan tebal 1.2 – 2.3 mm
+- Baja Hollow Persegi Panjang Ukuran 50 x 100 mm dengan tebal 1.8 – 3.0 mm
+- Baja Hollow Persegi Ukuran 20 x 20 mm dengan tebal 1.2 – 2.3 mm
+- Baja Hollow Persegi Ukuran 25 x 25 mm dengan tebal 1.2 – 2.3 mm
+- Baja Hollow Persegi Ukuran 30 x 30 mm dengan tebal 1.2 – 2.3 mm
+- Baja Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
+- Baja Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
 
-Harap dicatat bahwa dimensi besi hollow dapat berbeda tergantung pada persyaratan proyek konstruksi Anda. Anda bisa kontak tim kami di nomor telepon atau surel yang tersedia di website kami untuk keteranga tambahan tentang produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Dimensi baja hollow yang optimal akan bergantung pada kebutuhan spesifik proyek Anda. Untuk detail lebih lanjut dan konsultasi, hubungi tim kami melalui telepon atau email yang tertera di situs web kami. Untuk informasi harga terkini, silakan lihat [[[PLACEHOLDER_N]]]. [Harga Terbaru Baja CNP di Bualan Agustus](/cnp-unp/harga-terbaru-baja-cnp-di-bualan-agustus/) dapat menjadi referensi tambahan Anda.
 
 ### Baja CNP
 
