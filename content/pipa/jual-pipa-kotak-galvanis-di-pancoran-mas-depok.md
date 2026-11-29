@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Kotak Galvanis di Pancoran Mas Depok"
 date: "2023-03-13"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

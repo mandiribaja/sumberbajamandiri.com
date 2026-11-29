@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Pipa Bulat di Bondongan Bogor"
 date: "2024-03-11"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

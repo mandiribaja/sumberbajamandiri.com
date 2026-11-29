@@ -1,6 +1,7 @@
 ---
 title: "Harga Terbaru Pipa Galvanis di Bualan Maret"
 date: "2024-01-03"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

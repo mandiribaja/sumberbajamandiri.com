@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Hollow Galvanis di Kota Bandung"
 date: "2023-04-24"
+lastmod: "2026-11-29"
 categories: "hollow"
 toc: true
 draft: false

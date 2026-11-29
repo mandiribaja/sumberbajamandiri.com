@@ -1,6 +1,7 @@
 ---
 title: "Jual Wiremesh Galvanis di Kab Garut"
 date: "2023-07-30"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

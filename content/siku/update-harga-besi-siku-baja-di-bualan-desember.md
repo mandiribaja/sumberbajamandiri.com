@@ -1,6 +1,7 @@
 ---
 title: "Update! Harga Besi Siku Baja di Bualan Desember"
 date: "2024-01-03"
+lastmod: "2026-11-29"
 categories: "siku"
 toc: true
 draft: false

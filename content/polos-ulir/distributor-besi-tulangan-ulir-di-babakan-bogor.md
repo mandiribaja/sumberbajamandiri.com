@@ -1,6 +1,7 @@
 ---
 title: "Distributor Besi Tulangan Ulir di Babakan Bogor"
 date: "2024-03-25"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

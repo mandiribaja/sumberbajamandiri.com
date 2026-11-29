@@ -1,6 +1,7 @@
 ---
 title: "Update! Daftar Harga Besi Wiremesh di Bualan November"
 date: "2023-08-06"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

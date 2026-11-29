@@ -1,6 +1,7 @@
 ---
 title: "Jual Baja CNP di Bojongsari Depok"
 date: "2024-06-17"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Pipa Kotak di Muarasari Bogor"
 date: "2023-04-18"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

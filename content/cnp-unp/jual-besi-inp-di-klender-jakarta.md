@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi INP di Klender Jakarta"
 date: "2024-04-14"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Jual Baja INP di Tempuran Karawang"
 date: "2024-05-14"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

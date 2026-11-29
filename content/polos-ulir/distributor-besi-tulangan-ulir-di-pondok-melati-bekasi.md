@@ -1,6 +1,7 @@
 ---
 title: "Distributor Besi Tulangan Ulir di Pondok Melati Bekasi"
 date: "2024-03-08"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Harga Terbaru Besi Hollow Hitam di Bualan Januari"
 date: "2023-01-29"
+lastmod: "2026-11-29"
 categories: "hollow"
 toc: true
 draft: false

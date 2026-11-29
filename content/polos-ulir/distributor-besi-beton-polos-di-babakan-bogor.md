@@ -1,6 +1,7 @@
 ---
 title: "Distributor Besi Beton Polos di Babakan Bogor"
 date: "2024-03-07"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

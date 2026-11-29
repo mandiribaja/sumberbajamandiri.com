@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Wiremesh Cor di Glodok Jakarta"
 date: "2023-08-02"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

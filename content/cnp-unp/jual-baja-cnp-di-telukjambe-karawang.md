@@ -1,6 +1,7 @@
 ---
 title: "Jual Baja CNP di Telukjambe Karawang"
 date: "2024-04-14"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Hollow Galvanis di Kemanggisan Jakarta"
 date: "2023-04-13"
+lastmod: "2026-11-29"
 categories: "hollow"
 toc: true
 draft: false

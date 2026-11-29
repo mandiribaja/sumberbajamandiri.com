@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Pipa Kotak di Menteng Jakarta"
 date: "2023-03-07"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Jual Wiremesh Galvanis di Rangkapan Jaya Depok"
 date: "2023-02-01"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

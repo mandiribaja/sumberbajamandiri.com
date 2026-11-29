@@ -1,6 +1,7 @@
 ---
 title: "Harga Terbaru Besi CNP di Bualan November"
 date: "2024-01-12"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

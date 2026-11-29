@@ -1,6 +1,7 @@
 ---
 title: "Jual Pagar Wiremesh di Situ Gede Bogor"
 date: "2023-01-17"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

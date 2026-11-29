@@ -1,6 +1,7 @@
 ---
 title: "Harga Terbaru Besi Hollow Galvanis di Bualan September"
 date: "2023-01-18"
+lastmod: "2026-11-29"
 categories: "hollow"
 toc: true
 draft: false

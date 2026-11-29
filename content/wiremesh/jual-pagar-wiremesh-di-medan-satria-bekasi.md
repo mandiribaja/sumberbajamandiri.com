@@ -1,6 +1,7 @@
 ---
 title: "Jual Pagar Wiremesh di Medan Satria Bekasi"
 date: "2023-02-10"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

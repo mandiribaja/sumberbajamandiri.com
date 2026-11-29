@@ -1,6 +1,7 @@
 ---
 title: "Harga Terbaru Besi CNP di Bualan Oktober"
 date: "2024-05-05"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

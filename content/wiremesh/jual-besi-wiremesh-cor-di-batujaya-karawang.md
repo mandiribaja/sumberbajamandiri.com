@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Wiremesh Cor di Batujaya Karawang"
 date: "2023-08-04"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

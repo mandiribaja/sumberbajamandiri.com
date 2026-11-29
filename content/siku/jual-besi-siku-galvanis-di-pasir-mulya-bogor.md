@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Siku Galvanis di Pasir Mulya Bogor"
 date: "2024-08-22"
+lastmod: "2026-11-29"
 categories: "siku"
 toc: true
 draft: false

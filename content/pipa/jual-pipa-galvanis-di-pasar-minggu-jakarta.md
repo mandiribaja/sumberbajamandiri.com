@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Galvanis di Pasar Minggu Jakarta"
 date: "2024-03-18"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

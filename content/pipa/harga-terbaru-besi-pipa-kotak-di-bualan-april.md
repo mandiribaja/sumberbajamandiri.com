@@ -1,6 +1,7 @@
 ---
 title: "Harga Terbaru Besi Pipa Kotak di Bualan April"
 date: "2023-03-07"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

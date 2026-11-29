@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi INP di Babakan Bogor"
 date: "2024-01-05"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

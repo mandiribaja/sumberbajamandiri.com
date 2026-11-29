@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Siku Baja di Bedahan Depok"
 date: "2024-08-19"
+lastmod: "2026-11-29"
 categories: "siku"
 toc: true
 draft: false

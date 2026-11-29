@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi UNP di Kotabaru Karawang"
 date: "2024-04-07"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

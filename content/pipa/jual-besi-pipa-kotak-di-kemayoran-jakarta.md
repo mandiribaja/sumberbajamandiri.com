@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Pipa Kotak di Kemayoran Jakarta"
 date: "2023-06-24"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Harga Terbaru Pipa Baja di Bualan Februari"
 date: "2024-02-08"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Jual Wiremesh Galvanis di Penggilingan Jakarta"
 date: "2023-05-31"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

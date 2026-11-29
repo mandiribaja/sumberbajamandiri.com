@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Hollow Galvanis di Ciluar Bogor"
 date: "2023-04-09"
+lastmod: "2026-11-29"
 categories: "hollow"
 toc: true
 draft: false

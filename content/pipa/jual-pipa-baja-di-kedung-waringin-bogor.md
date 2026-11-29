@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Baja di Kedung Waringin Bogor"
 date: "2024-02-20"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

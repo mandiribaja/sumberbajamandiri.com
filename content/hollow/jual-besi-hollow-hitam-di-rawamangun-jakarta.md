@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Hollow Hitam di Rawamangun Jakarta"
 date: "2023-03-07"
+lastmod: "2026-11-29"
 categories: "hollow"
 toc: true
 draft: false

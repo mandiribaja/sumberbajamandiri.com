@@ -1,6 +1,7 @@
 ---
 title: "Distributor Besi Tulangan Ulir di Kertamaya Bogor"
 date: "2024-05-29"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

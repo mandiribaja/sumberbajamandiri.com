@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Pipa Bulat di Menteng Bogor"
 date: "2024-06-22"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

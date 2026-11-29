@@ -1,6 +1,7 @@
 ---
 title: "Jual Pagar Wiremesh di Curug Mekar Bogor"
 date: "2023-05-13"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

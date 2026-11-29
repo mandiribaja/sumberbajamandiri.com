@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Siku Galvanis di Cilamaya Kulon Karawang"
 date: "2024-08-03"
+lastmod: "2026-11-29"
 categories: "siku"
 toc: true
 draft: false

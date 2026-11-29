@@ -1,6 +1,7 @@
 ---
 title: "Harga Terbaru Besi Pipa Bulat di Bualan Februari"
 date: "2024-07-04"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

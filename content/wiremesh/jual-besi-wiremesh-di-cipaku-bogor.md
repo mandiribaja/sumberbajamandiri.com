@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Wiremesh di Cipaku Bogor"
 date: "2023-08-24"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

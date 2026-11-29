@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Galvanis di Tirtamulya Karawang"
 date: "2024-01-02"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

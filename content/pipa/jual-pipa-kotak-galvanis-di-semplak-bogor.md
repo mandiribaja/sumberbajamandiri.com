@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Kotak Galvanis di Semplak Bogor"
 date: "2023-04-15"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

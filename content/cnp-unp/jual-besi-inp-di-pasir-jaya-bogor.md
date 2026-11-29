@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi INP di Pasir Jaya Bogor"
 date: "2024-04-21"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

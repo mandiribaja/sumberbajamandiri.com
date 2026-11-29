@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi INP di Tirtajaya Karawang"
 date: "2024-07-21"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

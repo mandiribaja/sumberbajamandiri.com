@@ -1,6 +1,7 @@
 ---
 title: "Jual Baja INP di Medan Satria Bekasi"
 date: "2024-04-11"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

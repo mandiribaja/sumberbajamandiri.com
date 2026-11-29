@@ -1,6 +1,7 @@
 ---
 title: "Update! Harga Besi Siku Baja di Bualan Agustus"
 date: "2024-05-02"
+lastmod: "2026-11-29"
 categories: "siku"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Kotak Galvanis di Palmerah Jakarta"
 date: "2023-05-16"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

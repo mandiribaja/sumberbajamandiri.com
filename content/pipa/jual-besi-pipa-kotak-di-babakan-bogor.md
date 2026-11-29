@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Pipa Kotak di Babakan Bogor"
 date: "2023-08-13"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

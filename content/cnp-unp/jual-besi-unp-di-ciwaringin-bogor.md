@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi UNP di Ciwaringin Bogor"
 date: "2024-01-03"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

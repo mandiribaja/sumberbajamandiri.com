@@ -1,6 +1,7 @@
 ---
 title: "Jual Wiremesh Galvanis di Pasir Jaya Bogor"
 date: "2023-04-08"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

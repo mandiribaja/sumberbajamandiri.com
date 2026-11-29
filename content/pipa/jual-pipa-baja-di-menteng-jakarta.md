@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Baja di Menteng Jakarta"
 date: "2024-06-27"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

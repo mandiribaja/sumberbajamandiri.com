@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Galvanis di Kembangan Jakarta"
 date: "2024-02-13"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

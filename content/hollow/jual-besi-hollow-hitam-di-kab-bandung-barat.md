@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Hollow Hitam di Kab Bandung Barat"
 date: "2023-02-06"
+lastmod: "2026-11-29"
 categories: "hollow"
 toc: true
 draft: false

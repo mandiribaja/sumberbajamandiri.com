@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Baja di Gunung Batu Bogor"
 date: "2024-08-12"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

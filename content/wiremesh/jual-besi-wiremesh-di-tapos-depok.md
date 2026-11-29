@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Wiremesh di Tapos Depok"
 date: "2023-04-24"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

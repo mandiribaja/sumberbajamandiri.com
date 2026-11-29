@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Hollow Galvanis di Tirtajaya Karawang"
 date: "2023-07-12"
+lastmod: "2026-11-29"
 categories: "hollow"
 toc: true
 draft: false

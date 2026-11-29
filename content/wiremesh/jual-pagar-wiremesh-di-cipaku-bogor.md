@@ -1,6 +1,7 @@
 ---
 title: "Jual Pagar Wiremesh di Cipaku Bogor"
 date: "2023-05-30"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

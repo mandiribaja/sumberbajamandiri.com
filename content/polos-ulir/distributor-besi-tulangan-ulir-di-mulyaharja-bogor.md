@@ -1,6 +1,7 @@
 ---
 title: "Distributor Besi Tulangan Ulir di Mulyaharja Bogor"
 date: "2024-08-13"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

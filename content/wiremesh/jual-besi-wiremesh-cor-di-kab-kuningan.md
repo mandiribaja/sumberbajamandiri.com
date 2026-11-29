@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Wiremesh Cor di Kab Kuningan"
 date: "2023-04-06"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

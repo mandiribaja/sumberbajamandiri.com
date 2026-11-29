@@ -1,6 +1,7 @@
 ---
 title: "Distributor Besi Beton Ulir di Cimpaeun Depok"
 date: "2024-07-29"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

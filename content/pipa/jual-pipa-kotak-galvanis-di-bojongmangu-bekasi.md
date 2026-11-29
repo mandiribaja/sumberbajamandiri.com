@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Kotak Galvanis di Bojongmangu Bekasi"
 date: "2023-06-07"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

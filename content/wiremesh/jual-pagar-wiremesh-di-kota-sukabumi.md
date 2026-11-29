@@ -1,6 +1,7 @@
 ---
 title: "Jual Pagar Wiremesh di Kota Sukabumi"
 date: "2023-02-08"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

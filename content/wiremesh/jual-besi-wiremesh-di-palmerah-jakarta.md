@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Wiremesh di Palmerah Jakarta"
 date: "2023-05-06"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Jual Wiremesh Galvanis di Sawah Besar Jakarta"
 date: "2023-03-30"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

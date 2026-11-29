@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Kotak Galvanis di Kebon Pedes Bogor"
 date: "2023-01-20"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

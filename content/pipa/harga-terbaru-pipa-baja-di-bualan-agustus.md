@@ -1,6 +1,7 @@
 ---
 title: "Harga Terbaru Pipa Baja di Bualan Agustus"
 date: "2024-05-16"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Jual Pagar Wiremesh di Cilamaya Kulon Karawang"
 date: "2023-02-23"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

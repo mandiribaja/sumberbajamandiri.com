@@ -1,6 +1,7 @@
 ---
 title: "Harga Terbaru Baja UNP di Bualan Agustus"
 date: "2024-08-23"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

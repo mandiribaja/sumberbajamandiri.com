@@ -1,6 +1,7 @@
 ---
 title: "Distributor Besi Tulangan Ulir di Pakisjaya Karawang"
 date: "2024-07-04"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

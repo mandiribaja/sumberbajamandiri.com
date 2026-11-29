@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Kotak Galvanis di Jayakerta Karawang"
 date: "2023-01-02"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

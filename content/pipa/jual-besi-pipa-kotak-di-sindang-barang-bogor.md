@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Pipa Kotak di Sindang Barang Bogor"
 date: "2023-08-09"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Harga Terbaru Baja INP di Bualan April"
 date: "2024-02-08"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Hollow Hitam di Tambora Jakarta"
 date: "2023-05-31"
+lastmod: "2026-11-29"
 categories: "hollow"
 toc: true
 draft: false

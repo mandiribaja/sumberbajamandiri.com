@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Baja di Kota Bandung"
 date: "2024-01-30"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

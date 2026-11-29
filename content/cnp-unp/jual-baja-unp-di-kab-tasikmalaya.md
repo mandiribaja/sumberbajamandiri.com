@@ -1,6 +1,7 @@
 ---
 title: "Jual Baja UNP di Kab Tasikmalaya"
 date: "2024-06-05"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

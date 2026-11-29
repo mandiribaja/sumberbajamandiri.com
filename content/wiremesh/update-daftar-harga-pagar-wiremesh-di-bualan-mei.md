@@ -1,6 +1,7 @@
 ---
 title: "Update! Daftar Harga Pagar Wiremesh di Bualan Mei"
 date: "2023-01-16"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

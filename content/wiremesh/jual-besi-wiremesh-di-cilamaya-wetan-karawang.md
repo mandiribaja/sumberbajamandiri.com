@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Wiremesh di Cilamaya Wetan Karawang"
 date: "2023-06-18"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

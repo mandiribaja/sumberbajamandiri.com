@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Siku Galvanis di Tebet Jakarta"
 date: "2024-08-21"
+lastmod: "2026-11-29"
 categories: "siku"
 toc: true
 draft: false

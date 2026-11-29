@@ -1,6 +1,7 @@
 ---
 title: "Jual Baja INP di Pondok Salam, Purwakarta"
 date: "2024-01-09"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

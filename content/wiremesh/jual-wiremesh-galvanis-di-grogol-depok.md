@@ -1,6 +1,7 @@
 ---
 title: "Jual Wiremesh Galvanis di Grogol Depok"
 date: "2023-04-14"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

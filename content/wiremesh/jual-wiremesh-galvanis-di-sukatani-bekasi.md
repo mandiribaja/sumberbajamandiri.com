@@ -1,6 +1,7 @@
 ---
 title: "Jual Wiremesh Galvanis di Sukatani Bekasi"
 date: "2023-01-12"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

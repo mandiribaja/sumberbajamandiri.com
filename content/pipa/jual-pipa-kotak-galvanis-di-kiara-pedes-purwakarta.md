@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Kotak Galvanis di Kiara Pedes Purwakarta"
 date: "2023-08-04"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

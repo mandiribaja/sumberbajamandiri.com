@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Siku Baja di Bojongkerta Bogor"
 date: "2024-07-27"
+lastmod: "2026-11-29"
 categories: "siku"
 toc: true
 draft: false

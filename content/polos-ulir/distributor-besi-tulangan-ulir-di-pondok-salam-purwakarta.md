@@ -1,6 +1,7 @@
 ---
 title: "Distributor Besi Tulangan Ulir di Pondok Salam, Purwakarta"
 date: "2024-08-12"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

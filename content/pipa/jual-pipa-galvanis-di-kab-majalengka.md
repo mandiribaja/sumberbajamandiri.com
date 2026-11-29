@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Galvanis di Kab Majalengka"
 date: "2024-02-07"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

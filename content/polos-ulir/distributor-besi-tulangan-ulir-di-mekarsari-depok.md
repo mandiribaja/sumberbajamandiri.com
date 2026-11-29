@@ -1,6 +1,7 @@
 ---
 title: "Distributor Besi Tulangan Ulir di Mekarsari Depok"
 date: "2024-02-12"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

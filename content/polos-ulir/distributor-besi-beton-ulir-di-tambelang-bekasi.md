@@ -1,6 +1,7 @@
 ---
 title: "Distributor Besi Beton Ulir di Tambelang Bekasi"
 date: "2024-03-10"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

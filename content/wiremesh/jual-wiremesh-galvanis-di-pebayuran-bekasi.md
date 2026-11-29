@@ -1,6 +1,7 @@
 ---
 title: "Jual Wiremesh Galvanis di Pebayuran Bekasi"
 date: "2023-06-14"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

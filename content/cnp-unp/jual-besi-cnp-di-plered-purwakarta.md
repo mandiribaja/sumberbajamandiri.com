@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi CNP di Plered Purwakarta"
 date: "2024-05-15"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

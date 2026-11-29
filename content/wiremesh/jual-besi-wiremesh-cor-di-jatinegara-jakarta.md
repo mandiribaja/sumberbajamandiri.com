@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Wiremesh Cor di Jatinegara Jakarta"
 date: "2023-06-23"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

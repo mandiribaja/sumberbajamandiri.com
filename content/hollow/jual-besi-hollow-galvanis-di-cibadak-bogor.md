@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Hollow Galvanis di Cibadak Bogor"
 date: "2023-05-11"
+lastmod: "2026-11-29"
 categories: "hollow"
 toc: true
 draft: false

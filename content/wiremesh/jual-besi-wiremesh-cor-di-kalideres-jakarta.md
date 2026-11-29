@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Wiremesh Cor di Kalideres Jakarta"
 date: "2023-05-09"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

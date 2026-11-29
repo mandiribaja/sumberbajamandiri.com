@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Wiremesh Cor di Sukatani Purwakarta"
 date: "2023-03-27"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

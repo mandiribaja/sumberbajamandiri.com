@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi INP di Rawa Badak Jakarta"
 date: "2024-06-28"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

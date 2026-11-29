@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Pipa Bulat di Gudang Bogor"
 date: "2024-08-18"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

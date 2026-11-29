@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Kotak Galvanis di Glodok Jakarta"
 date: "2023-04-17"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

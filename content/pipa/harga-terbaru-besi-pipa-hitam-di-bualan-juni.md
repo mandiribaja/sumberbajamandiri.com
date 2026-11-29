@@ -1,6 +1,7 @@
 ---
 title: "Harga Terbaru Besi Pipa Hitam di Bualan Juni"
 date: "2024-08-12"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

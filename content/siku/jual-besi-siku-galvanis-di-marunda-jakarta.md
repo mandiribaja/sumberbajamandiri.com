@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Siku Galvanis di Marunda Jakarta"
 date: "2024-07-21"
+lastmod: "2026-11-29"
 categories: "siku"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Update! Harga Besi Beton Polos di Bualan Mei"
 date: "2024-08-24"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

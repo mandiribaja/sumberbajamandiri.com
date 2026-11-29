@@ -1,6 +1,7 @@
 ---
 title: "Jual Baja UNP di Rawamerta Karawang"
 date: "2024-01-15"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

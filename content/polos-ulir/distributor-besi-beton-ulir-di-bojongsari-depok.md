@@ -1,6 +1,7 @@
 ---
 title: "Distributor Besi Beton Ulir di Bojongsari Depok"
 date: "2024-04-26"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

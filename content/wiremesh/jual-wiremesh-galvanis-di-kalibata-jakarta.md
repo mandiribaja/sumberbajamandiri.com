@@ -1,6 +1,7 @@
 ---
 title: "Jual Wiremesh Galvanis di Kalibata Jakarta"
 date: "2023-01-28"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Jual Wiremesh Galvanis di Cempaka Putih Jakarta"
 date: "2023-03-17"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Distributor Besi Tulangan Ulir di Kab Majalengka"
 date: "2024-05-05"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

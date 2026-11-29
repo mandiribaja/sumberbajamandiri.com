@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Wiremesh di Harjasari Bogor"
 date: "2023-05-23"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

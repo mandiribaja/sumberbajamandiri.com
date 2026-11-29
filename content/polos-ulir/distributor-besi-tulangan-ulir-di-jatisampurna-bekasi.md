@@ -1,6 +1,7 @@
 ---
 title: "Distributor Besi Tulangan Ulir di Jatisampurna Bekasi"
 date: "2024-08-01"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

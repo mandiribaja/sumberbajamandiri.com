@@ -1,6 +1,7 @@
 ---
 title: "Jual Baja INP di Genteng Bogor"
 date: "2024-01-21"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

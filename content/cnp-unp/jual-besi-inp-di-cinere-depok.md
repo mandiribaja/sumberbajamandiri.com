@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi INP di Cinere Depok"
 date: "2024-08-22"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

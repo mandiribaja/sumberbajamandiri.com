@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi INP di Tambun Bekasi"
 date: "2024-02-23"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

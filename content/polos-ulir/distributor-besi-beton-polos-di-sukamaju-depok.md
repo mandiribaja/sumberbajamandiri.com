@@ -1,6 +1,7 @@
 ---
 title: "Distributor Besi Beton Polos di Sukamaju Depok"
 date: "2024-06-01"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

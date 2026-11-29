@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Wiremesh Cor di Bantar Gebang Bekasi"
 date: "2023-07-17"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

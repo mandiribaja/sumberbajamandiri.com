@@ -1,6 +1,7 @@
 ---
 title: "Jual Pagar Wiremesh di Katulampa Bogor"
 date: "2023-01-25"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

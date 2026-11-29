@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Wiremesh Cor di Bantarjati Bogor"
 date: "2023-07-08"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

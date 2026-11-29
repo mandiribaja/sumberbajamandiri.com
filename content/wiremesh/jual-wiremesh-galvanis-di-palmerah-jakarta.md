@@ -1,6 +1,7 @@
 ---
 title: "Jual Wiremesh Galvanis di Palmerah Jakarta"
 date: "2023-08-24"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

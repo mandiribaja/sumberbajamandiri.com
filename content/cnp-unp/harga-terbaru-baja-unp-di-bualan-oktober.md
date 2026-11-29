@@ -1,6 +1,7 @@
 ---
 title: "Harga Terbaru Baja UNP di Bualan Oktober"
 date: "2024-08-13"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

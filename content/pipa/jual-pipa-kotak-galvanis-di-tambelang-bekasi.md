@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Kotak Galvanis di Tambelang Bekasi"
 date: "2023-02-10"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

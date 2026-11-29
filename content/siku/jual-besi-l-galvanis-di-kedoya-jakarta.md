@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi L Galvanis di Kedoya Jakarta"
 date: "2024-08-09"
+lastmod: "2026-11-29"
 categories: "siku"
 toc: true
 draft: false

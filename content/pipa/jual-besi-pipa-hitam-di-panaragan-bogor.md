@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Pipa Hitam di Panaragan Bogor"
 date: "2024-06-20"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Galvanis di Banyusari Karawang"
 date: "2024-06-08"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Baja di Tegal Gundil Bogor"
 date: "2024-04-07"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

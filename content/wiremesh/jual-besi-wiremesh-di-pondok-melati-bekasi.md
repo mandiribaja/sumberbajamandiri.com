@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Wiremesh di Pondok Melati Bekasi"
 date: "2023-06-12"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

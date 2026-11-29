@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Baja di Kukusan Depok"
 date: "2024-01-25"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

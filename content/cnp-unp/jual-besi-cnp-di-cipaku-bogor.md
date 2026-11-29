@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi CNP di Cipaku Bogor"
 date: "2024-01-16"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

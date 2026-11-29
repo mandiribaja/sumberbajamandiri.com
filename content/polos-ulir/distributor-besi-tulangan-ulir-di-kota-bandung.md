@@ -1,6 +1,7 @@
 ---
 title: "Distributor Besi Tulangan Ulir di Kota Bandung"
 date: "2024-08-21"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

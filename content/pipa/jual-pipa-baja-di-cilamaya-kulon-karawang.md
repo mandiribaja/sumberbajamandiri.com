@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Baja di Cilamaya Kulon Karawang"
 date: "2024-06-09"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

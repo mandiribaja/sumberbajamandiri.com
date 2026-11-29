@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Baja di Rangkapan Jaya Depok"
 date: "2024-07-19"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Distributor Besi Tulangan Ulir di Bambu Apus Jakarta"
 date: "2024-04-04"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

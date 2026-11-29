@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi INP di Leuwinanggung Depok"
 date: "2024-07-10"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

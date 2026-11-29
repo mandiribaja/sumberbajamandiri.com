@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Wiremesh Cor di Kedung Halang Bogor"
 date: "2023-08-14"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

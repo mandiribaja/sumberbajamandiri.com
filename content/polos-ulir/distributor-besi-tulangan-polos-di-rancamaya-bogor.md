@@ -1,6 +1,7 @@
 ---
 title: "Distributor Besi Tulangan Polos di Rancamaya Bogor"
 date: "2024-05-15"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

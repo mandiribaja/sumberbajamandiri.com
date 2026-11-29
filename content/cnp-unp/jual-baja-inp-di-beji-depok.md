@@ -1,6 +1,7 @@
 ---
 title: "Jual Baja INP di Beji Depok"
 date: "2024-08-21"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

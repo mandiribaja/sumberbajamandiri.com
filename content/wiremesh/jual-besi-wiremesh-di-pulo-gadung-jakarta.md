@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Wiremesh di Pulo Gadung Jakarta"
 date: "2023-06-26"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Hollow Galvanis di Kab Ciamis"
 date: "2023-01-26"
+lastmod: "2026-11-29"
 categories: "hollow"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Update! Daftar Harga Besi Wiremesh Cor di Bualan Mei"
 date: "2023-08-27"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

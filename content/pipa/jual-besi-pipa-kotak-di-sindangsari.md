@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Pipa Kotak di Sindangsari"
 date: "2023-04-01"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

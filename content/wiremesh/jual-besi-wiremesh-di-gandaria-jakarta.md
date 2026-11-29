@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Wiremesh di Gandaria Jakarta"
 date: "2023-05-05"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

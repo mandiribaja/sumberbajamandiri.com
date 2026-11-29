@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Hollow Galvanis di Pangkalan Karawang"
 date: "2023-07-27"
+lastmod: "2026-11-29"
 categories: "hollow"
 toc: true
 draft: false

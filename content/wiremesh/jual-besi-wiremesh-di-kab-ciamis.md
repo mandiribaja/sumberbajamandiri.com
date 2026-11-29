@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Wiremesh di Kab Ciamis"
 date: "2023-05-22"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

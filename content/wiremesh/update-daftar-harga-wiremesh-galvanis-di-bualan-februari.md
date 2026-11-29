@@ -1,6 +1,7 @@
 ---
 title: "Update! Daftar Harga Wiremesh Galvanis di Bualan Februari"
 date: "2023-04-26"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

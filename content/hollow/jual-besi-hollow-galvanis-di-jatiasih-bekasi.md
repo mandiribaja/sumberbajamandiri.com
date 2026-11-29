@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Hollow Galvanis di Jatiasih Bekasi"
 date: "2023-08-23"
+lastmod: "2026-11-29"
 categories: "hollow"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Distributor Besi Tulangan Polos di Pondok Gede Bekasi"
 date: "2024-02-18"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Wiremesh di Loji Bogor"
 date: "2023-07-25"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

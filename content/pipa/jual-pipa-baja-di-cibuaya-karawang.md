@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Baja di Cibuaya Karawang"
 date: "2024-03-16"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Pipa Kotak di Kab Bandung Barat"
 date: "2023-07-14"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

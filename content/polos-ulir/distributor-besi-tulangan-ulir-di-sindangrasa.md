@@ -1,6 +1,7 @@
 ---
 title: "Distributor Besi Tulangan Ulir di Sindangrasa"
 date: "2024-07-24"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

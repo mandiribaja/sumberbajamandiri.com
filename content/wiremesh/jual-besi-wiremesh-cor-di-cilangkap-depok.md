@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Wiremesh Cor di Cilangkap Depok"
 date: "2023-06-01"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

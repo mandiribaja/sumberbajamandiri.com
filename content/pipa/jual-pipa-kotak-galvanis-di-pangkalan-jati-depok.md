@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Kotak Galvanis di Pangkalan Jati Depok"
 date: "2023-06-02"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

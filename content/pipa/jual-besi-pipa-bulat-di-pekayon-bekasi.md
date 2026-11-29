@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Pipa Bulat di Pekayon Bekasi"
 date: "2024-02-28"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

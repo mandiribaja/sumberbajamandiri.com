@@ -1,6 +1,7 @@
 ---
 title: "Jual Baja INP di Kalibaru Depok"
 date: "2024-01-30"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

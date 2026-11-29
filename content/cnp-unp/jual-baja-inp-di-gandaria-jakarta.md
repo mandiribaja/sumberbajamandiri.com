@@ -1,6 +1,7 @@
 ---
 title: "Jual Baja INP di Gandaria Jakarta"
 date: "2024-02-07"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

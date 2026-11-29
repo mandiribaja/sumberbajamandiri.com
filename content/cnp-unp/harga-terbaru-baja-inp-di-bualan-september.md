@@ -1,6 +1,7 @@
 ---
 title: "Harga Terbaru Baja INP di Bualan September"
 date: "2024-03-23"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

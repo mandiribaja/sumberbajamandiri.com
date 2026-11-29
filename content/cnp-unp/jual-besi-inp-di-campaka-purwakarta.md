@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi INP di Campaka Purwakarta"
 date: "2024-05-29"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

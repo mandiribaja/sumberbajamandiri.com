@@ -1,6 +1,7 @@
 ---
 title: "Distributor Besi Tulangan Polos di Pasir Putih Depok"
 date: "2024-08-18"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

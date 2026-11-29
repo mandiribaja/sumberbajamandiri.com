@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi CNP di Medan Satria Bekasi"
 date: "2024-05-04"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

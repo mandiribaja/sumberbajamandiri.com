@@ -1,6 +1,7 @@
 ---
 title: "Jual Baja INP di Duren Sawit Jakarta"
 date: "2024-06-07"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

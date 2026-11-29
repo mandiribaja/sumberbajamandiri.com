@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Baja di Kebon Kalapa Bogor"
 date: "2024-03-09"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

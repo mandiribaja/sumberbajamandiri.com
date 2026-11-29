@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Baja di Kedung Halang Bogor"
 date: "2024-08-15"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

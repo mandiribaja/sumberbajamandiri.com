@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Hollow Hitam di Katulampa Bogor"
 date: "2023-06-22"
+lastmod: "2026-11-29"
 categories: "hollow"
 toc: true
 draft: false

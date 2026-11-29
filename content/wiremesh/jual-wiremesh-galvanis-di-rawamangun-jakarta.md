@@ -1,6 +1,7 @@
 ---
 title: "Jual Wiremesh Galvanis di Rawamangun Jakarta"
 date: "2023-01-09"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

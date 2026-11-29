@@ -1,6 +1,7 @@
 ---
 title: "Jual Pagar Wiremesh di Tirtajaya Karawang"
 date: "2023-04-06"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Harga Terbaru Pipa Kotak Galvanis di Bualan Juni"
 date: "2023-01-16"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

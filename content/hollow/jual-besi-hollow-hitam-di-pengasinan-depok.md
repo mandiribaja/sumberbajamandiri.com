@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Hollow Hitam di Pengasinan Depok"
 date: "2023-01-27"
+lastmod: "2026-11-29"
 categories: "hollow"
 toc: true
 draft: false

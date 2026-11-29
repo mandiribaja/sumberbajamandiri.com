@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi INP di Bukit Duri Jakarta"
 date: "2024-05-01"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

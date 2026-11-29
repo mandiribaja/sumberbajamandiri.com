@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Hollow Galvanis di Kencana Bogor"
 date: "2023-02-05"
+lastmod: "2026-11-29"
 categories: "hollow"
 toc: true
 draft: false

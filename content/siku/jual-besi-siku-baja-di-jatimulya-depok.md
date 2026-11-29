@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Siku Baja di Jatimulya Depok"
 date: "2024-08-13"
+lastmod: "2026-11-29"
 categories: "siku"
 toc: true
 draft: false

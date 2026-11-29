@@ -1,6 +1,7 @@
 ---
 title: "Update! Harga Besi Beton Ulir di Bualan Januari"
 date: "2024-01-26"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

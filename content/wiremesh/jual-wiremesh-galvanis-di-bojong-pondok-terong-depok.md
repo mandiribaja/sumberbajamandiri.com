@@ -1,6 +1,7 @@
 ---
 title: "Jual Wiremesh Galvanis di Bojong Pondok Terong Depok"
 date: "2023-08-08"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Harga Terbaru Besi INP di Bualan Februari"
 date: "2024-07-21"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

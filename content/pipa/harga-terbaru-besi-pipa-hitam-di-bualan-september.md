@@ -1,6 +1,7 @@
 ---
 title: "Harga Terbaru Besi Pipa Hitam di Bualan September"
 date: "2024-03-12"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

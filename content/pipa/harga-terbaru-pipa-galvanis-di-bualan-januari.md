@@ -1,6 +1,7 @@
 ---
 title: "Harga Terbaru Pipa Galvanis di Bualan Januari"
 date: "2024-04-26"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

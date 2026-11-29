@@ -1,6 +1,7 @@
 ---
 title: "Update! Harga Besi Tulangan Ulir di Bualan Juni"
 date: "2024-03-22"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

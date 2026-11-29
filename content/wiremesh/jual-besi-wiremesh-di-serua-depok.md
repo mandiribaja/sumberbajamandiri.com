@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Wiremesh di Serua Depok"
 date: "2023-05-14"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

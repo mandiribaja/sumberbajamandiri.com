@@ -1,6 +1,7 @@
 ---
 title: "Harga Terbaru Pipa Baja di Bualan Maret"
 date: "2024-04-18"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

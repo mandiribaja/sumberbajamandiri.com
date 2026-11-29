@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi UNP di Sukasari Purwakarta"
 date: "2024-05-23"
+lastmod: "2026-11-29"
 categories: "cnp-unp"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Update! Harga Besi Tulangan Polos di Bualan September"
 date: "2024-05-16"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

@@ -1,6 +1,7 @@
 ---
 title: "Update! Harga Besi Siku Galvanis di Bualan Juli"
 date: "2024-07-22"
+lastmod: "2026-11-29"
 categories: "siku"
 toc: true
 draft: false

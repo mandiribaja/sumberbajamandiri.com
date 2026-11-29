@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Hollow Hitam di Banyusari Karawang"
 date: "2023-02-04"
+lastmod: "2026-11-29"
 categories: "hollow"
 toc: true
 draft: false

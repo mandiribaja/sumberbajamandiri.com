@@ -1,6 +1,7 @@
 ---
 title: "Jual Wiremesh Galvanis di Sunter Jakarta"
 date: "2023-08-23"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false

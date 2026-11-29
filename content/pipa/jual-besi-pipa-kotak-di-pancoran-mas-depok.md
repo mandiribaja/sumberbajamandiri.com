@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Pipa Kotak di Pancoran Mas Depok"
 date: "2023-07-11"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

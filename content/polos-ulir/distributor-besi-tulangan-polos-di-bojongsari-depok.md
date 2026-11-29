@@ -1,6 +1,7 @@
 ---
 title: "Distributor Besi Tulangan Polos di Bojongsari Depok"
 date: "2024-01-14"
+lastmod: "2026-11-29"
 categories: "polos-ulir"
 toc: true
 draft: false

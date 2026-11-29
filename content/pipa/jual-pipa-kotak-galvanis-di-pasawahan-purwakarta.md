@@ -1,6 +1,7 @@
 ---
 title: "Jual Pipa Kotak Galvanis di Pasawahan Purwakarta"
 date: "2023-08-05"
+lastmod: "2026-11-29"
 categories: "pipa"
 toc: true
 draft: false

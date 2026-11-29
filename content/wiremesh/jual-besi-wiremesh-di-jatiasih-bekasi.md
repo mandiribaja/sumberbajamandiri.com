@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi Wiremesh di Jatiasih Bekasi"
 date: "2023-03-06"
+lastmod: "2026-11-29"
 categories: "wiremesh"
 toc: true
 draft: false
