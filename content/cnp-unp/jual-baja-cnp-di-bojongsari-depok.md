@@ -10,22 +10,21 @@ description: "Jual Baja CNP di Bojongsari Depok – Sumber Baja Mandiri merupaka
 meta_title: "Jual Baja CNP di Bojongsari Depok | Sumber Baja Mandiri"
 focus_keyphrase: "jual baja cnp di bojongsari depok"
 ---
+**Jual Baja CNP di Bojongsari Depok** – Mencari solusi material konstruksi yang andal untuk proyek Anda di Bojongsari Depok? Sumber Baja Mandiri adalah distributor besi dan baja terpercaya yang siap memenuhi kebutuhan konstruksi Anda. Kami menawarkan berbagai jenis baja berkualitas, termasuk baja CNP, dengan harga yang kompetitif. Ketersediaan stok yang melimpah memastikan kelancaran proyek Anda.
 
-**Jual Baja CNP di Bojongsari Depok** – Sumber Baja Mandiri merupakan jawaban yang tepat bagi Anda yang membutuhkan permintaan bahan besi Anda. Kami menyediakan material yang unggul dengan harga terjangkau. Seperti material besi beton dan sejenisnya, menyediakan aneka bahan besi yang dapat memenuhi kebutuhan proyek konstruksi Anda.
-
-Kami memahami bahwa menemukan material besi yang berkualitas dan dapat diandalkan tidaklah mudah, tetapi kami bertekad untuk memasok material-material yang memenuhi standar kualitas tinggi dan harga terjangkau. Dalam pengalaman kami dalam bisnis, kami telah bermitra dengan berbagai pihak kontraktor dan pengembang properti di berbagai daerah, dan kami siap membantu dalam memasok bahan besi untuk proyek pembangunan Anda.
+Kami berkomitmen untuk menyediakan material konstruksi terbaik bagi Anda. Dengan pengalaman dalam melayani berbagai proyek pembangunan, kami memahami pentingnya kualitas dan ketepatan waktu. Kami siap menjadi mitra strategis Anda dalam mewujudkan proyek yang kokoh dan tahan lama di Bojongsari Depok dan sekitarnya.
 
 ![Jual Baja CNP di Bojongsari Depok](/images/cnp-unp/besi-inp-cnp-unp-20.png)
 
-## Beberapa jenis besi yang kami jual di Bojongsari Depok
+## Pilihan Baja CNP dan Produk Besi Lainnya di Bojongsari Depok
 
-Di bawah ini adalah varian besi yang bisa Anda dapatkan dengan ketersediaan stok yang banyak dari macam-macam merk beton. Sangat tepat untuk membantu proyek pengerjaan bangunan Anda dan ini penjelasan spesifikasi secara detailnya.
+Sumber Baja Mandiri menyediakan beragam jenis besi dan baja konstruksi yang Anda butuhkan untuk berbagai aplikasi. Berikut adalah beberapa produk unggulan kami, dengan detail spesifikasi yang jelas untuk membantu Anda memilih material yang paling sesuai dengan kebutuhan proyek Anda.
 
 ![Jual Baja CNP di Bojongsari Depok](/images/polos-ulir/besi-polos-ulir-14.png)
 
 ### Besi Beton Polos
 
-Besi beton polos adalah jenis besi beton yang tanpa memiliki reinforcement atau tulangan pada permukaannya. Di bawah ini adalah dimensi dan detail besi beton polos yang dijual:
+Besi beton polos, juga dikenal sebagai besi rebar polos, merupakan material penting dalam konstruksi beton bertulang. Kekuatannya sangat bergantung pada kualitas beton yang mengelilinginya. Berikut adalah dimensi dan detail besi beton polos yang kami sediakan:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -38,7 +37,7 @@ Besi beton polos adalah jenis besi beton yang tanpa memiliki reinforcement atau 
 
 ### Besi Beton Ulir
 
-Besi beton ulir adalah tipe besi beton yang memiliki tulangan pada bagian luarnya. Tulangan ini berbentuk kemiringan, sehingga memperkuat struktur beton. Di bawah ini adalah ukuran dan keterangan besi beton ulir yang dapat diperoleh:
+Besi beton ulir, berbeda dengan besi polos, memiliki permukaan bergelombang yang memberikan daya rekat lebih kuat dengan beton. Ini meningkatkan kekuatan tarik struktur secara signifikan. Detail ukuran dan spesifikasi besi beton ulir yang tersedia di Sumber Baja Mandiri adalah sebagai berikut:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -49,13 +48,13 @@ Besi beton ulir adalah tipe besi beton yang memiliki tulangan pada bagian luarny
 | 16 | 1.58 | 6 – 12 |
 | 20 | 2.47 | 6 – 12 |
 
-Silakan dicatat spesifikasi dan detail besi beton polos dan ulir dapat bervariasi menyesuaikan pada permintaan pekerjaan pengerjaan Anda. Silakan hubungi tim kami di telepon atau email yang tersedia di website kami untuk informasi lebih lanjut mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Spesifikasi yang tertera dapat disesuaikan dengan kebutuhan spesifik proyek Anda. Jangan ragu untuk menghubungi tim kami melalui telepon atau email yang tercantum di situs web kami untuk informasi lebih lanjut dan konsultasi gratis mengenai kebutuhan konstruksi Anda di Bojongsari Depok.
 
 ### Besi Wiremesh
 
 ![Jual Baja CNP di Bojongsari Depok](/images/wiremesh/wiremesh-ulir-15.png)
 
-Material baja wiremesh adalah jenis besi berbentuk lembaran dengan rangkaian kawat baja yang dihubungkan dengan cara disusun dan dilas membentuk rangkaian. Wiremesh sering digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut adalah spesifikasi dan spesifikasi besi wiremesh yang tersedia:
+Wiremesh adalah anyaman kawat baja yang umumnya digunakan untuk memperkuat struktur beton. Jenis penguatan ini membantu mendistribusikan beban dan mencegah retak pada beton. Spesifikasi besi wiremesh yang tersedia adalah:
 
 | Ukuran (mm) | Berat (kg/m2) | Panjang (m) | Lebar (m) |
 | --- | --- | --- | --- |
@@ -66,35 +65,35 @@ Material baja wiremesh adalah jenis besi berbentuk lembaran dengan rangkaian kaw
 | 10 x 10 | 16.67 | 2.4 – 5.4 | 1.2 – 2.4 |
 | 12 x 12 | 23.53 | 2.4 – 5.4 | 1.2 – 2.4 |
 
-Harap dicatat bahwa ukuran dan detail besi wiremesh dapat bervariasi tergantung pada tuntutan proyek konstruksi Anda. Silakan hubungi tim kami di nomor telepon atau email yang tersedia di halaman web kami untuk kabar tambahan mengenai produk kami atau untuk konsultasi mengenai tuntutan konstruksi Anda.
+Kebutuhan proyek Anda menentukan pilihan ukuran yang tepat. Untuk informasi lebih rinci dan konsultasi, tim kami siap membantu Anda melalui telepon atau email di website kami.
 
-#### Ukuran Material besi Wiremesh untuk Cor Dak Lantai
+#### Ukuran Material Besi Wiremesh untuk Cor Dak Lantai
 
-Material besi wiremesh sering digunakan sebagai perkuatan pada konstruksi beton seperti plat lantai, kolom, dan dinding. Untuk cor dak lantai, ukuran besi wiremesh yang sesuai tergantung pada beban yang akan dibebankan oleh lantai tersebut. Di bawah ini adalah beberapa dimensi besi wiremesh yang sesuai untuk cor dak lantai:
+Penggunaan wiremesh pada cor dak lantai sangat penting untuk meningkatkan kekuatan dan ketahanan terhadap beban. Pemilihan ukuran yang sesuai akan memastikan lantai yang aman dan awet. Rekomendasi ukuran untuk cor dak lantai meliputi:
 
 - Ukuran 5 x 5 dengan tebal besi 6 mm
 - Ukuran 6 x 6 dengan tebal besi 6 – 7 mm
 - Ukuran 7 x 7 dengan tebal besi 7 – 8 mm
 - Ukuran 8 x 8 dengan tebal besi 8 – 9 mm
 
-Mohon diingat bahwa dimensi besi wiremesh yang cocok untuk cor dak lantai dapat berbeda tergantung pada beban yang ditopang dan kebutuhan proyek konstruksi Anda. Silakan kontak tim kami di telepon atau surel yang tersedia di situs web kami untuk informasi lebih lanjut tentang produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Pemilihan yang akurat bergantung pada beban yang akan ditopang. Hubungi tim kami untuk saran terbaik!
 
-#### Dimensi Besi Wiremesh pada Pagar
+#### Dimensi Besi Wiremesh untuk Pagar
 
-Besi wiremesh dapat digunakan sebagai bahan untuk membuat pagar. Ukuran besi wiremesh yang cocok untuk pagar tergantung pada tujuan dan kebutuhan pagar tersebut. Berikut adalah beberapa dimensi besi wiremesh yang cocok untuk membuat pagar:
+Besi wiremesh juga sering dimanfaatkan untuk pembuatan pagar yang kuat dan tahan lama. Berikut adalah beberapa dimensi yang sering digunakan:
 
 - Ukuran 5 x 5 dengan tebal besi 4 – 5 mm
 - Ukuran 6 x 6 dengan tebal besi 5 – 6 mm
 - Ukuran 7 x 7 dengan tebal besi 6 – 7 mm
 - Ukuran 8 x 8 dengan tebal besi 7 – 8 mm
 
-Harap dicatat bahwa ukuran besi wiremesh yang cocok untuk pagar dapat berbeda tergantung pada tujuan dan kebutuhan pagar Anda. Silakan kontak tim kami di telepon atau email yang tersedia di situs web kami untuk informasi lebih lanjut mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Jangan ragu untuk menghubungi kami untuk rekomendasi ukuran yang disesuaikan dengan kebutuhan pagar Anda.
 
-### Material besi Hollow
+### Material Besi Hollow
 
 ![Jual Baja CNP di Bojongsari Depok](/images/hollow/besi-hollow-15.png)
 
-Material besi besi hollow merupakan jenis besi berongga dengan bentuk penampang yang berbeda-beda, seperti persegi dan persegi panjang. Besi hollow sering digunakan sebagai komponen pembangunan untuk struktur bangunan seperti kolom, balok, dan rangka atap. Di bawah ini adalah beberapa dimensi besi hollow yang umum digunakan:
+Besi hollow, dengan bentuknya yang berongga, menawarkan kombinasi ideal antara kekuatan dan ringan. Material ini sangat serbaguna dan sering digunakan sebagai rangka bangunan atau elemen struktural. Jenis dan ukuran besi hollow yang tersedia termasuk:
 
 - Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
@@ -107,7 +106,24 @@ Material besi besi hollow merupakan jenis besi berongga dengan bentuk penampang 
 - Besi Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
 
-Mohon diingat bahwa ukuran besi hollow dapat bervariasi tergantung pada persyaratan proyek konstruksi Anda. Anda bisa hubungi tim kami di telepon atau email yang tersedia di situs web kami untuk keteranga tambahan tentang produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Untuk informasi lebih detail atau kebutuhan khusus, silakan hubungi tim kami untuk konsultasi teknis. Kami siap membantu Anda memilih besi hollow yang tepat untuk proyek Anda di Bojongsari Depok.
+
+
+<table class="table">
+  <caption>Spesifikasi Baja CNP</caption>
+  <thead>
+    <tr><th>Ukuran (mm)</th><th>Tebal Flange (mm)</th><th>Tebal Web (mm)</th><th>Berat (kg/m)</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>100</td><td>5</td><td>5</td><td>13.7</td></tr>
+    <tr><td>125</td><td>6.5</td><td>6.5</td><td>19.4</td></tr>
+    <tr><td>150</td><td>8</td><td>8</td><td>26.5</td></tr>
+    <tr><td>200</td><td>10</td><td>10</td><td>39.7</td></tr>
+  </tbody>
+</table>
+
+
+Dapatkan penawaran terbaik dan layanan yang responsif dari Sumber Baja Mandiri. Kunjungi kami atau hubungi kami sekarang untuk mendapatkan [[[PLACEHOLDER_N]]] dan memulai proyek konstruksi Anda dengan fondasi yang kuat!
 
 ### Baja CNP
 
