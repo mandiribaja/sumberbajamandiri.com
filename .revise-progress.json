@@ -67,7 +67,18 @@
     "/cnp-unp/jual-baja-cnp-di-pulo-gadung-jakarta/",
     "/cnp-unp/jual-baja-cnp-di-rorotan-jakarta/",
     "/cnp-unp/jual-baja-cnp-di-sumur-batu-jakarta/",
-    "/cnp-unp/jual-baja-cnp-di-tanah-abang-jakarta/"
+    "/cnp-unp/jual-baja-cnp-di-tanah-abang-jakarta/",
+    "/cnp-unp/jual-baja-cnp-di-kemiri-muka-depok/",
+    "/cnp-unp/jual-baja-cnp-di-tanah-baru-depok/",
+    "/cnp-unp/jual-baja-cnp-di-tapos-depok/",
+    "/cnp-unp/jual-baja-cnp-di-telukjambe-karawang/",
+    "/cnp-unp/jual-baja-cnp-di-tomang-jakarta/",
+    "/cnp-unp/jual-baja-inp-di-bintaro-jakarta/",
+    "/cnp-unp/jual-baja-inp-di-bojong-purwakarta/",
+    "/cnp-unp/jual-baja-inp-di-cililitan-jakarta/",
+    "/cnp-unp/jual-baja-inp-di-genteng-bogor/",
+    "/cnp-unp/jual-baja-inp-di-gunung-sahari-jakarta/",
+    "/cnp-unp/jual-baja-inp-di-harjamukti-depok/"
   ],
   "failed": {
     "/cnp-unp/harga-terbaru-baja-cnp-di-bualan-januari/": 1,
@@ -103,8 +114,14 @@
     "/cnp-unp/jual-baja-cnp-di-cipulir-jakarta/": 2,
     "/cnp-unp/jual-baja-cnp-di-jatijajar-depok/": 1,
     "/cnp-unp/jual-baja-cnp-di-kemiri-muka-depok/": 1,
-    "/cnp-unp/jual-baja-cnp-di-matraman-jakarta/": 1,
-    "/cnp-unp/jual-baja-cnp-di-sindang-barang-bogor/": 1,
-    "/cnp-unp/jual-baja-cnp-di-sukasari-bogor/": 1
+    "/cnp-unp/jual-baja-cnp-di-matraman-jakarta/": 2,
+    "/cnp-unp/jual-baja-cnp-di-sindang-barang-bogor/": 2,
+    "/cnp-unp/jual-baja-cnp-di-sukasari-bogor/": 2,
+    "/cnp-unp/jual-baja-cnp-di-warakas-jakarta/": 1,
+    "/cnp-unp/jual-baja-inp-di-angke-jakarta/": 1,
+    "/cnp-unp/jual-baja-inp-di-beji-depok/": 1,
+    "/cnp-unp/jual-baja-inp-di-cibadak-bogor/": 1,
+    "/cnp-unp/jual-baja-inp-di-duren-sawit-jakarta/": 1,
+    "/cnp-unp/jual-baja-inp-di-gandaria-jakarta/": 1
   }
 }

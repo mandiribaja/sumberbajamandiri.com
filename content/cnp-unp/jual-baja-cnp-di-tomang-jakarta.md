@@ -1,7 +1,7 @@
 ---
 title: "Jual Baja CNP di Tomang Jakarta"
 date: "2024-07-08"
-lastmod: "2026-11-29"
+lastmod: "2026-12-01"
 categories: "cnp-unp"
 toc: true
 draft: false
@@ -10,22 +10,21 @@ description: "Jual Baja CNP di Tomang Jakarta – Sumber Baja Mandiri yaitu pili
 meta_title: "Jual Baja CNP di Tomang Jakarta | Sumber Baja Mandiri"
 focus_keyphrase: "jual baja cnp di tomang jakarta"
 ---
+**Jual Baja CNP di Tomang Jakarta** – Mencari solusi material konstruksi yang andal di Tomang Jakarta? Sumber Baja Mandiri hadir sebagai mitra terpercaya Anda. Kami menyediakan berbagai macam besi dan baja berkualitas tinggi, termasuk baja CNP, besi beton, wiremesh, besi hollow, dan baja profil lainnya. Keunggulan kami terletak pada komitmen untuk menyediakan produk yang memenuhi standar mutu dan harga yang kompetitif.
 
-**Jual Baja CNP di Tomang Jakarta** – Sumber Baja Mandiri yaitu pilihan tepat bagi Anda yang membutuhkan kebutuhan material besi Anda. Kami menyediakan produk berkualitas tinggi dengan harga terjangkau. Seperti besi ulir dan sejenisnya, menyediakan aneka bahan besi yang dapat memenuhi kebutuhan proyek konstruksi Anda.
-
-Kami memahami bahwa mencari tahu bahan besi yang bagus dan dapat dipercaya tidaklah mudah, meskipun begitu kami berkomitmen untuk memberikan produk-produk yang memenuhi standar standar kualitas tinggi dan harga terjangkau. Dalam perjalanan bisnis kami, kami telah bermitra dengan berbagai pihak kontraktor dan pengembang properti di berbagai wilayah, dan kami siap membantu dalam memenuhi permintaan bahan besi untuk proyek bangunan Anda.
+Kami mengerti betul tantangan dalam menemukan pemasok besi yang dapat diandalkan, terutama di area padat pembangunan seperti Tomang Jakarta. Oleh karena itu, kami hadir untuk menyederhanakan proses pengadaan material konstruksi Anda. Pengalaman bermitra dengan berbagai kontraktor dan pengembang properti di area ini memungkinkan kami memahami kebutuhan spesifik proyek-proyek di Tomang Jakarta.
 
 ![Jual Baja CNP di Tomang Jakarta](/images/cnp-unp/besi-inp-cnp-unp-15.png)
 
-## Beberapa jenis besi yang kami jual di Tomang Jakarta
+## Ragam Produk Besi dan Baja yang Kami Sediakan di Tomang Jakarta
 
-Di bawah ini adalah jenis-jenis besi yang kami jual dari stok yang melimpah yang cukup dari macam-macam merk beton. Cocok sekali untuk menunjang proyek pengerjaan bangunan para konsumen dan dibawah ini deskripsi spesifikasi secara detailnya.
+Berikut adalah daftar lengkap jenis besi dan baja berkualitas yang tersedia di stok kami, siap mendukung proyek konstruksi Anda di Tomang Jakarta. Kami menyediakan aneka merk beton ternama untuk memastikan Anda mendapatkan material yang sesuai kebutuhan dan anggaran.
 
 ![Jual Baja CNP di Tomang Jakarta](/images/polos-ulir/besi-polos-ulir-10.png)
 
 ### Besi Beton Polos
 
-Besi beton polos adalah varian besi beton yang tidak memiliki penguatan atau penguatan pada permukaannya. Berikut adalah ukuran dan keterangan besi beton polos yang tersedia:
+Besi beton polos adalah salah satu material dasar dalam konstruksi beton bertulang. Material ini digunakan untuk meningkatkan kekuatan tarik beton. Berikut adalah spesifikasi dan ukuran besi beton polos yang kami sediakan:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -38,7 +37,7 @@ Besi beton polos adalah varian besi beton yang tidak memiliki penguatan atau pen
 
 ### Besi Beton Ulir
 
-Besi beton ulir adalah tipe besi beton yang memiliki reinforcement pada sisi-sisinya. Tulangan ini berbentuk kemiringan, sehingga meningkatkan kekuatan bangunan beton. Berikut ini adalah spesifikasi dan keterangan besi beton ulir yang tersedia:
+Besi beton ulir, dengan permukaannya yang memiliki profil ulir, memberikan cengkeraman yang lebih kuat pada beton. Hal ini meningkatkan daya tahan dan kekuatan struktur bangunan secara signifikan. Berikut adalah spesifikasi dan ukuran besi beton ulir yang tersedia:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -49,13 +48,13 @@ Besi beton ulir adalah tipe besi beton yang memiliki reinforcement pada sisi-sis
 | 16 | 1.58 | 6 – 12 |
 | 20 | 2.47 | 6 – 12 |
 
-Harap dicatat spesifikasi dan detail besi beton polos dan ulir dapat berbeda tergantung pada keperluan pekerjaan pembangunan Anda. Jangan ragu hubungi tim kami di nomor telepon atau e-mail yang tersedia di halaman web kami untuk detail informasi mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Perlu diperhatikan bahwa spesifikasi dan detail besi beton polos dan ulir dapat disesuaikan dengan kebutuhan proyek Anda. Hubungi tim kami untuk mendapatkan informasi lebih detail atau konsultasi mengenai kebutuhan konstruksi Anda.
 
 ### Besi Wiremesh
 
 ![Jual Baja CNP di Tomang Jakarta](/images/wiremesh/wiremesh-ulir-19.png)
 
-Besi wiremesh adalah jenis besi berbentuk lembaran dengan struktur kawat baja yang dihubungkan dengan cara disusun dan dilas membentuk rangkaian. Wiremesh sering digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut adalah spesifikasi dan keterangan besi wiremesh yang tersedia:
+Besi wiremesh, atau jaring kawat baja, adalah material penting untuk memperkuat struktur beton seperti lantai, dinding, dan kolom. Konstruksinya yang terdiri dari kawat baja yang saling terhubung memberikan kekuatan tarik yang optimal. Berikut adalah spesifikasi dan keterangan besi wiremesh yang tersedia:
 
 | Ukuran (mm) | Berat (kg/m2) | Panjang (m) | Lebar (m) |
 | --- | --- | --- | --- |
@@ -66,35 +65,35 @@ Besi wiremesh adalah jenis besi berbentuk lembaran dengan struktur kawat baja ya
 | 10 x 10 | 16.67 | 2.4 – 5.4 | 1.2 – 2.4 |
 | 12 x 12 | 23.53 | 2.4 – 5.4 | 1.2 – 2.4 |
 
-Harap dicatat bahwa dimensi dan keterangan besi wiremesh dapat bervariasi tergantung pada tuntutan proyek konstruksi Anda. Silakan hubungi tim kami di kontak atau email yang tersedia di situs web kami untuk kabar tambahan mengenai produk kami atau untuk pertimbangan mengenai tuntutan konstruksi Anda.
+Dimensi dan spesifikasi besi wiremesh dapat bervariasi sesuai dengan kebutuhan proyek Anda. Jangan ragu untuk menghubungi tim kami untuk informasi lebih lanjut atau konsultasi mengenai kebutuhan konstruksi Anda.
 
-#### Ukuran Material besi Wiremesh untuk Cor Dak Lantai
+#### Ukuran Material Besi Wiremesh untuk Cor Dak Lantai
 
-Besi wiremesh biasanya digunakan sebagai penguat pada konstruksi beton seperti pelat lantai, kolom, dan dinding. Bagi cor dak lantai, ukuran besi wiremesh yang cocok bergantung pada beban yang akan ditopang oleh lantai tersebut. Di bawah ini adalah beberapa ukuran besi wiremesh yang cocok untuk cor dak lantai:
+Ketika menggunakan besi wiremesh untuk cor dak lantai, pemilihan ukuran yang tepat sangat penting untuk memastikan kekuatan dan ketahanan lantai. Berikut adalah beberapa ukuran yang umum digunakan:
 
 - Ukuran 5 x 5 dengan tebal besi 6 mm
 - Ukuran 6 x 6 dengan tebal besi 6 – 7 mm
 - Ukuran 7 x 7 dengan tebal besi 7 – 8 mm
 - Ukuran 8 x 8 dengan tebal besi 8 – 9 mm
 
-Harap dicatat bahwa dimensi besi wiremesh yang sesuai untuk cor dak lantai dapat bervariasi tergantung pada muatan yang dibebankan dan persyaratan proyek konstruksi Anda. Anda bisa hubungi tim kami di telepon atau email yang tersedia di situs web kami untuk informasi lebih lanjut tentang produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Penentuan ukuran besi wiremesh untuk cor dak lantai yang paling sesuai bergantung pada beban yang akan ditopang oleh lantai dan persyaratan proyek Anda. Tim kami siap membantu Anda dalam memilih ukuran yang tepat.
 
 #### Ukuran Besi Wiremesh pada Pagar
 
-Material besi wiremesh bisa digunakan sebagai komponen untuk membuat pagar. Ukuran besi wiremesh yang cocok untuk pagar tergantung pada fungsi dan kebutuhan pagar tersebut. Di bawah ini adalah beberapa ukuran besi wiremesh yang cocok untuk membuat pagar:
+Besi wiremesh juga kerap digunakan sebagai material utama dalam pembuatan pagar. Ukuran yang tepat akan memastikan pagar kokoh dan aman. Berikut adalah beberapa ukuran yang direkomendasikan:
 
 - Ukuran 5 x 5 dengan tebal besi 4 – 5 mm
 - Ukuran 6 x 6 dengan tebal besi 5 – 6 mm
 - Ukuran 7 x 7 dengan tebal besi 6 – 7 mm
 - Ukuran 8 x 8 dengan tebal besi 7 – 8 mm
 
-Mohon diingat bahwa dimensi besi wiremesh yang cocok untuk pagar dapat bervariasi tergantung pada tujuan dan persyaratan pagar Anda. Anda bisa kontak tim kami di nomor telepon atau email yang tersedia di situs web kami untuk informasi lebih lanjut mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Penting untuk menyesuaikan ukuran besi wiremesh dengan fungsi dan persyaratan spesifik pagar Anda. Hubungi tim kami untuk mendapatkan rekomendasi terbaik.
 
 ### Besi Hollow
 
 ![Jual Baja CNP di Tomang Jakarta](/images/hollow/besi-hollow-6.png)
 
-Besi hollow merupakan jenis besi berongga dengan bentuk penampang yang variatif, seperti persegi dan persegi panjang. Material besi hollow sering digunakan sebagai bahan konstruksi untuk struktur bangunan seperti kolom, balok, dan rangka atap. Di bawah ini adalah beberapa dimensi besi hollow yang umum digunakan:
+Besi hollow, dengan bentuk penampang berongga, menawarkan kombinasi ideal antara kekuatan dan ringan. Material ini sering digunakan dalam konstruksi rangka bangunan, kolom, dan balok. Berikut adalah beberapa dimensi besi hollow yang umum digunakan:
 
 - Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
@@ -107,7 +106,25 @@ Besi hollow merupakan jenis besi berongga dengan bentuk penampang yang variatif,
 - Besi Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
 
-Mohon diingat bahwa dimensi besi hollow dapat berbeda bergantung pada kebutuhan proyek konstruksi Anda. Anda bisa kontak tim kami di nomor telepon atau surel yang tersedia di situs web kami untuk keteranga tambahan mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Dimensi besi hollow yang sesuai akan berbeda-beda tergantung pada kebutuhan proyek konstruksi Anda. Untuk informasi lebih lanjut mengenai produk dan harga, silakan hubungi tim kami. 
+<table class="table">
+  <caption>Spesifikasi Baja CNP</caption>
+  <thead>
+    <tr><th>Ukuran (mm)</th><th>Tebal (mm)</th><th>Panjang (m)</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>30</td><td>3.2</td><td>6</td></tr>
+    <tr><td>30</td><td>4.5</td><td>6</td></tr>
+    <tr><td>40</td><td>3.2</td><td>6</td></tr>
+    <tr><td>40</td><td>4.5</td><td>6</td></tr>
+    <tr><td>50</td><td>3.2</td><td>6</td></tr>
+    <tr><td>50</td><td>4.5</td><td>6</td></tr>
+    <tr><td>60</td><td>3.2</td><td>6</td></tr>
+    <tr><td>60</td><td>4.5</td><td>6</td></tr>
+  </tbody>
+</table>
+
+Dengan pengalaman bertahun-tahun melayani proyek-proyek di Tomang Jakarta dan sekitarnya, Sumber Baja Mandiri siap menjadi mitra terpercaya Anda. Untuk informasi lebih lanjut mengenai harga dan ketersediaan produk, atau untuk berkonsultasi mengenai kebutuhan material konstruksi Anda, silakan hubungi kami sekarang juga.
 
 ### Baja CNP
 
