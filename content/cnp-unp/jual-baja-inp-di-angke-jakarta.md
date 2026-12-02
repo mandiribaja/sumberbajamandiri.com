@@ -1,7 +1,7 @@
 ---
 title: "Jual Baja INP di Angke Jakarta"
 date: "2024-05-08"
-lastmod: "2026-11-29"
+lastmod: "2026-12-02"
 categories: "cnp-unp"
 toc: true
 draft: false
@@ -10,22 +10,21 @@ description: "Jual Baja INP di Angke Jakarta – Sumber Baja Mandiri merupakan j
 meta_title: "Jual Baja INP di Angke Jakarta | Sumber Baja Mandiri"
 focus_keyphrase: "jual baja inp di angke jakarta"
 ---
+**Jual Baja INP di Angke Jakarta** – Membangun infrastruktur yang kokoh di Angke Jakarta? Sumber Baja Mandiri adalah mitra terpercaya Anda. Kami menyediakan berbagai kebutuhan material besi, mulai dari besi beton hingga baja profil, dengan kualitas terjamin dan harga yang kompetitif. Kami hadir untuk memastikan proyek Anda terlaksana dengan baik, dari fondasi hingga struktur utama.
 
-**Jual Baja INP di Angke Jakarta** – Sumber Baja Mandiri merupakan jawaban yang tepat bagi Anda yang membutuhkan persyaratan bahan besi Anda. Kami menawarkan barang yang bagus dengan harga yang kompetitif. Mulai dari besi ulir, menyediakan berbagai jenis material besi yang siap memenuhi permintaan proyek bangunan Anda.
-
-Kami memahami bahwa mencari bahan besi yang bagus dan dapat dipercaya tidaklah mudah, namun kami bertekad untuk memasok produk-produk yang memenuhi standar mutu yang tinggi dan harga yang bersaing. Dalam pengalaman kami dalam industri, kami telah bekerja sama dengan sejumlah besar kontraktor dan pengembang di berbagai daerah, serta kami tersedia untuk membantu Anda dalam memenuhi permintaan bahan besi untuk proyek bangunan Anda.
+Mencari pemasok besi yang andal bisa menjadi tantangan tersendiri. Kami memahami hal ini, dan berkomitmen untuk menyediakan produk yang memenuhi standar kualitas tertinggi, didukung oleh layanan yang responsif. Pengalaman bertahun-tahun dalam industri konstruksi menjadikan kami partner yang tepat untuk kontraktor dan pengembang di Angke Jakarta dan sekitarnya. Mari wujudkan proyek Anda dengan bahan bangunan terbaik!
 
 ![Jual Baja INP di Angke Jakarta](/images/cnp-unp/besi-inp-cnp-unp-17.png)
 
-## Beberapa jenis besi yang kami jual di Angke Jakarta
+## Ragam Produk Besi yang Tersedia di Angke Jakarta
 
-Di bawah ini adalah beberapa jenis besi yang kami jual dari stok yang tersedia yang banyak dari berbagai merek beton. Sangat tepat untuk mendukung proyek konstruksi bangunan Anda dan ini keterangan spesifikasi secara komplitnya.
+Kami menyediakan beragam jenis besi untuk menunjang kesuksesan proyek konstruksi Anda. Persediaan kami lengkap, dari berbagai merek terkemuka dengan spesifikasi yang detail. Berikut adalah beberapa produk unggulan kami:
 
 ![Jual Baja INP di Angke Jakarta](/images/polos-ulir/besi-polos-ulir-32.png)
 
 ### Besi Beton Polos
 
-Besi beton polos adalah jenis besi beton yang enggak memiliki tulangan atau reinforcement pada permukaannya. Di bawah ini adalah spesifikasi dan keterangan besi beton polos yang dijual:
+Besi beton polos, tanpa reinforcement pada permukaannya, adalah pilihan ekonomis untuk berbagai aplikasi konstruksi. Berikut spesifikasi besi beton polos yang kami sediakan:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -38,7 +37,7 @@ Besi beton polos adalah jenis besi beton yang enggak memiliki tulangan atau rein
 
 ### Besi Beton Ulir
 
-Material beton ulir adalah tipe besi beton yang memiliki reinforcement pada bagian luarnya. Tulangan ini berbentuk kemiringan, sehingga menguatkan konstruksi beton. Di bawah ini adalah dimensi dan keterangan besi beton ulir yang tersedia:
+Besi beton ulir dengan permukaannya yang berulir menawarkan kekuatan tarik yang lebih baik, ideal untuk konstruksi yang membutuhkan daya tahan tinggi. Detail besi beton ulir yang tersedia adalah:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -49,13 +48,13 @@ Material beton ulir adalah tipe besi beton yang memiliki reinforcement pada bagi
 | 16 | 1.58 | 6 – 12 |
 | 20 | 2.47 | 6 – 12 |
 
-Mohon dicatat dimensi dan detail besi beton polos dan ulir dapat berbeda sesuai pada keperluan pekerjaan pembangunan Anda. Silakan hubungi grup kami di telp atau email yang tersedia di halaman web kami untuk informasi lebih lanjut mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Perlu diingat bahwa dimensi dan spesifikasi besi beton polos dan ulir dapat disesuaikan dengan kebutuhan spesifik proyek Anda. Jangan ragu untuk menghubungi tim kami melalui telepon atau email yang tertera di situs web kami untuk konsultasi lebih lanjut mengenai produk kami dan kebutuhan konstruksi Anda.
 
 ### Besi Wiremesh
 
 ![Jual Baja INP di Angke Jakarta](/images/wiremesh/wiremesh-ulir-16.png)
 
-Besi wiremesh adalah jenis besi berbentuk lembaran dengan susunan kawat baja yang dihubungkan dengan cara disusun dan dilas membentuk saringan. Wiremesh sering digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut adalah spesifikasi dan keterangan besi wiremesh yang tersedia:
+Besi wiremesh, berupa lembaran kawat baja yang diikat melalui las, menawarkan solusi praktis untuk memperkuat struktur beton. Material ini banyak digunakan pada pelat lantai, kolom, dan dinding. Berikut spesifikasi besi wiremesh yang kami sediakan:
 
 | Ukuran (mm) | Berat (kg/m2) | Panjang (m) | Lebar (m) |
 | --- | --- | --- | --- |
@@ -66,35 +65,35 @@ Besi wiremesh adalah jenis besi berbentuk lembaran dengan susunan kawat baja yan
 | 10 x 10 | 16.67 | 2.4 – 5.4 | 1.2 – 2.4 |
 | 12 x 12 | 23.53 | 2.4 – 5.4 | 1.2 – 2.4 |
 
-Harap dicatat bahwa ukuran dan spesifikasi besi wiremesh dapat bervariasi tergantung pada permintaan proyek konstruksi Anda. Silakan hubungi tim kami di kontak atau email yang tersedia di website kami untuk detail mengenai produk kami atau untuk pertimbangan mengenai tuntutan konstruksi Anda.
+Ukuran dan spesifikasi besi wiremesh dapat bervariasi tergantung pada kebutuhan proyek Anda. Silakan hubungi tim kami melalui kontak atau email yang tersedia di website kami untuk informasi lebih detail mengenai produk kami atau untuk mendapatkan konsultasi terkait kebutuhan konstruksi Anda.
 
 #### Dimensi Besi Wiremesh untuk Cor Dak Lantai
 
-Material besi wiremesh biasanya digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Bagi cor dak lantai, ukuran besi wiremesh yang cocok bergantung pada muatan yang akan ditopang oleh lantai tersebut. Di bawah ini adalah beberapa dimensi besi wiremesh yang sesuai untuk cor dak lantai:
+Besi wiremesh berperan penting dalam memperkuat cor dak lantai. Pemilihan ukuran yang tepat bergantung pada beban yang akan ditopang oleh lantai. Berikut beberapa ukuran yang umum digunakan:
 
 - Ukuran 5 x 5 dengan tebal besi 6 mm
 - Ukuran 6 x 6 dengan tebal besi 6 – 7 mm
 - Ukuran 7 x 7 dengan tebal besi 7 – 8 mm
 - Ukuran 8 x 8 dengan tebal besi 8 – 9 mm
 
-Harap dicatat bahwa ukuran besi wiremesh yang cocok untuk cor dak lantai dapat berbeda tergantung pada beban yang ditopang dan kebutuhan proyek konstruksi Anda. Silakan hubungi tim kami di nomor telepon atau surel yang tersedia di situs web kami untuk keteranga tambahan mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Ukuran besi wiremesh yang paling sesuai untuk aplikasi cor dak lantai akan bergantung pada beban yang ditopang dan persyaratan proyek Anda. Hubungi tim kami di nomor telepon atau email yang tertera di situs web kami untuk mendapatkan informasi lebih lanjut atau konsultasi khusus.
 
-#### Ukuran Besi Wiremesh pada Pagar
+#### Ukuran Besi Wiremesh untuk Pagar
 
-Material besi wiremesh bisa digunakan sebagai bahan untuk membuat pagar. Ukuran besi wiremesh yang cocok untuk pagar tergantung pada fungsi dan kebutuhan pagar tersebut. Berikut adalah beberapa ukuran besi wiremesh yang cocok untuk membuat pagar:
+Besi wiremesh juga merupakan pilihan yang baik untuk pembuatan pagar yang kuat dan tahan lama. Ukuran yang tepat bergantung pada fungsi dan kebutuhan pagar tersebut. Berikut beberapa opsi ukuran yang tersedia:
 
 - Ukuran 5 x 5 dengan tebal besi 4 – 5 mm
 - Ukuran 6 x 6 dengan tebal besi 5 – 6 mm
 - Ukuran 7 x 7 dengan tebal besi 6 – 7 mm
 - Ukuran 8 x 8 dengan tebal besi 7 – 8 mm
 
-Harap dicatat bahwa dimensi besi wiremesh yang cocok untuk pagar dapat berbeda tergantung pada tujuan dan kebutuhan pagar Anda. Anda bisa kontak tim kami di no telp atau surel yang tersedia di situs web kami untuk keteranga tambahan mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Penentuan ukuran besi wiremesh yang paling ideal untuk pagar Anda akan dipengaruhi oleh tujuan penggunaan dan kebutuhan spesifik proyek Anda. Silakan hubungi tim kami di nomor telepon atau email yang tertera di situs web kami untuk informasi lebih lanjut atau konsultasi ahli.
 
-### Material besi Hollow
+### Material Besi Hollow
 
 ![Jual Baja INP di Angke Jakarta](/images/hollow/besi-hollow-16.png)
 
-Besi hollow merupakan jenis besi kosong dengan bentuk penampang yang variatif, seperti persegi dan persegi panjang. Material besi hollow sering digunakan sebagai komponen pembangunan untuk struktur bangunan seperti kolom, balok, dan rangka atap. Di bawah ini adalah beberapa ukuran besi hollow yang umum digunakan:
+Besi hollow, atau besi pipa, hadir dalam berbagai bentuk penampang (persegi, persegi panjang) dan banyak digunakan dalam konstruksi sebagai komponen struktural, seperti kolom, balok, dan rangka atap. Berikut adalah beberapa dimensi besi hollow yang umum:
 
 - Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
@@ -107,7 +106,20 @@ Besi hollow merupakan jenis besi kosong dengan bentuk penampang yang variatif, s
 - Besi Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
 
-Harap dicatat bahwa ukuran besi hollow dapat bervariasi tergantung pada persyaratan proyek konstruksi Anda. Anda bisa kontak tim kami di telepon atau email yang tersedia di website kami untuk informasi lebih lanjut mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Dimensi besi hollow yang tersedia dapat disesuaikan dengan kebutuhan proyek Anda. Informasi lebih lanjut mengenai produk kami atau konsultasi kebutuhan konstruksi, silakan hubungi tim kami melalui telepon atau email yang tertera di situs web kami. 
+<table class="table">
+  <caption>Daftar Spesifikasi Baja INP</caption>
+  <thead>
+    <tr><th>Ukuran (mm)</th><th>Tinggi (h)</th><th>Lebar (b)</th><th>Tebal Flens (tf)</th><th>Tebal Sayap (tw)</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>50</td><td>50</td><td>5</td><td>5.5</td><td>6.5</td></tr>
+    <tr><td>65</td><td>65</td><td>6</td><td>7</td><td>8</td></tr>
+  </tbody>
+</table>
+
+
+Untuk informasi harga terbaru dan penawaran spesial di Angke Jakarta, silakan lihat [[[PLACEHOLDER_N]]] atau hubungi kami sekarang juga. Kami siap membantu Anda mewujudkan proyek konstruksi yang solid dan berkualitas!
 
 ### Baja INP
 
