@@ -1,7 +1,7 @@
 ---
 title: "Jual Baja UNP di Pasir Jaya Bogor"
 date: "2024-08-21"
-lastmod: "2026-11-29"
+lastmod: "2026-12-05"
 categories: "cnp-unp"
 toc: true
 draft: false
@@ -10,35 +10,21 @@ description: "Jual Baja UNP di Pasir Jaya Bogor – Sumber Baja Mandiri yaitu pi
 meta_title: "Jual Baja UNP di Pasir Jaya Bogor | Sumber Baja Mandiri"
 focus_keyphrase: "jual baja unp di pasir jaya bogor"
 ---
+**Jual Baja UNP di Pasir Jaya Bogor** – Mencari solusi pengadaan baja UNP yang tepat di Pasir Jaya Bogor? Sumber Baja Mandiri hadir sebagai mitra terpercaya Anda. Kami menyediakan beragam pilihan baja UNP berkualitas tinggi dengan harga kompetitif, didukung layanan yang responsif untuk memastikan kelancaran proyek konstruksi Anda.
 
-**Jual Baja UNP di Pasir Jaya Bogor** – Sumber Baja Mandiri yaitu pilihan tepat bagi Anda yang membutuhkan permintaan bahan besi Anda. Kami menawarkan produk berkualitas tinggi dengan harga terjangkau. Seperti besi siku dan sejenisnya, tersedia berbagai pilihan bahan besi yang bisa memenuhi kebutuhan proyek konstruksi Anda.
-
-Kami memahami bahwa menemukan bahan besi yang bagus dan dapat dipercaya tidaklah mudah, tetapi kami bertekad untuk memasok material-material yang memenuhi standar persyaratan kualitas yang tinggi dan harga terjangkau. Dalam pengalaman kami dalam industri, kami telah bermitra dengan sejumlah besar kontraktor dan pengembang di seluruh penjuru wilayah, serta kami siap membantu Anda dalam memenuhi kebutuhan material besi untuk proyek konstruksi Anda.
+Kebutuhan material konstruksi yang andal adalah kunci keberhasilan setiap proyek. Di Sumber Baja Mandiri, kami memahami hal tersebut. Pengalaman bertahun-tahun di industri memungkinkan kami bermitra dengan banyak kontraktor dan pengembang di wilayah ini, serta selalu siap mendukung proyek Anda dengan material besi dan baja berspesifikasi tinggi.
 
 ![Jual Baja UNP di Pasir Jaya Bogor](/images/cnp-unp/besi-inp-cnp-unp-18.png)
 
-## Beberapa jenis besi yang kami jual di Pasir Jaya Bogor
+## Ragam Pilihan Besi dan Baja Berkualitas di Pasir Jaya Bogor
 
-Di bawah ini adalah jenis-jenis besi yang kami jual dengan ketersediaan stok yang memadai dari macam-macam brand beton. Cocok sekali untuk menunjang proyek pembangunan bangunan Anda dan ini keterangan spesifikasi secara detailnya.
+Kami menyediakan berbagai jenis besi dan baja untuk memenuhi kebutuhan konstruksi Anda di Pasir Jaya Bogor. Berikut adalah daftar lengkap produk yang kami tawarkan, lengkap dengan detail spesifikasinya.
 
 ![Jual Baja UNP di Pasir Jaya Bogor](/images/polos-ulir/besi-polos-ulir-7.png)
 
-### Besi Beton Polos
+### Besi Beton Polos: Fondasi Konstruksi yang Kuat
 
-Besi beton polos adalah jenis besi beton yang enggak memiliki reinforcement atau reinforcement pada permukaannya. Di bawah ini adalah dimensi dan spesifikasi besi beton polos yang dijual:
-
-| Diameter (mm) | Berat (kg/m) | Panjang (m) |
-| --- | --- | --- |
-| 6 | 0.222 | 6 – 12 |
-| 8 | 0.395 | 6 – 12 |
-| 10 | 0.617 | 6 – 12 |
-| 12 | 0.888 | 6 – 12 |
-| 16 | 1.58 | 6 – 12 |
-| 20 | 2.47 | 6 – 12 |
-
-### Besi Beton Ulir
-
-Material beton ulir adalah varian besi beton yang memiliki tulangan pada sisi-sisinya. Tulangan ini berbentuk ulir, sehingga memperkuat konstruksi beton. Berikut adalah spesifikasi dan keterangan besi beton ulir yang dapat diperoleh:
+Besi beton polos, tanpa reinforcement tambahan pada permukaannya, tetap menjadi pilihan penting untuk berbagai aplikasi konstruksi. Berikut spesifikasi besi beton polos yang tersedia:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -49,13 +35,24 @@ Material beton ulir adalah varian besi beton yang memiliki tulangan pada sisi-si
 | 16 | 1.58 | 6 – 12 |
 | 20 | 2.47 | 6 – 12 |
 
-Mohon dicatat spesifikasi dan keterangan besi beton polos dan ulir dapat bervariasi tergantung pada permintaan pekerjaan konstruksi Anda. Silakan hubungi kelompok kami di nomor telepon atau surel yang tersedia di website kami untuk detail informasi mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+### Besi Beton Ulir: Kekuatan dan Ketahanan Optimal
 
-### Besi Wiremesh
+Dengan tulangan berbentuk ulir yang memberikan cengkraman superior pada beton, besi beton ulir adalah solusi ideal untuk konstruksi yang membutuhkan kekuatan tinggi. Tersedia dengan berbagai spesifikasi:
 
-![Jual Baja UNP di Pasir Jaya Bogor](/images/wiremesh/wiremesh-ulir-13.png)
+| Diameter (mm) | Berat (kg/m) | Panjang (m) |
+| --- | --- | --- |
+| 6 | 0.222 | 6 – 12 |
+| 8 | 0.395 | 6 – 12 |
+| 10 | 0.617 | 6 – 12 |
+| 12 | 0.888 | 6 – 12 |
+| 16 | 1.58 | 6 – 12 |
+| 20 | 2.47 | 6 – 12 |
 
-Besi wiremesh adalah jenis besi berbentuk lembaran dengan rangkaian kawat baja yang dihubungkan dengan cara disusun dan dilas membentuk jaring-jaring. Wiremesh sering digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut adalah dimensi dan keterangan besi wiremesh yang tersedia:
+Untuk informasi lebih detail mengenai spesifikasi besi beton polos dan ulir, atau untuk penyesuaian dengan kebutuhan spesifik proyek Anda, jangan ragu untuk menghubungi tim kami melalui telepon atau email yang tercantum di website.
+
+### Besi Wiremesh: Penguat Struktur Beton yang Efisien
+
+Besi wiremesh, dengan jaring kawat baja yang dilas membentuk lembaran, berfungsi sebagai penguat efektif pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut dimensi dan spesifikasi yang kami sediakan:
 
 | Ukuran (mm) | Berat (kg/m2) | Panjang (m) | Lebar (m) |
 | --- | --- | --- | --- |
@@ -66,35 +63,33 @@ Besi wiremesh adalah jenis besi berbentuk lembaran dengan rangkaian kawat baja y
 | 10 x 10 | 16.67 | 2.4 – 5.4 | 1.2 – 2.4 |
 | 12 x 12 | 23.53 | 2.4 – 5.4 | 1.2 – 2.4 |
 
-Harap dicatat bahwa ukuran dan detail besi wiremesh dapat bervariasi tergantung pada kebutuhan proyek konstruksi Anda. Silakan hubungi tim kami di kontak atau email yang tersedia di halaman web kami untuk detail mengenai produk kami atau untuk pertimbangan mengenai tuntutan konstruksi Anda.
+Silakan hubungi tim kami untuk detail lebih lanjut mengenai ukuran dan spesifikasi besi wiremesh yang sesuai dengan proyek konstruksi Anda.
 
 #### Dimensi Besi Wiremesh untuk Cor Dak Lantai
 
-Besi wiremesh sering digunakan sebagai perkuatan pada struktur beton seperti pelat lantai, kolom, dan dinding. Bagi cor dak lantai, ukuran besi wiremesh yang cocok bergantung pada beban yang akan dibebankan oleh lantai tersebut. Di bawah ini adalah beberapa dimensi besi wiremesh yang sesuai untuk cor dak lantai:
+Pemilihan ukuran besi wiremesh yang tepat sangat krusial untuk kekuatan dan keamanan cor dak lantai Anda. Berikut rekomendasi dimensi yang umum digunakan:
 
 - Ukuran 5 x 5 dengan tebal besi 6 mm
 - Ukuran 6 x 6 dengan tebal besi 6 – 7 mm
 - Ukuran 7 x 7 dengan tebal besi 7 – 8 mm
 - Ukuran 8 x 8 dengan tebal besi 8 – 9 mm
 
-Mohon diingat bahwa ukuran besi wiremesh yang cocok untuk cor dak lantai dapat bervariasi bergantung pada beban yang ditopang dan kebutuhan proyek konstruksi Anda. Anda bisa kontak tim kami di telepon atau email yang tersedia di website kami untuk keteranga tambahan tentang produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Konsultasikan kebutuhan spesifik proyek Anda dengan tim kami melalui telepon atau email untuk rekomendasi yang paling akurat.
 
 #### Dimensi Besi Wiremesh untuk Pagar
 
-Besi wiremesh dapat digunakan sebagai bahan untuk membuat pagar. Dimensi besi wiremesh yang cocok untuk pagar tergantung pada fungsi dan kebutuhan pagar tersebut. Di bawah ini adalah beberapa ukuran besi wiremesh yang cocok untuk membuat pagar:
+Besi wiremesh juga adalah pilihan populer untuk pembuatan pagar yang kuat dan tahan lama. Berikut adalah beberapa ukuran yang sering digunakan:
 
 - Ukuran 5 x 5 dengan tebal besi 4 – 5 mm
 - Ukuran 6 x 6 dengan tebal besi 5 – 6 mm
 - Ukuran 7 x 7 dengan tebal besi 6 – 7 mm
 - Ukuran 8 x 8 dengan tebal besi 7 – 8 mm
 
-Mohon diingat bahwa ukuran besi wiremesh yang cocok untuk pagar dapat berbeda bergantung pada tujuan dan persyaratan pagar Anda. Anda bisa hubungi tim kami di no telp atau email yang tersedia di situs web kami untuk keteranga tambahan tentang produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Hubungi kami untuk mendapatkan informasi lebih lengkap dan rekomendasi ukuran besi wiremesh yang sesuai dengan fungsi dan desain pagar Anda.
 
-### Besi Hollow
+### Besi Hollow: Solusi Struktural Ringan dan Kuat
 
-![Jual Baja UNP di Pasir Jaya Bogor](/images/hollow/besi-hollow-6.png)
-
-Besi hollow merupakan jenis besi kosong dengan bentuk penampang yang variatif, seperti persegi dan persegi panjang. Material besi hollow sering digunakan sebagai bahan konstruksi untuk struktur bangunan seperti kolom, balok, dan rangka atap. Berikut adalah beberapa ukuran besi hollow yang umum digunakan:
+Besi hollow, dengan bentuk penampang persegi atau persegi panjang yang kosong, banyak digunakan sebagai material konstruksi untuk kolom, balok, dan rangka atap. Berikut adalah beberapa ukuran yang paling sering dicari:
 
 - Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
@@ -107,7 +102,13 @@ Besi hollow merupakan jenis besi kosong dengan bentuk penampang yang variatif, s
 - Besi Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
 
-Harap dicatat bahwa ukuran besi hollow dapat berbeda tergantung pada persyaratan proyek konstruksi Anda. Anda bisa kontak tim kami di telepon atau surel yang tersedia di website kami untuk keteranga tambahan mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Untuk pilihan ukuran besi hollow yang paling sesuai dengan kebutuhan proyek Anda di Pasir Jaya Bogor, silakan hubungi tim kami melalui telepon atau email. Kami siap membantu!
+
+![Jual Baja UNP di Pasir Jaya Bogor](/images/hollow/besi-hollow-6.png)
+
+![Jual Baja UNP di Pasir Jaya Bogor](/images/wiremesh/wiremesh-ulir-13.png)
+
+Untuk informasi harga terbaru dan penawaran khusus di Pasir Jaya Bogor, silakan lihat tabel harga kami [[[PLACEHOLDER_N]]] atau hubungi kami langsung. Kami berkomitmen untuk memberikan solusi bahan bangunan terbaik untuk kesuksesan proyek Anda. [Harga Terbaru Baja UNP di Bualan Agustus](/cnp-unp/harga-terbaru-baja-unp-di-bualan-agustus/)
 
 ### Baja UNP
 

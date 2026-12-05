@@ -1,7 +1,7 @@
 ---
 title: "Jual Besi CNP di Loji Bogor"
 date: "2024-08-16"
-lastmod: "2026-11-29"
+lastmod: "2026-12-05"
 categories: "cnp-unp"
 toc: true
 draft: false
@@ -10,37 +10,23 @@ description: "Jual Besi CNP di Loji Bogor – Selamat datang di distributor besi
 meta_title: "Jual Besi CNP di Loji Bogor | Sumber Baja Mandiri"
 focus_keyphrase: "jual besi cnp di loji bogor"
 ---
+**Jual Besi CNP di Loji Bogor** – Mencari pemasok besi dan baja terpercaya untuk proyek Anda di Loji Bogor? Sumber Baja Mandiri adalah solusi tepat. Kami menyediakan berbagai macam besi konstruksi berkualitas, termasuk besi beton, besi L, pipa besi, besi WF, dan masih banyak lagi. Dengan pengalaman bertahun-tahun, kami berkomitmen memberikan material terbaik untuk fondasi bangunan Anda.
 
-**Jual Besi CNP di Loji Bogor** – Selamat datang di distributor besi terpercaya yang menyediakan beragam barang besi berkualitas bagi keperluan proyek konstruksi Anda. Perusahaan kami menawarkan berbagai macam jenis besi, mulai dari besi beton, besi L, Pipa kotak, besi WF, beserta varian lainnya.
+Kualitas adalah prioritas utama kami. Setiap produk besi yang kami jual melalui proses seleksi yang ketat, memastikan Anda menerima material yang kuat, tahan lama, dan sesuai dengan standar konstruksi. Kami memahami bahwa kekuatan sebuah bangunan dimulai dari pemilihan material yang tepat.
 
-Dalam menawarkan produk besi, kami selalu memperhatikan standar kualitas dan ketahanannya. Semua komoditas yang dijual melalui pemilihan yang ketat, sehingga Anda mendapatkan produk besi yang berkualitas baik dan tahan lama
-
-Tidak hanya itu, tim kami juga melakukan jasa pengiriman menuju seluruh daerah di Jakarta, Bogor, Depok, Tangerang, dan Bekasi, daerah jawa barat dan wilayah banten, dengan honorarium yang terjangkau. Tim kami akan menjamin bahwa barang yang dipesan akan sampai ke lokasi Anda dengan selamat dan tepat waktu.
+Selain penyediaan material, kami juga melayani pengiriman ke seluruh wilayah Jakarta, Bogor, Depok, Tangerang, dan Bekasi, serta area Jawa Barat dan Banten. Kami menawarkan tarif pengiriman yang kompetitif dan layanan yang andal, memastikan pesanan Anda sampai di lokasi proyek di Loji Bogor dengan aman dan tepat waktu.
 
 ![Jual Besi CNP di Loji Bogor](/images/cnp-unp/besi-inp-cnp-unp-7.png)
 
-## Beberapa jenis besi yang kami jual di Loji Bogor
+## Ragam Pilihan Besi Konstruksi di Loji Bogor
 
-Di bawah ini adalah beberapa jenis besi yang tersedia di perusahaan kami dengan stok yang tersedia yang cukup dari macam-macam merek beton. Sangat tepat untuk mendukung proyek konstruksi bangunan Anda dan berikut ini penjelasan spesifikasi secara detailnya.
+Sumber Baja Mandiri menyediakan beragam jenis besi yang siap mendukung proyek konstruksi Anda di Loji Bogor. Kami memiliki stok yang memadai dari berbagai merek terkemuka. Berikut penjelasan detail mengenai spesifikasi masing-masing material:
 
 ![Jual Besi CNP di Loji Bogor](/images/polos-ulir/besi-polos-ulir-24.png)
 
-### Besi Beton Polos
+### Besi Beton Polos: Fondasi yang Kokoh
 
-Material beton polos adalah jenis besi beton yang tanpa memiliki tulangan atau tulangan pada permukaannya. Berikut ini adalah dimensi dan keterangan besi beton polos yang ada:
-
-| Diameter (mm) | Berat (kg/m) | Panjang (m) |
-| --- | --- | --- |
-| 6 | 0.222 | 6 – 12 |
-| 8 | 0.395 | 6 – 12 |
-| 10 | 0.617 | 6 – 12 |
-| 12 | 0.888 | 6 – 12 |
-| 16 | 1.58 | 6 – 12 |
-| 20 | 2.47 | 6 – 12 |
-
-### Besi Beton Ulir
-
-Besi beton ulir adalah jenis besi beton yang memiliki penguatan pada bagian luarnya. Tulangan ini berbentuk kemiringan, sehingga memperkuat konstruksi beton. Di bawah ini adalah ukuran dan detail besi beton ulir yang ada:
+Besi beton polos adalah material penting dalam konstruksi beton tanpa adanya tulangan atau penguatan pada permukaannya. Berikut adalah detail dimensi yang tersedia:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -51,13 +37,26 @@ Besi beton ulir adalah jenis besi beton yang memiliki penguatan pada bagian luar
 | 16 | 1.58 | 6 – 12 |
 | 20 | 2.47 | 6 – 12 |
 
-Mohon dicatat dimensi dan keterangan besi beton polos dan ulir dapat bervariasi sesuai pada keperluan pekerjaan pengerjaan Anda. Silakan hubungi tim kami di telepon atau surel yang tersedia di website kami untuk penjelasan lebih jauh mengenai produk kami atau untuk konsultasi mengenai keperluan konstruksi Anda.
+### Besi Beton Ulir: Kekuatan dan Daya Tahan Optimal
 
-### Besi Wiremesh
+Besi beton ulir dirancang untuk memberikan kekuatan ekstra pada struktur beton. Permukaannya memiliki ulir yang memberikan daya rekat lebih baik dengan beton. Berikut adalah ukuran dan detail besi beton ulir yang kami sediakan:
+
+| Diameter (mm) | Berat (kg/m) | Panjang (m) |
+| --- | --- | --- |
+| 6 | 0.222 | 6 – 12 |
+| 8 | 0.395 | 6 – 12 |
+| 10 | 0.617 | 6 – 12 |
+| 12 | 0.888 | 6 – 12 |
+| 16 | 1.58 | 6 – 12 |
+| 20 | 2.47 | 6 – 12 |
+
+Untuk informasi lebih lanjut mengenai dimensi yang sesuai dengan kebutuhan proyek Anda, jangan ragu untuk menghubungi tim kami melalui telepon atau email yang tertera di website kami. Kami siap membantu menyarankan solusi terbaik untuk konstruksi Anda di Loji Bogor.
+
+### Besi Wiremesh: Jaring Penguat Beton yang Andal
 
 ![Jual Besi CNP di Loji Bogor](/images/wiremesh/wiremesh-ulir-18.png)
 
-Material baja wiremesh adalah jenis besi berbentuk lembaran dengan struktur kawat baja yang dihubungkan dengan cara disusun dan dilas membentuk jaring-jaring. Wiremesh sering digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut adalah dimensi dan spesifikasi besi wiremesh yang tersedia:
+Besi wiremesh, berupa lembaran baja dengan struktur kawat yang saling terhubung melalui pengelasan, merupakan solusi penguatan beton yang efisien. Material ini banyak dimanfaatkan untuk memperkuat pelat lantai, kolom, dan dinding. Berikut adalah spesifikasi besi wiremesh yang tersedia:
 
 | Ukuran (mm) | Berat (kg/m2) | Panjang (m) | Lebar (m) |
 | --- | --- | --- | --- |
@@ -68,35 +67,35 @@ Material baja wiremesh adalah jenis besi berbentuk lembaran dengan struktur kawa
 | 10 x 10 | 16.67 | 2.4 – 5.4 | 1.2 – 2.4 |
 | 12 x 12 | 23.53 | 2.4 – 5.4 | 1.2 – 2.4 |
 
-Harap dicatat bahwa spesifikasi dan keterangan besi wiremesh dapat bervariasi tergantung pada kebutuhan proyek konstruksi Anda. Silakan hubungi tim kami di telepon atau email yang tersedia di halaman web kami untuk informasi lebih lanjut mengenai produk kami atau untuk pertimbangan mengenai permintaan konstruksi Anda.
+Spesifikasi besi wiremesh dapat disesuaikan dengan kebutuhan proyek Anda. Hubungi tim kami untuk mendapatkan informasi lengkap dan solusi terbaik untuk aplikasi konstruksi Anda di Loji Bogor.
 
-#### Dimensi Material besi Wiremesh untuk Cor Dak Lantai
+#### Dimensi Material Besi Wiremesh untuk Cor Dak Lantai
 
-Besi wiremesh sering digunakan sebagai perkuatan pada struktur beton seperti pelat lantai, kolom, dan dinding. Untuk cor dak lantai, ukuran besi wiremesh yang sesuai bergantung pada beban yang akan dibebankan oleh lantai tersebut. Berikut adalah beberapa dimensi besi wiremesh yang cocok untuk cor dak lantai:
+Besi wiremesh berperan penting dalam memperkuat struktur dak lantai bangunan Anda. Pilihan dimensi yang tepat bergantung pada beban yang akan ditopang oleh lantai tersebut. Berikut beberapa rekomendasi ukuran:
 
 - Ukuran 5 x 5 dengan tebal besi 6 mm
 - Ukuran 6 x 6 dengan tebal besi 6 – 7 mm
 - Ukuran 7 x 7 dengan tebal besi 7 – 8 mm
 - Ukuran 8 x 8 dengan tebal besi 8 – 9 mm
 
-Mohon diingat bahwa dimensi besi wiremesh yang sesuai untuk cor dak lantai dapat berbeda tergantung pada beban yang ditopang dan kebutuhan proyek konstruksi Anda. Silakan kontak tim kami di nomor telepon atau surel yang tersedia di website kami untuk keteranga tambahan tentang produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Konsultasikan dengan tim kami untuk menentukan dimensi besi wiremesh yang paling sesuai dengan kebutuhan proyek Anda di Loji Bogor.
 
 #### Dimensi Besi Wiremesh untuk Pagar
 
-Besi wiremesh bisa digunakan sebagai bahan untuk membuat pagar. Dimensi besi wiremesh yang cocok untuk pagar bergantung pada tujuan dan persyaratan pagar tersebut. Di bawah ini adalah beberapa dimensi besi wiremesh yang cocok untuk membuat pagar:
+Besi wiremesh juga dapat dimanfaatkan untuk pembuatan pagar yang kuat dan tahan lama. Pemilihan dimensi yang tepat bergantung pada fungsi dan persyaratan pagar Anda. Berikut adalah beberapa opsi ukuran:
 
 - Ukuran 5 x 5 dengan tebal besi 4 – 5 mm
 - Ukuran 6 x 6 dengan tebal besi 5 – 6 mm
 - Ukuran 7 x 7 dengan tebal besi 6 – 7 mm
 - Ukuran 8 x 8 dengan tebal besi 7 – 8 mm
 
-Harap dicatat bahwa dimensi besi wiremesh yang cocok untuk pagar dapat bervariasi bergantung pada tujuan dan persyaratan pagar Anda. Silakan kontak tim kami di no telp atau email yang tersedia di situs web kami untuk informasi lebih lanjut mengenai produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Silakan hubungi tim kami untuk informasi lebih lanjut atau konsultasi kebutuhan konstruksi Anda.
 
-### Besi Hollow
+### Besi Hollow: Elemen Struktural Serbaguna
 
 ![Jual Besi CNP di Loji Bogor](/images/hollow/besi-hollow-20.png)
 
-Besi hollow merupakan jenis besi berongga dengan bentuk penampang yang berbeda-beda, seperti persegi dan persegi panjang. Besi hollow sering digunakan sebagai komponen pembangunan untuk struktur bangunan seperti kolom, balok, dan rangka atap. Di bawah ini adalah beberapa dimensi besi hollow yang umum digunakan:
+Besi hollow, dengan bentuk penampang berongga yang bervariasi (persegi atau persegi panjang), adalah pilihan ideal untuk struktur bangunan seperti kolom, balok, dan rangka atap. Berikut beberapa dimensi besi hollow yang umum digunakan:
 
 - Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
@@ -109,7 +108,28 @@ Besi hollow merupakan jenis besi berongga dengan bentuk penampang yang berbeda-b
 - Besi Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
 
-Mohon diingat bahwa ukuran besi hollow dapat bervariasi bergantung pada persyaratan proyek konstruksi Anda. Silakan hubungi tim kami di nomor telepon atau email yang tersedia di situs web kami untuk informasi lebih lanjut tentang produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Untuk memastikan pilihan besi hollow yang tepat untuk proyek Anda di Loji Bogor, hubungi tim kami untuk konsultasi lebih lanjut. 
+<table class="table">
+  <caption>Dimensi Besi Hollow Umum</caption>
+  <thead>
+    <tr><th>Bentuk</th><th>Ukuran (mm)</th><th>Tebal (mm)</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Persegi Panjang</td><td>20 x 40</td><td>1.2 – 2.3</td></tr>
+    <tr><td>Persegi Panjang</td><td>25 x 50</td><td>1.2 – 2.3</td></tr>
+    <tr><td>Persegi Panjang</td><td>30 x 60</td><td>1.2 – 2.3</td></tr>
+    <tr><td>Persegi Panjang</td><td>40 x 60</td><td>1.2 – 2.3</td></tr>
+    <tr><td>Persegi Panjang</td><td>50 x 100</td><td>1.8 – 3.0</td></tr>
+    <tr><td>Persegi</td><td>20 x 20</td><td>1.2 – 2.3</td></tr>
+    <tr><td>Persegi</td><td>25 x 25</td><td>1.2 – 2.3</td></tr>
+    <tr><td>Persegi</td><td>30 x 30</td><td>1.2 – 2.3</td></tr>
+    <tr><td>Persegi</td><td>40 x 40</td><td>1.2 – 2.3</td></tr>
+    <tr><td>Persegi</td><td>50 x 50</td><td>1.8 – 3.0</td></tr>
+  </tbody>
+</table>
+
+
+Kami siap melayani kebutuhan besi CNP Anda di Loji Bogor. Segera hubungi kami untuk mendapatkan penawaran terbaik dan layanan konsultasi profesional. Dapatkan solusi material berkualitas untuk proyek konstruksi Anda! Untuk mengetahui informasi harga terkini, silakan lihat tabel harga [[[PLACEHOLDER_N]]] atau hubungi tim kami.
 
 ### Besi CNP
 

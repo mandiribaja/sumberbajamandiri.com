@@ -1,7 +1,7 @@
 ---
 title: "Jual Baja UNP di Tanah Baru Depok"
 date: "2024-02-03"
-lastmod: "2026-11-29"
+lastmod: "2026-12-05"
 categories: "cnp-unp"
 toc: true
 draft: false
@@ -10,35 +10,21 @@ description: "Jual Baja UNP di Tanah Baru Depok – Salam, Kami yaitu pemasok ba
 meta_title: "Jual Baja UNP di Tanah Baru Depok | Sumber Baja Mandiri"
 focus_keyphrase: "jual baja unp di tanah baru depok"
 ---
+**Jual Baja UNP di Tanah Baru Depok** – Mencari material baja UNP berkualitas untuk proyek konstruksi Anda di Tanah Baru Depok? Sumber Baja Mandiri adalah solusi terpercaya Anda. Kami menyediakan berbagai jenis baja UNP dengan standar mutu tinggi dan harga yang kompetitif. Prioritas kami adalah memastikan Anda mendapatkan material terbaik untuk fondasi yang kokoh.
 
-**Jual Baja UNP di Tanah Baru Depok** – Salam, Kami yaitu pemasok bahan besi berkualitas bagus dengan harga terjangkau. Kami sangat senang dapat memperkenalkan barang kami kepada Anda dan melayani membantu dalam memenuhi kebutuhan bahan besi Anda.
-
-Kami memahami bahwa sebagai konsumen yang cerdas, Anda pasti mencari material besi yang baik dan dapat diandalkan dengan biaya yang hemat. Oleh karena itu kami hadir untuk memberikan solusi terbaik untuk kebutuhan bahan besi Anda. Dari beton besi, rebar (baja tulangan)ulir, besi polos, pipa kotak, besi besi, tabung besi, hingga besi siku, kami menyediakan semua tipe bahan besi yang Anda butuhkan untuk pekerjaan Anda.
+Sebagai penyedia material konstruksi terkemuka, kami memahami betul pentingnya keandalan dan kekuatan dalam setiap elemen bangunan. Apakah Anda membangun rumah tinggal, gedung komersial, atau infrastruktur lainnya di Tanah Baru Depok, kami memiliki solusi yang tepat untuk kebutuhan Anda. Kami menawarkan rangkaian lengkap produk besi dan baja, termasuk besi beton, wiremesh, besi hollow, pipa besi, besi siku, dan tentu saja, baja profil UNP.
 
 ![Jual Baja UNP di Tanah Baru Depok](/images/cnp-unp/besi-inp-cnp-unp-12.png)
 
-## Beberapa jenis besi yang kami jual di Tanah Baru Depok
+## Pilihan Baja UNP Terlengkap di Tanah Baru Depok
 
-Di bawah ini adalah jenis-jenis besi yang tersedia di perusahaan kami dari ketersediaan stok yang banyak dari berbagai merek beton. Sangat cocok untuk mendukung proyek pengerjaan bangunan Anda dan ini penjelasan spesifikasi secara lengkapnya.
+Kami menyediakan berbagai jenis baja UNP untuk memenuhi beragam kebutuhan proyek konstruksi Anda di Tanah Baru Depok. Berikut adalah detail lengkap mengenai produk yang kami tawarkan, dengan ketersediaan stok yang selalu terjamin untuk kelancaran pekerjaan Anda:
 
 ![Jual Baja UNP di Tanah Baru Depok](/images/polos-ulir/besi-polos-ulir-21.png)
 
-### Besi Beton Polos
+### Besi Beton Polos: Fondasi yang Kuat
 
-Besi beton polos adalah varian besi beton yang tanpa memiliki reinforcement atau tulangan pada permukaannya. Berikut ini adalah ukuran dan detail besi beton polos yang dijual:
-
-| Diameter (mm) | Berat (kg/m) | Panjang (m) |
-| --- | --- | --- |
-| 6 | 0.222 | 6 – 12 |
-| 8 | 0.395 | 6 – 12 |
-| 10 | 0.617 | 6 – 12 |
-| 12 | 0.888 | 6 – 12 |
-| 16 | 1.58 | 6 – 12 |
-| 20 | 2.47 | 6 – 12 |
-
-### Besi Beton Ulir
-
-Material beton ulir adalah varian besi beton yang memiliki penguatan pada permukaannya. Tulangan ini berbentuk ulir, sehingga menguatkan konstruksi beton. Berikut ini adalah dimensi dan detail besi beton ulir yang tersedia:
+Besi beton polos adalah material dasar penting dalam konstruksi beton bertulang. Meskipun tanpa ulir, besi ini berfungsi penting dalam meningkatkan kekuatan tekan beton. Berikut adalah spesifikasi besi beton polos yang tersedia:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -49,13 +35,26 @@ Material beton ulir adalah varian besi beton yang memiliki penguatan pada permuk
 | 16 | 1.58 | 6 – 12 |
 | 20 | 2.47 | 6 – 12 |
 
-Harap dicatat spesifikasi dan keterangan besi beton polos dan ulir dapat berubah-ubah menyesuaikan pada kebutuhan konstruksi pengerjaan Anda. Mohon hubungi grup kami di nomor telepon atau email yang tersedia di halaman web kami untuk penjelasan lebih jauh mengenai produk kami atau untuk konsultasi mengenai keperluan konstruksi Anda.
+### Besi Beton Ulir: Kekuatan dan Keandalan Optimal
 
-### Besi Wiremesh
+Besi beton ulir dirancang untuk memberikan kekuatan tarik yang lebih besar pada struktur beton, berkat adanya ulir pada permukaannya. Material ini sangat ideal untuk aplikasi yang membutuhkan kekuatan ekstra. Berikut adalah dimensi dan detail besi beton ulir yang tersedia:
+
+| Diameter (mm) | Berat (kg/m) | Panjang (m) |
+| --- | --- | --- |
+| 6 | 0.222 | 6 – 12 |
+| 8 | 0.395 | 6 – 12 |
+| 10 | 0.617 | 6 – 12 |
+| 12 | 0.888 | 6 – 12 |
+| 16 | 1.58 | 6 – 12 |
+| 20 | 2.47 | 6 – 12 |
+
+Perlu diketahui bahwa spesifikasi besi beton polos dan ulir dapat disesuaikan dengan kebutuhan proyek Anda. Jangan ragu untuk menghubungi tim kami melalui telepon atau email yang tertera di website kami untuk konsultasi teknis atau informasi lebih lanjut.
+
+### Wiremesh: Penguat Beton yang Efisien
 
 ![Jual Baja UNP di Tanah Baru Depok](/images/wiremesh/wiremesh-ulir-6.png)
 
-Material baja wiremesh adalah jenis besi berbentuk lembaran dengan rangkaian kawat baja yang dihubungkan dengan cara disusun dan dilas membentuk saringan. Wiremesh sering digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut adalah spesifikasi dan spesifikasi besi wiremesh yang tersedia:
+Wiremesh adalah jaringan kawat baja yang dilas menjadi satu kesatuan, berfungsi sebagai penguat beton pada berbagai aplikasi struktural. Penggunaan wiremesh meningkatkan kekuatan dan daya tahan struktur beton secara signifikan. Berikut adalah spesifikasi besi wiremesh yang tersedia:
 
 | Ukuran (mm) | Berat (kg/m2) | Panjang (m) | Lebar (m) |
 | --- | --- | --- | --- |
@@ -66,48 +65,27 @@ Material baja wiremesh adalah jenis besi berbentuk lembaran dengan rangkaian kaw
 | 10 x 10 | 16.67 | 2.4 – 5.4 | 1.2 – 2.4 |
 | 12 x 12 | 23.53 | 2.4 – 5.4 | 1.2 – 2.4 |
 
-Harap dicatat bahwa dimensi dan spesifikasi besi wiremesh dapat bervariasi tergantung pada tuntutan proyek konstruksi Anda. Silakan hubungi tim kami di telepon atau email yang tersedia di website kami untuk informasi lebih lanjut mengenai produk kami atau untuk diskusi mengenai kebutuhan konstruksi Anda.
+Spesifikasi besi wiremesh dapat bervariasi sesuai dengan kebutuhan proyek Anda. Kami siap membantu Anda memilih ukuran dan spesifikasi yang paling tepat. Hubungi tim kami melalui telepon atau email untuk informasi lebih lengkap.
 
-#### Ukuran Besi Wiremesh pada Cor Dak Lantai
+#### Aplikasi Wiremesh untuk Lantai dan Pagar di Tanah Baru Depok
 
-Material besi wiremesh umumnya digunakan sebagai perkuatan pada struktur beton seperti pelat lantai, kolom, dan dinding. Bagi cor dak lantai, ukuran besi wiremesh yang cocok tergantung pada beban yang akan dibebankan oleh lantai tersebut. Di bawah ini adalah beberapa ukuran besi wiremesh yang cocok untuk cor dak lantai:
+Wiremesh memiliki beragam aplikasi, termasuk perkuatan lantai dan pembuatan pagar. Pemilihan ukuran yang tepat sangat krusial untuk memastikan kekuatan dan keamanan struktur.
 
-- Ukuran 5 x 5 dengan tebal besi 6 mm
-- Ukuran 6 x 6 dengan tebal besi 6 – 7 mm
-- Ukuran 7 x 7 dengan tebal besi 7 – 8 mm
-- Ukuran 8 x 8 dengan tebal besi 8 – 9 mm
+- **Untuk Cor Dak Lantai:** Ukuran 5 x 5 dengan tebal besi 6 mm, 6 x 6 dengan tebal besi 6 – 7 mm, 7 x 7 dengan tebal besi 7 – 8 mm, dan 8 x 8 dengan tebal besi 8 – 9 mm adalah pilihan umum.
+- **Untuk Pagar:** Ukuran 5 x 5 dengan tebal besi 4 – 5 mm, 6 x 6 dengan tebal besi 5 – 6 mm, 7 x 7 dengan tebal besi 6 – 7 mm, dan 8 x 8 dengan tebal besi 7 – 8 mm sering digunakan.
 
-Mohon diingat bahwa ukuran besi wiremesh yang sesuai untuk cor dak lantai dapat bervariasi tergantung pada muatan yang ditopang dan kebutuhan proyek konstruksi Anda. Anda bisa hubungi tim kami di telepon atau email yang tersedia di situs web kami untuk keteranga tambahan tentang produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Untuk memastikan Anda memilih ukuran yang paling sesuai untuk proyek di Tanah Baru Depok, silakan hubungi tim kami untuk konsultasi.
 
-#### Ukuran Besi Wiremesh untuk Pagar
-
-Material besi wiremesh bisa digunakan sebagai bahan untuk membuat pagar. Ukuran besi wiremesh yang cocok untuk pagar bergantung pada tujuan dan kebutuhan pagar tersebut. Berikut adalah beberapa ukuran besi wiremesh yang cocok untuk membuat pagar:
-
-- Ukuran 5 x 5 dengan tebal besi 4 – 5 mm
-- Ukuran 6 x 6 dengan tebal besi 5 – 6 mm
-- Ukuran 7 x 7 dengan tebal besi 6 – 7 mm
-- Ukuran 8 x 8 dengan tebal besi 7 – 8 mm
-
-Harap dicatat bahwa dimensi besi wiremesh yang cocok untuk pagar dapat berbeda tergantung pada tujuan dan persyaratan pagar Anda. Anda bisa hubungi tim kami di telepon atau surel yang tersedia di situs web kami untuk informasi lebih lanjut mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
-
-### Besi Hollow
+### Besi Hollow: Solusi Struktural yang Serbaguna
 
 ![Jual Baja UNP di Tanah Baru Depok](/images/hollow/besi-hollow-6.png)
 
-Material besi besi hollow merupakan jenis besi berongga dengan bentuk penampang yang berbeda-beda, seperti persegi dan persegi panjang. Besi hollow sering digunakan sebagai komponen pembangunan untuk struktur bangunan seperti kolom, balok, dan rangka atap. Di bawah ini adalah beberapa ukuran besi hollow yang umum digunakan:
+Besi hollow adalah profil baja berongga yang ringan namun kuat, ideal untuk berbagai aplikasi struktural. Ketersediaan dalam berbagai bentuk dan ukuran menjadikannya pilihan populer di kalangan kontraktor dan pengembang. Berikut adalah beberapa ukuran besi hollow yang umum digunakan:
 
-- Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Panjang Ukuran 30 x 60 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Panjang Ukuran 40 x 60 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Panjang Ukuran 50 x 100 mm dengan tebal 1.8 – 3.0 mm
-- Besi Hollow Persegi Ukuran 20 x 20 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Ukuran 25 x 25 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Ukuran 30 x 30 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
+- Besi Hollow Persegi Panjang: 20 x 40 mm (tebal 1.2 – 2.3 mm), 25 x 50 mm (tebal 1.2 – 2.3 mm), 30 x 60 mm (tebal 1.2 – 2.3 mm), 40 x 60 mm (tebal 1.2 – 2.3 mm), 50 x 100 mm (tebal 1.8 – 3.0 mm)
+- Besi Hollow Persegi: 20 x 20 mm (tebal 1.2 – 2.3 mm), 25 x 25 mm (tebal 1.2 – 2.3 mm), 30 x 30 mm (tebal 1.2 – 2.3 mm), 40 x 40 mm (tebal 1.2 – 2.3 mm), 50 x 50 mm (tebal 1.8 – 3.0 mm)
 
-Mohon diingat bahwa dimensi besi hollow dapat berbeda bergantung pada persyaratan proyek konstruksi Anda. Silakan kontak tim kami di nomor telepon atau email yang tersedia di website kami untuk informasi lebih lanjut tentang produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Untuk informasi harga dan ketersediaan stok, silakan lihat [[[PLACEHOLDER_N]]] atau hubungi tim kami. Kami siap membantu Anda menemukan solusi besi hollow yang paling sesuai untuk proyek Anda di Tanah Baru Depok.
 
 ### Baja UNP
 
