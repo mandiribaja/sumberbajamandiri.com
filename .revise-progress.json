@@ -97,7 +97,18 @@
     "/cnp-unp/jual-baja-inp-di-tambora-jakarta/",
     "/cnp-unp/jual-baja-inp-di-tempuran-karawang/",
     "/cnp-unp/jual-baja-inp-di-tugu-depok/",
-    "/cnp-unp/jual-baja-unp-di-kab-tasikmalaya/"
+    "/cnp-unp/jual-baja-unp-di-kab-tasikmalaya/",
+    "/cnp-unp/jual-baja-unp-di-cempaka-putih-jakarta/",
+    "/cnp-unp/jual-baja-unp-di-cibarusah-bekasi/",
+    "/cnp-unp/jual-baja-unp-di-cilebar-karawang/",
+    "/cnp-unp/jual-baja-unp-di-duri-kepa-jakarta/",
+    "/cnp-unp/jual-baja-unp-di-gunung-sahari-jakarta/",
+    "/cnp-unp/jual-baja-unp-di-kebon-pedes-bogor/",
+    "/cnp-unp/jual-baja-unp-di-marunda-jakarta/",
+    "/cnp-unp/jual-baja-unp-di-meruya-jakarta/",
+    "/cnp-unp/jual-baja-unp-di-pegangsaan-dua-jakarta/",
+    "/cnp-unp/jual-baja-unp-di-tanah-sareal-bogor/",
+    "/cnp-unp/jual-baja-unp-di-tanjung-barat-jakarta/"
   ],
   "failed": {
     "/cnp-unp/harga-terbaru-baja-cnp-di-bualan-januari/": 1,
@@ -145,17 +156,22 @@
     "/cnp-unp/jual-baja-inp-di-pondok-bambu-jakarta/": 1,
     "/cnp-unp/jual-baja-inp-di-pondok-salam-purwakarta/": 2,
     "/cnp-unp/jual-baja-inp-di-sindangrasa/": 2,
-    "/cnp-unp/jual-baja-inp-di-telagasari-karawang/": 1,
+    "/cnp-unp/jual-baja-inp-di-telagasari-karawang/": 2,
     "/cnp-unp/jual-baja-unp-di-cempaka-putih-jakarta/": 1,
-    "/cnp-unp/jual-baja-unp-di-ciampel-karawang/": 1,
+    "/cnp-unp/jual-baja-unp-di-ciampel-karawang/": 2,
     "/cnp-unp/jual-baja-unp-di-cibarusah-bekasi/": 1,
     "/cnp-unp/jual-baja-unp-di-cilebar-karawang/": 1,
-    "/cnp-unp/jual-baja-unp-di-darangdan-purwakarta/": 1,
+    "/cnp-unp/jual-baja-unp-di-darangdan-purwakarta/": 2,
     "/cnp-unp/jual-baja-unp-di-duri-kepa-jakarta/": 1,
     "/cnp-unp/jual-baja-unp-di-gunung-sahari-jakarta/": 1,
-    "/cnp-unp/jual-baja-unp-di-jagakarsa-jakarta/": 1,
+    "/cnp-unp/jual-baja-unp-di-jagakarsa-jakarta/": 2,
     "/cnp-unp/jual-baja-unp-di-kebon-pedes-bogor/": 1,
     "/cnp-unp/jual-baja-unp-di-marunda-jakarta/": 1,
-    "/cnp-unp/jual-baja-unp-di-meruya-jakarta/": 1
+    "/cnp-unp/jual-baja-unp-di-meruya-jakarta/": 1,
+    "/cnp-unp/jual-baja-unp-di-pasir-jaya-bogor/": 1,
+    "/cnp-unp/jual-baja-unp-di-rancamaya-bogor/": 1,
+    "/cnp-unp/jual-baja-unp-di-rawamerta-karawang/": 1,
+    "/cnp-unp/jual-baja-unp-di-sumur-batu-jakarta/": 1,
+    "/cnp-unp/jual-baja-unp-di-tanah-baru-depok/": 1
   }
 }
