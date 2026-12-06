@@ -122,7 +122,23 @@
     "/cnp-unp/jual-besi-cnp-di-kembangan-jakarta/",
     "/cnp-unp/jual-besi-cnp-di-kwitang-jakarta/",
     "/cnp-unp/jual-besi-cnp-di-loji-bogor/",
-    "/cnp-unp/jual-besi-cnp-di-maniis-purwakarta/"
+    "/cnp-unp/jual-besi-cnp-di-maniis-purwakarta/",
+    "/cnp-unp/jual-besi-cnp-di-cipaku-bogor/",
+    "/cnp-unp/jual-besi-cnp-di-medan-satria-bekasi/",
+    "/cnp-unp/jual-besi-cnp-di-pangkalan-jati-depok/",
+    "/cnp-unp/jual-besi-cnp-di-pejaten-jakarta/",
+    "/cnp-unp/jual-besi-cnp-di-penggilingan-jakarta/",
+    "/cnp-unp/jual-besi-cnp-di-plered-purwakarta/",
+    "/cnp-unp/jual-besi-cnp-di-pondok-jaya-depok/",
+    "/cnp-unp/jual-besi-cnp-di-situ-gede-bogor/",
+    "/cnp-unp/jual-besi-cnp-di-tanah-sareal-bogor/",
+    "/cnp-unp/jual-besi-cnp-di-tanjung-priok-jakarta/",
+    "/cnp-unp/jual-besi-cnp-di-telagasari-karawang/",
+    "/cnp-unp/jual-besi-inp-di-babakan-bogor/",
+    "/cnp-unp/jual-besi-inp-di-bojongsari-baru-depok/",
+    "/cnp-unp/jual-besi-inp-di-bukit-duri-jakarta/",
+    "/cnp-unp/jual-besi-inp-di-campaka-purwakarta/",
+    "/cnp-unp/jual-besi-inp-di-cengkareng-jakarta/"
   ],
   "failed": {
     "/cnp-unp/harga-terbaru-baja-cnp-di-bualan-januari/": 1,
@@ -187,10 +203,11 @@
     "/cnp-unp/jual-baja-unp-di-rawamerta-karawang/": 1,
     "/cnp-unp/jual-baja-unp-di-sumur-batu-jakarta/": 2,
     "/cnp-unp/jual-baja-unp-di-tanah-baru-depok/": 1,
-    "/cnp-unp/jual-besi-cnp-di-bojong-purwakarta/": 1,
+    "/cnp-unp/jual-besi-cnp-di-bojong-purwakarta/": 2,
     "/cnp-unp/jual-besi-cnp-di-cipaku-bogor/": 1,
-    "/cnp-unp/jual-besi-cnp-di-jagakarsa-jakarta/": 1,
-    "/cnp-unp/jual-besi-cnp-di-jayakerta-karawang/": 1,
-    "/cnp-unp/jual-besi-cnp-di-medan-satria-bekasi/": 1
+    "/cnp-unp/jual-besi-cnp-di-jagakarsa-jakarta/": 2,
+    "/cnp-unp/jual-besi-cnp-di-jayakerta-karawang/": 2,
+    "/cnp-unp/jual-besi-cnp-di-medan-satria-bekasi/": 1,
+    "/cnp-unp/jual-besi-cnp-di-muarasari-bogor/": 1
   }
 }

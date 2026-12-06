@@ -1,7 +1,7 @@
 ---
 title: "Jual Besi CNP di Telagasari Karawang"
 date: "2024-08-02"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: "cnp-unp"
 toc: true
 draft: false
@@ -10,37 +10,21 @@ description: "Jual Besi CNP di Telagasari Karawang – Selamat datang di Sumber 
 meta_title: "Jual Besi CNP di Telagasari Karawang | Sumber Baja Mandiri"
 focus_keyphrase: "jual besi cnp di telagasari karawang"
 ---
+**Jual Besi CNP di Telagasari Karawang** – Membangun infrastruktur yang kokoh dan tahan lama di Telagasari Karawang membutuhkan material yang andal. Sumber Baja Mandiri hadir sebagai solusi terpercaya Anda dalam menyediakan berbagai produk besi berkualitas tinggi. Kami adalah distributor besi terkemuka yang menyediakan besi beton, wiremesh, besi hollow, baja profil, dan masih banyak lagi, siap mendukung setiap tahapan proyek konstruksi Anda.
 
-**Jual Besi CNP di Telagasari Karawang** – Selamat datang di Sumber Baja Mandiri, distributor besi terpercaya yang memberikan beragam produk besi unggul untuk keperluan proyek konstruksi Anda. Perusahaan kami menyediakan jenis-jenis beraneka ragam besi, mulai dari besi beton, besi siku, Pipa kotak, besi WF, serta banyak lagi.
-
-Dalam menyediakan barang besi, kami tetap menjaga kualitas dan ketahanannya. Semua barang yang dijual melewati proses seleksi yang ketat, yang mengakibatkan Anda memperolehkan barang besi yang berkualitas baik dan awet
-
-Tak hanya itu, perusahaan kami juga melakukan pelayanan pengiriman ke arah seluruh area di Jakarta, Bogor, Depok, Tangerang, Bekasi, jawa barat dan daerah banten, dengan harga yang ekonomis. Kami akan memastikan bahwa barang yang Anda pesan tiba ke lokasi Anda dengan selamat dan tepat waktu.
+Komitmen kami terletak pada penyediaan produk dengan standar kualitas yang tak tertandingi. Setiap item yang kami jual melalui proses kontrol kualitas yang ketat, memastikan Anda mendapatkan material yang kuat, awet, dan memenuhi spesifikasi proyek Anda. Kami memahami betul bahwa kualitas material adalah fondasi dari bangunan yang aman dan berkelanjutan.
 
 ![Jual Besi CNP di Telagasari Karawang](/images/cnp-unp/besi-inp-cnp-unp-19.png)
 
-## Beberapa jenis besi yang kami jual di Telagasari Karawang
+## Ragam Produk Besi CNP yang Tersedia di Telagasari Karawang
 
-Di bawah ini adalah beberapa jenis besi yang kami jual dari ketersediaan stok yang banyak dari berbagai merek beton. Sangat tepat untuk mendukung proyek konstruksi bangunan para konsumen dan berikut ini penjelasan spesifikasi secara komplitnya.
+Kami menyediakan berbagai jenis besi CNP untuk memenuhi kebutuhan konstruksi yang beragam. Ketersediaan stok yang melimpah dari berbagai merek terpercaya menjamin kelancaran proyek Anda. Berikut adalah penjelasan lengkap tentang spesifikasi produk yang kami tawarkan:
 
 ![Jual Besi CNP di Telagasari Karawang](/images/polos-ulir/besi-polos-ulir-19.png)
 
-### Besi Beton Polos
+### Besi CNP Polos
 
-Besi beton polos adalah tipe besi beton yang tidak memiliki reinforcement atau penguatan pada sisi-sisinya. Di bawah ini adalah ukuran dan keterangan besi beton polos yang tersedia:
-
-| Diameter (mm) | Berat (kg/m) | Panjang (m) |
-| --- | --- | --- |
-| 6 | 0.222 | 6 – 12 |
-| 8 | 0.395 | 6 – 12 |
-| 10 | 0.617 | 6 – 12 |
-| 12 | 0.888 | 6 – 12 |
-| 16 | 1.58 | 6 – 12 |
-| 20 | 2.47 | 6 – 12 |
-
-### Besi Beton Ulir
-
-Material beton ulir adalah jenis besi beton yang memiliki tulangan pada sisi-sisinya. Tulangan ini berbentuk ulir, sehingga menguatkan bangunan beton. Di bawah ini adalah dimensi dan spesifikasi besi beton ulir yang ada:
+Besi CNP polos adalah pilihan tepat untuk aplikasi struktural yang membutuhkan kekuatan tarik yang baik. Berikut adalah ukuran dan informasi detail mengenai besi CNP polos yang tersedia:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -51,13 +35,26 @@ Material beton ulir adalah jenis besi beton yang memiliki tulangan pada sisi-sis
 | 16 | 1.58 | 6 – 12 |
 | 20 | 2.47 | 6 – 12 |
 
-Harap dicatat ukuran dan spesifikasi besi beton polos dan ulir dapat berbeda tergantung pada kebutuhan pekerjaan pengerjaan Anda. Jangan ragu hubungi grup kami di nomor telepon atau surel yang tersedia di website kami untuk informasi lebih lanjut mengenai produk kami atau untuk konsultasi mengenai keperluan konstruksi Anda.
+### Besi CNP Ulir
+
+Material CNP ulir menawarkan kekuatan dan daya rekat yang superior, ideal untuk aplikasi yang memerlukan ketahanan terhadap beban berat. Berikut adalah dimensi dan spesifikasi besi CNP ulir yang kami sediakan:
+
+| Diameter (mm) | Berat (kg/m) | Panjang (m) |
+| --- | --- | --- |
+| 6 | 0.222 | 6 – 12 |
+| 8 | 0.395 | 6 – 12 |
+| 10 | 0.617 | 6 – 12 |
+| 12 | 0.888 | 6 – 12 |
+| 16 | 1.58 | 6 – 12 |
+| 20 | 2.47 | 6 – 12 |
+
+Perlu diingat, pilihan ukuran dan spesifikasi besi CNP yang tepat sangat bergantung pada kebutuhan spesifik proyek Anda. Jangan ragu untuk menghubungi tim ahli kami melalui nomor telepon atau email yang tertera di situs web kami untuk mendapatkan konsultasi dan informasi lebih lanjut. Kami siap membantu Anda menentukan solusi terbaik untuk proyek konstruksi Anda di Telagasari Karawang.
 
 ### Besi Wiremesh
 
 ![Jual Besi CNP di Telagasari Karawang](/images/wiremesh/wiremesh-ulir-8.png)
 
-Material baja wiremesh adalah jenis besi berbentuk lembaran dengan rangkaian kawat baja yang dihubungkan dengan cara disusun dan dilas membentuk jaring-jaring. Wiremesh sering digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut adalah ukuran dan keterangan besi wiremesh yang tersedia:
+Besi wiremesh adalah material baja berbentuk jaring yang sangat efektif sebagai tulangan beton. Wiremesh memberikan kekuatan tambahan pada struktur seperti pelat lantai, kolom, dan dinding. Berikut adalah ukuran dan keterangan besi wiremesh yang tersedia:
 
 | Ukuran (mm) | Berat (kg/m2) | Panjang (m) | Lebar (m) |
 | --- | --- | --- | --- |
@@ -68,35 +65,35 @@ Material baja wiremesh adalah jenis besi berbentuk lembaran dengan rangkaian kaw
 | 10 x 10 | 16.67 | 2.4 – 5.4 | 1.2 – 2.4 |
 | 12 x 12 | 23.53 | 2.4 – 5.4 | 1.2 – 2.4 |
 
-Harap dicatat bahwa spesifikasi dan keterangan besi wiremesh dapat bervariasi tergantung pada permintaan proyek konstruksi Anda. Silakan hubungi tim kami di telepon atau email yang tersedia di website kami untuk kabar tambahan mengenai produk kami atau untuk konsultasi mengenai tuntutan konstruksi Anda.
+Spesifikasi dan ukuran besi wiremesh dapat bervariasi sesuai dengan kebutuhan proyek Anda. Untuk informasi lebih lanjut, atau untuk berkonsultasi mengenai kebutuhan khusus konstruksi Anda di Telagasari Karawang, silakan hubungi tim kami melalui telepon atau email yang tercantum di website kami.
 
-#### Dimensi Besi Wiremesh pada Cor Dak Lantai
+#### Dimensi Besi Wiremesh untuk Cor Dak Lantai
 
-Besi wiremesh sering digunakan sebagai penguat pada struktur beton seperti plat lantai, kolom, dan dinding. Bagi cor dak lantai, ukuran besi wiremesh yang cocok tergantung pada muatan yang akan dibebankan oleh lantai tersebut. Di bawah ini adalah beberapa dimensi besi wiremesh yang cocok untuk cor dak lantai:
+Besi wiremesh berperan penting dalam memperkuat struktur beton cor dak lantai. Pemilihan ukuran yang tepat akan memastikan kekuatan dan daya tahan lantai Anda. Berikut adalah beberapa rekomendasi ukuran besi wiremesh untuk cor dak lantai:
 
 - Ukuran 5 x 5 dengan tebal besi 6 mm
 - Ukuran 6 x 6 dengan tebal besi 6 – 7 mm
 - Ukuran 7 x 7 dengan tebal besi 7 – 8 mm
 - Ukuran 8 x 8 dengan tebal besi 8 – 9 mm
 
-Mohon diingat bahwa ukuran besi wiremesh yang cocok untuk cor dak lantai dapat bervariasi bergantung pada muatan yang dibebankan dan persyaratan proyek konstruksi Anda. Anda bisa kontak tim kami di no telp atau email yang tersedia di website kami untuk keteranga tambahan mengenai produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Perlu diingat, dimensi besi wiremesh yang paling sesuai untuk cor dak lantai akan bervariasi tergantung pada beban yang akan ditanggung dan persyaratan proyek. Hubungi tim kami di nomor telepon atau email yang tertera di website kami untuk mendapatkan rekomendasi yang tepat.
 
 #### Ukuran Besi Wiremesh untuk Pagar
 
-Material besi wiremesh bisa digunakan sebagai komponen untuk membuat pagar. Ukuran besi wiremesh yang cocok untuk pagar bergantung pada tujuan dan kebutuhan pagar tersebut. Di bawah ini adalah beberapa dimensi besi wiremesh yang cocok untuk membuat pagar:
+Menggunakan besi wiremesh untuk pagar adalah solusi yang ekonomis dan efektif. Berikut adalah beberapa pilihan ukuran besi wiremesh yang cocok untuk berbagai jenis pagar:
 
 - Ukuran 5 x 5 dengan tebal besi 4 – 5 mm
 - Ukuran 6 x 6 dengan tebal besi 5 – 6 mm
 - Ukuran 7 x 7 dengan tebal besi 6 – 7 mm
 - Ukuran 8 x 8 dengan tebal besi 7 – 8 mm
 
-Mohon diingat bahwa dimensi besi wiremesh yang sesuai untuk pagar dapat bervariasi bergantung pada fungsi dan kebutuhan pagar Anda. Anda bisa kontak tim kami di no telp atau email yang tersedia di website kami untuk keteranga tambahan mengenai produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Dimensi besi wiremesh yang optimal untuk pagar akan bergantung pada fungsi dan kebutuhan spesifik pagar Anda. Jangan sungkan untuk menghubungi kami di nomor telepon atau email yang tertera di website kami untuk mendapatkan saran dan informasi lebih lanjut.
 
-### Material besi Hollow
+### Material Besi Hollow
 
 ![Jual Besi CNP di Telagasari Karawang](/images/hollow/besi-hollow-18.png)
 
-Besi hollow merupakan jenis besi berongga dengan bentuk penampang yang variatif, seperti persegi dan persegi panjang. Besi hollow sering digunakan sebagai komponen pembangunan untuk struktur bangunan seperti kolom, balok, dan rangka atap. Di bawah ini adalah beberapa ukuran besi hollow yang umum digunakan:
+Besi hollow, dengan bentuk penampang persegi atau persegi panjang yang berongga, adalah material serbaguna yang banyak digunakan dalam konstruksi. Besi ini sering dimanfaatkan untuk struktur bangunan seperti kolom, balok, dan rangka atap. Berikut adalah beberapa ukuran besi hollow yang umum tersedia:
 
 - Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
@@ -109,7 +106,11 @@ Besi hollow merupakan jenis besi berongga dengan bentuk penampang yang variatif,
 - Besi Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
 
-Harap dicatat bahwa dimensi besi hollow dapat berbeda tergantung pada persyaratan proyek konstruksi Anda. Silakan kontak tim kami di no telp atau email yang tersedia di situs web kami untuk keteranga tambahan tentang produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Spesifikasi besi hollow dapat disesuaikan dengan kebutuhan proyek Anda. Untuk informasi lebih lanjut atau konsultasi, hubungi tim kami di nomor telepon atau email yang tersedia di website kami.
+
+[[[PLACEHOLDER_N]]]
+
+Kami siap menjadi mitra terpercaya Anda dalam menyediakan material besi berkualitas untuk proyek konstruksi di Telagasari Karawang. Hubungi kami sekarang juga untuk mendapatkan penawaran terbaik dan layanan yang responsif! [Harga Terbaru Besi CNP di Bualan Agustus](/cnp-unp/harga-terbaru-besi-cnp-di-bualan-agustus/)
 
 ### Besi CNP
 
