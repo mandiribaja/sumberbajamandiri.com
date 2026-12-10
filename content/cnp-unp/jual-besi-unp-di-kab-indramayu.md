@@ -1,7 +1,7 @@
 ---
 title: "Jual Besi UNP di Kab Indramayu"
 date: "2024-06-11"
-lastmod: "2026-11-29"
+lastmod: "2026-12-10"
 categories: "cnp-unp"
 toc: true
 draft: false
@@ -10,35 +10,21 @@ description: "Jual Besi UNP di Kab Indramayu – Kami dengan bangga menyediakan 
 meta_title: "Jual Besi UNP di Kab Indramayu | Sumber Baja Mandiri"
 focus_keyphrase: "jual besi unp di kab indramayu"
 ---
+**Jual Besi UNP di Kab Indramayu** – Mencari solusi material konstruksi yang andal dan terjangkau di Kab Indramayu? Sumber Baja Mandiri hadir sebagai mitra terpercaya Anda. Kami menyediakan berbagai jenis besi berkualitas, termasuk UNP, besi beton, wiremesh, hollow, dan baja profil, untuk mendukung kelancaran proyek konstruksi Anda. Dengan pengalaman bertahun-tahun, kami berkomitmen memberikan produk unggulan dan layanan terbaik.
 
-**Jual Besi UNP di Kab Indramayu** – Kami dengan bangga menyediakan bahan besi yang berkualitas tinggi dengan harga yang terjangkau. Sumber Baja Mandiri menjadi lokasi yang tepat untuk mencari material besi yang bagus, dengan harga terjangkau, dan dapat diandalkan. Kami menyediakan berbagai jenis material besi yang bisa digunakan dalam setiap kebutuhan pembangunan Anda.
-
-Kami menyimpan pengalaman luas dalam menyuplai material besi untuk setiap jenis pembangunan. Mulai dari besi besi, kami menyediakan semua jenis material besi yang bisa memenuhi permintaan bahan besi Anda. Kami senantiasa siap memberikan dukungan penuh dalam support untuk setiap konsumen dan membantu dalam memilih material logam yang tepat untuk kebutuhan Anda.
+Kami adalah pemasok terpercaya yang memahami kebutuhan proyek konstruksi di Kab Indramayu.  Dari perumahan sederhana hingga infrastruktur skala besar, kami siap memenuhi permintaan bahan besi Anda. Tim kami siap membantu Anda memilih material yang tepat, sesuai dengan spesifikasi dan anggaran proyek Anda.  Kami tidak hanya menjual besi, tetapi juga memberikan solusi konstruksi yang optimal.
 
 ![Jual Besi UNP di Kab Indramayu](/images/cnp-unp/besi-inp-cnp-unp-2.png)
 
-## Beberapa jenis besi yang kami jual di Kab Indramayu
+## Ragam Produk Besi yang Tersedia di Kab Indramayu
 
-Di bawah ini adalah beberapa jenis besi yang kami jual dengan ketersediaan stok yang banyak dari berbagai merk beton. Sangat cocok untuk menunjang proyek konstruksi bangunan para konsumen dan ini keterangan spesifikasi secara detailnya.
+Berikut adalah beberapa jenis besi yang kami sediakan dengan ketersediaan stok yang memadai. Produk-produk ini ideal untuk berbagai proyek konstruksi di Kab Indramayu dan sekitarnya. Berikut detail spesifikasinya:
 
 ![Jual Besi UNP di Kab Indramayu](/images/polos-ulir/besi-polos-ulir-27.png)
 
-### Besi Beton Polos
+### Besi Beton Polos: Fondasi Kekuatan Bangunan Anda
 
-Besi beton polos adalah tipe besi beton yang tidak memiliki penguatan atau reinforcement pada sisi-sisinya. Berikut adalah spesifikasi dan keterangan besi beton polos yang ada:
-
-| Diameter (mm) | Berat (kg/m) | Panjang (m) |
-| --- | --- | --- |
-| 6 | 0.222 | 6 – 12 |
-| 8 | 0.395 | 6 – 12 |
-| 10 | 0.617 | 6 – 12 |
-| 12 | 0.888 | 6 – 12 |
-| 16 | 1.58 | 6 – 12 |
-| 20 | 2.47 | 6 – 12 |
-
-### Besi Beton Ulir
-
-Material beton ulir adalah varian besi beton yang memiliki tulangan pada sisi-sisinya. Tulangan ini berbentuk kemiringan, sehingga meningkatkan kekuatan struktur beton. Di bawah ini adalah ukuran dan detail besi beton ulir yang dapat diperoleh:
+Besi beton polos adalah material dasar yang penting dalam konstruksi beton bertulang. Tanpa penguatan tambahan, besi ini memberikan kekuatan tarik pada struktur. Berikut spesifikasi detail yang tersedia:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -49,13 +35,26 @@ Material beton ulir adalah varian besi beton yang memiliki tulangan pada sisi-si
 | 16 | 1.58 | 6 – 12 |
 | 20 | 2.47 | 6 – 12 |
 
-Silakan dicatat spesifikasi dan spesifikasi besi beton polos dan ulir dapat bervariasi sesuai pada permintaan pekerjaan konstruksi Anda. Mohon hubungi grup kami di telepon atau surel yang tersedia di halaman web kami untuk informasi lebih lanjut mengenai produk kami atau untuk konsultasi mengenai keperluan konstruksi Anda.
+### Besi Beton Ulir: Penguatan Optimal untuk Beton
 
-### Besi Wiremesh
+Besi beton ulir, dengan tekstur garis-garisnya, menawarkan daya rekat yang lebih kuat dengan beton. Tulangan ulir ini meningkatkan kemampuan beton dalam menahan beban tarik dan tekanan.  Spesifikasi ukuran besi beton ulir yang tersedia adalah:
+
+| Diameter (mm) | Berat (kg/m) | Panjang (m) |
+| --- | --- | --- |
+| 6 | 0.222 | 6 – 12 |
+| 8 | 0.395 | 6 – 12 |
+| 10 | 0.617 | 6 – 12 |
+| 12 | 0.888 | 6 – 12 |
+| 16 | 1.58 | 6 – 12 |
+| 20 | 2.47 | 6 – 12 |
+
+Perlu diingat bahwa spesifikasi besi beton polos dan ulir dapat disesuaikan dengan kebutuhan spesifik proyek Anda. Hubungi tim kami melalui telepon atau email yang tertera di situs web kami untuk informasi lebih lanjut atau konsultasi kebutuhan konstruksi Anda.
+
+### Besi Wiremesh: Jaringan Kekuatan untuk Struktur Beton
 
 ![Jual Besi UNP di Kab Indramayu](/images/wiremesh/wiremesh-ulir-17.png)
 
-Besi wiremesh adalah jenis besi berbentuk lembaran dengan susunan kawat baja yang dihubungkan dengan cara disusun dan dilas membentuk saringan. Wiremesh sering digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut adalah ukuran dan spesifikasi besi wiremesh yang tersedia:
+Besi wiremesh adalah lembaran kawat baja yang diikat dengan cara dilas, membentuk pola jaring. Material ini sangat efektif meningkatkan kekuatan tarik dan mencegah retak pada struktur beton. Berikut adalah spesifikasi besi wiremesh yang kami sediakan:
 
 | Ukuran (mm) | Berat (kg/m2) | Panjang (m) | Lebar (m) |
 | --- | --- | --- | --- |
@@ -66,35 +65,35 @@ Besi wiremesh adalah jenis besi berbentuk lembaran dengan susunan kawat baja yan
 | 10 x 10 | 16.67 | 2.4 – 5.4 | 1.2 – 2.4 |
 | 12 x 12 | 23.53 | 2.4 – 5.4 | 1.2 – 2.4 |
 
-Harap dicatat bahwa dimensi dan keterangan besi wiremesh dapat bervariasi tergantung pada kebutuhan proyek konstruksi Anda. Silakan hubungi tim kami di telepon atau email yang tersedia di situs web kami untuk kabar tambahan mengenai produk kami atau untuk konsultasi mengenai tuntutan konstruksi Anda.
+Dimensi dan spesifikasi besi wiremesh dapat bervariasi sesuai dengan kebutuhan proyek Anda. Jangan ragu untuk menghubungi tim kami melalui telepon atau email di situs web kami untuk informasi lebih lanjut atau mendapatkan konsultasi terkait kebutuhan konstruksi Anda.
 
-#### Dimensi Besi Wiremesh pada Cor Dak Lantai
+#### Dimensi Besi Wiremesh untuk Cor Dak Lantai yang Kuat
 
-Besi wiremesh biasanya digunakan sebagai perkuatan pada struktur beton seperti plat lantai, kolom, dan dinding. Untuk cor dak lantai, dimensi besi wiremesh yang cocok tergantung pada muatan yang akan ditopang oleh lantai tersebut. Berikut adalah beberapa dimensi besi wiremesh yang cocok untuk cor dak lantai:
+Pemanfaatan besi wiremesh pada cor dak lantai sangat penting untuk mendistribusikan beban dan mencegah retakan. Berikut beberapa rekomendasi dimensi wiremesh untuk berbagai kebutuhan beban:
 
 - Ukuran 5 x 5 dengan tebal besi 6 mm
 - Ukuran 6 x 6 dengan tebal besi 6 – 7 mm
 - Ukuran 7 x 7 dengan tebal besi 7 – 8 mm
 - Ukuran 8 x 8 dengan tebal besi 8 – 9 mm
 
-Mohon diingat bahwa dimensi besi wiremesh yang cocok untuk cor dak lantai dapat bervariasi bergantung pada muatan yang ditopang dan kebutuhan proyek konstruksi Anda. Anda bisa hubungi tim kami di no telp atau email yang tersedia di website kami untuk informasi lebih lanjut mengenai produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Pemilihan dimensi yang tepat tergantung pada beban yang akan ditanggung dan desain struktur Anda. Konsultasikan dengan tim ahli kami untuk mendapatkan solusi optimal.
 
-#### Ukuran Besi Wiremesh untuk Pagar
+#### Ukuran Besi Wiremesh untuk Pagar yang Aman dan Tahan Lama
 
-Besi wiremesh bisa digunakan sebagai bahan untuk membuat pagar. Ukuran besi wiremesh yang cocok untuk pagar tergantung pada tujuan dan kebutuhan pagar tersebut. Di bawah ini adalah beberapa ukuran besi wiremesh yang cocok untuk membuat pagar:
+Besi wiremesh juga ideal untuk pembuatan pagar yang kuat dan tahan lama. Pemilihan ukuran wiremesh perlu mempertimbangkan tingkat keamanan dan estetika pagar. Berikut adalah beberapa pilihan ukuran:
 
 - Ukuran 5 x 5 dengan tebal besi 4 – 5 mm
 - Ukuran 6 x 6 dengan tebal besi 5 – 6 mm
 - Ukuran 7 x 7 dengan tebal besi 6 – 7 mm
 - Ukuran 8 x 8 dengan tebal besi 7 – 8 mm
 
-Mohon diingat bahwa ukuran besi wiremesh yang sesuai untuk pagar dapat berbeda tergantung pada fungsi dan persyaratan pagar Anda. Anda bisa hubungi tim kami di nomor telepon atau email yang tersedia di website kami untuk keteranga tambahan tentang produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Pilihlah ukuran yang paling sesuai dengan kebutuhan keamanan dan tampilan pagar Anda. Tim kami siap membantu Anda menemukan solusi terbaik.
 
-### Besi Hollow
+### Besi Hollow: Komponen Struktural Serbaguna
 
 ![Jual Besi UNP di Kab Indramayu](/images/hollow/besi-hollow-16.png)
 
-Besi hollow merupakan jenis besi berongga dengan bentuk penampang yang variatif, seperti persegi dan persegi panjang. Besi hollow sering digunakan sebagai komponen pembangunan untuk struktur bangunan seperti kolom, balok, dan rangka atap. Berikut adalah beberapa dimensi besi hollow yang umum digunakan:
+Besi hollow, dengan bentuknya yang berongga, menawarkan kombinasi kekuatan dan ringan. Material ini sering digunakan sebagai rangka utama dalam konstruksi bangunan. Berikut adalah berbagai dimensi besi hollow yang tersedia:
 
 - Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
@@ -107,7 +106,7 @@ Besi hollow merupakan jenis besi berongga dengan bentuk penampang yang variatif,
 - Besi Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
 
-Mohon diingat bahwa ukuran besi hollow dapat berbeda tergantung pada persyaratan proyek konstruksi Anda. Silakan hubungi tim kami di no telp atau surel yang tersedia di situs web kami untuk informasi lebih lanjut mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Kami menyediakan beragam pilihan ukuran besi hollow untuk memenuhi kebutuhan spesifik proyek Anda di Kab Indramayu.  Untuk informasi lebih lanjut dan harga [terbaru]([[[PLACEHOLDER_N]]]), silakan hubungi tim kami. Kami siap memberikan konsultasi dan penawaran terbaik.
 
 ### Besi UNP
 

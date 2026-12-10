@@ -1,7 +1,7 @@
 ---
 title: "Jual Besi UNP di Gandul Depok"
 date: "2024-07-27"
-lastmod: "2026-11-29"
+lastmod: "2026-12-10"
 categories: "cnp-unp"
 toc: true
 draft: false
@@ -10,22 +10,21 @@ description: "Jual Besi UNP di Gandul Depok – Sumber Baja Mandiri yaitu solusi
 meta_title: "Jual Besi UNP di Gandul Depok | Sumber Baja Mandiri"
 focus_keyphrase: "jual besi unp di gandul depok"
 ---
+**Jual Besi UNP di Gandul Depok** – Memastikan kekuatan bangunan Anda dimulai dari pemilihan material yang tepat. Sumber Baja Mandiri hadir sebagai mitra terpercaya Anda dalam menyediakan besi UNP berkualitas tinggi untuk berbagai proyek konstruksi di Gandul Depok dan sekitarnya. Kami menawarkan solusi lengkap untuk kebutuhan besi bangunan Anda, dengan jaminan mutu dan harga yang kompetitif.
 
-**Jual Besi UNP di Gandul Depok** – Sumber Baja Mandiri yaitu solusi yang tepat dalam memenuhi permintaan bahan besi Anda. Kami memiliki barang yang bagus dengan harga bersaing. Termasuk besi siku, menyediakan aneka bahan besi yang bisa memenuhi permintaan proyek bangunan Anda.
-
-Kami menyadari bahwa mencari tahu material besi yang berkualitas dan dapat diandalkan tidaklah mudah, namun kami berkomitmen untuk memasok produk-produk yang memenuhi standar standar kualitas tinggi dan harga yang bersaing. Dalam pengalaman kami dalam industri, kami telah bekerja sama dengan sejumlah besar kontraktor dan pengembang di berbagai wilayah, dan kami tersedia untuk membantu Anda dalam memenuhi kebutuhan material besi untuk proyek konstruksi Anda.
+Kami memahami betul pentingnya mendapatkan material konstruksi yang andal. Oleh karena itu, kami berkomitmen untuk menyediakan produk yang memenuhi standar kualitas tinggi dan memiliki daya tahan yang teruji. Pengalaman bertahun-tahun di industri ini memungkinkan kami untuk melayani berbagai proyek, mulai dari pembangunan rumah tinggal hingga konstruksi infrastruktur skala besar. Kami siap mendukung kesuksesan proyek Anda di Gandul Depok.
 
 ![Jual Besi UNP di Gandul Depok](/images/cnp-unp/besi-inp-cnp-unp-7.png)
 
-## Beberapa jenis besi yang kami jual di Gandul Depok
+## Ragam Produk Besi UNP yang Tersedia di Gandul Depok
 
-Di bawah ini adalah beberapa jenis besi yang tersedia di perusahaan kami dengan stok yang melimpah yang banyak dari macam-macam merk beton. Sangat cocok untuk mendukung proyek pengerjaan bangunan Anda dan ini keterangan spesifikasi secara detailnya.
+Sumber Baja Mandiri menyediakan beragam jenis besi untuk memenuhi kebutuhan konstruksi Anda. Berikut adalah beberapa produk unggulan kami, lengkap dengan spesifikasi detailnya, yang siap mendukung proyek Anda di Gandul Depok:
 
 ![Jual Besi UNP di Gandul Depok](/images/polos-ulir/besi-polos-ulir-19.png)
 
 ### Besi Beton Polos
 
-Besi beton polos adalah tipe besi beton yang enggak memiliki penguatan atau penguatan pada permukaannya. Di bawah ini adalah spesifikasi dan spesifikasi besi beton polos yang tersedia:
+Besi beton polos merupakan pilihan yang ekonomis dan andal untuk berbagai aplikasi konstruksi. Berikut spesifikasi besi beton polos yang tersedia:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -38,7 +37,7 @@ Besi beton polos adalah tipe besi beton yang enggak memiliki penguatan atau peng
 
 ### Besi Beton Ulir
 
-Material beton ulir adalah tipe besi beton yang memiliki reinforcement pada bagian luarnya. Tulangan ini berbentuk ulir, sehingga memperkuat struktur beton. Berikut adalah ukuran dan keterangan besi beton ulir yang ada:
+Besi beton ulir menawarkan kekuatan tarik yang lebih tinggi berkat adanya ulir pada permukaannya. Berikut adalah ukuran dan spesifikasi besi beton ulir yang kami sediakan:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -49,13 +48,13 @@ Material beton ulir adalah tipe besi beton yang memiliki reinforcement pada bagi
 | 16 | 1.58 | 6 – 12 |
 | 20 | 2.47 | 6 – 12 |
 
-Harap dicatat spesifikasi dan spesifikasi besi beton polos dan ulir dapat bervariasi sesuai pada keperluan konstruksi konstruksi Anda. Jangan ragu hubungi kelompok kami di telepon atau surel yang tersedia di situs kami untuk informasi lebih lanjut mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Spesifikasi besi beton polos maupun ulir dapat disesuaikan dengan kebutuhan spesifik proyek Anda. Untuk informasi lebih lanjut atau konsultasi mengenai kebutuhan konstruksi Anda, silakan hubungi tim kami melalui saluran yang tertera di situs web kami.
 
 ### Besi Wiremesh
 
 ![Jual Besi UNP di Gandul Depok](/images/wiremesh/wiremesh-ulir-19.png)
 
-Besi wiremesh adalah jenis besi berbentuk lembaran dengan susunan kawat baja yang dihubungkan dengan cara disusun dan dilas membentuk saringan. Wiremesh sering digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut adalah dimensi dan keterangan besi wiremesh yang tersedia:
+Besi wiremesh, atau jaring kawat baja, adalah solusi penguatan beton yang efektif dan efisien. Berikut adalah dimensi dan spesifikasi besi wiremesh yang tersedia:
 
 | Ukuran (mm) | Berat (kg/m2) | Panjang (m) | Lebar (m) |
 | --- | --- | --- | --- |
@@ -66,35 +65,35 @@ Besi wiremesh adalah jenis besi berbentuk lembaran dengan susunan kawat baja yan
 | 10 x 10 | 16.67 | 2.4 – 5.4 | 1.2 – 2.4 |
 | 12 x 12 | 23.53 | 2.4 – 5.4 | 1.2 – 2.4 |
 
-Harap dicatat bahwa spesifikasi dan keterangan besi wiremesh dapat bervariasi tergantung pada tuntutan proyek konstruksi Anda. Silakan hubungi tim kami di nomor telepon atau email yang tersedia di situs web kami untuk detail mengenai produk kami atau untuk konsultasi mengenai tuntutan konstruksi Anda.
+Perlu diperhatikan bahwa spesifikasi besi wiremesh dapat bervariasi sesuai dengan tuntutan proyek konstruksi Anda. Hubungi kami melalui telepon atau email yang tersedia di situs web kami untuk mendapatkan informasi lebih rinci atau melakukan konsultasi.
 
-#### Dimensi Besi Wiremesh pada Cor Dak Lantai
+#### Dimensi Besi Wiremesh untuk Cor Dak Lantai
 
-Material besi wiremesh biasanya digunakan sebagai perkuatan pada konstruksi beton seperti pelat lantai, kolom, dan dinding. Untuk cor dak lantai, dimensi besi wiremesh yang sesuai bergantung pada muatan yang akan ditopang oleh lantai tersebut. Berikut adalah beberapa ukuran besi wiremesh yang cocok untuk cor dak lantai:
+Besi wiremesh berperan penting dalam memperkuat struktur cor dak lantai. Pemilihan dimensi yang tepat bergantung pada beban yang akan ditopang. Berikut adalah beberapa rekomendasi ukuran besi wiremesh untuk cor dak lantai:
 
 - Ukuran 5 x 5 dengan tebal besi 6 mm
 - Ukuran 6 x 6 dengan tebal besi 6 – 7 mm
 - Ukuran 7 x 7 dengan tebal besi 7 – 8 mm
 - Ukuran 8 x 8 dengan tebal besi 8 – 9 mm
 
-Mohon diingat bahwa ukuran besi wiremesh yang cocok untuk cor dak lantai dapat bervariasi bergantung pada beban yang dibebankan dan kebutuhan proyek konstruksi Anda. Silakan hubungi tim kami di telepon atau surel yang tersedia di situs web kami untuk informasi lebih lanjut mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Mohon diingat bahwa ukuran yang paling sesuai dapat bervariasi. Silakan konsultasikan dengan tim kami melalui telepon atau email yang tertera di situs web kami untuk menentukan pilihan terbaik untuk proyek Anda di Gandul Depok.
 
-#### Ukuran Besi Wiremesh pada Pagar
+#### Ukuran Besi Wiremesh untuk Pagar
 
-Material besi wiremesh dapat digunakan sebagai bahan untuk membuat pagar. Dimensi besi wiremesh yang cocok untuk pagar tergantung pada fungsi dan kebutuhan pagar tersebut. Berikut adalah beberapa ukuran besi wiremesh yang cocok untuk membuat pagar:
+Besi wiremesh juga sering digunakan dalam pembuatan pagar. Berikut adalah beberapa ukuran yang umum digunakan:
 
 - Ukuran 5 x 5 dengan tebal besi 4 – 5 mm
 - Ukuran 6 x 6 dengan tebal besi 5 – 6 mm
 - Ukuran 7 x 7 dengan tebal besi 6 – 7 mm
 - Ukuran 8 x 8 dengan tebal besi 7 – 8 mm
 
-Mohon diingat bahwa ukuran besi wiremesh yang cocok untuk pagar dapat bervariasi tergantung pada fungsi dan persyaratan pagar Anda. Anda bisa kontak tim kami di no telp atau email yang tersedia di situs web kami untuk informasi lebih lanjut tentang produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Untuk informasi lebih detail atau penawaran khusus, jangan ragu untuk menghubungi tim kami melalui telepon atau email di situs web kami.
 
-### Material besi Hollow
+### Material Besi Hollow
 
 ![Jual Besi UNP di Gandul Depok](/images/hollow/besi-hollow-18.png)
 
-Material besi besi hollow merupakan jenis besi kosong dengan bentuk penampang yang berbeda-beda, seperti persegi dan persegi panjang. Material besi hollow sering digunakan sebagai komponen pembangunan untuk struktur bangunan seperti kolom, balok, dan rangka atap. Di bawah ini adalah beberapa dimensi besi hollow yang umum digunakan:
+Besi hollow adalah solusi ideal untuk konstruksi yang membutuhkan kekuatan dan bobot yang ringan. Tersedia dalam berbagai bentuk penampang, seperti persegi dan persegi panjang, besi hollow banyak digunakan untuk struktur bangunan. Berikut adalah beberapa ukuran besi hollow yang umum digunakan:
 
 - Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
@@ -107,7 +106,17 @@ Material besi besi hollow merupakan jenis besi kosong dengan bentuk penampang ya
 - Besi Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
 
-Mohon diingat bahwa ukuran besi hollow dapat bervariasi bergantung pada kebutuhan proyek konstruksi Anda. Anda bisa hubungi tim kami di nomor telepon atau surel yang tersedia di website kami untuk informasi lebih lanjut tentang produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Untuk mengetahui informasi lebih lanjut mengenai produk kami atau mendapatkan penawaran harga terbaik untuk proyek Anda di Gandul Depok, silakan hubungi tim kami melalui telepon atau email yang tersedia di situs web kami. Jangan tunda, pastikan kekuatan bangunan Anda dengan besi berkualitas dari Sumber Baja Mandiri. [Harga Terbaru Besi UNP di Bualan Agustus](/cnp-unp/harga-terbaru-besi-unp-di-bualan-agustus/) 
+<table class="table">
+  <caption>Spesifikasi Besi UNP</caption>
+  <thead>
+    <tr><th>Ukuran</th><th>Ketebalan</th><th>Panjang</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>10</td><td>1,2 mm - 3,0 mm</td><td>6m/12m</td></tr>
+  </tbody>
+</table>
+
 
 ### Besi UNP
 

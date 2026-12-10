@@ -164,7 +164,19 @@
     "/cnp-unp/jual-besi-inp-di-tambun-bekasi/",
     "/cnp-unp/jual-besi-inp-di-tirtajaya-depok/",
     "/cnp-unp/jual-besi-inp-di-tirtajaya-karawang/",
-    "/cnp-unp/jual-besi-unp-di-babelan-bekasi/"
+    "/cnp-unp/jual-besi-unp-di-babelan-bekasi/",
+    "/cnp-unp/jual-besi-inp-di-pasir-jaya-bogor/",
+    "/cnp-unp/jual-besi-inp-di-pluit-jakarta/",
+    "/cnp-unp/jual-besi-inp-di-sukasari-purwakarta/",
+    "/cnp-unp/jual-besi-unp-di-banyusari-karawang/",
+    "/cnp-unp/jual-besi-unp-di-cilangkap-depok/",
+    "/cnp-unp/jual-besi-unp-di-curug-bogor/",
+    "/cnp-unp/jual-besi-unp-di-galaxi-bekasi/",
+    "/cnp-unp/jual-besi-unp-di-gandul-depok/",
+    "/cnp-unp/jual-besi-unp-di-kab-indramayu/",
+    "/cnp-unp/jual-besi-unp-di-kedung-jaya-bogor/",
+    "/cnp-unp/jual-besi-unp-di-kotabaru-karawang/",
+    "/cnp-unp/jual-besi-unp-di-kutawaluya-karawang/"
   ],
   "failed": {
     "/cnp-unp/harga-terbaru-baja-cnp-di-bualan-januari/": 1,
@@ -244,8 +256,15 @@
     "/cnp-unp/jual-besi-inp-di-maniis-purwakarta/": 1,
     "/cnp-unp/jual-besi-inp-di-menteng-jakarta/": 1,
     "/cnp-unp/jual-besi-inp-di-pasir-jaya-bogor/": 1,
-    "/cnp-unp/jual-besi-inp-di-pasir-putih-depok/": 1,
+    "/cnp-unp/jual-besi-inp-di-pasir-putih-depok/": 2,
     "/cnp-unp/jual-besi-inp-di-pluit-jakarta/": 1,
-    "/cnp-unp/jual-besi-inp-di-sukasari-purwakarta/": 1
+    "/cnp-unp/jual-besi-inp-di-sukasari-purwakarta/": 1,
+    "/cnp-unp/jual-besi-unp-di-batutulis-bogor/": 1,
+    "/cnp-unp/jual-besi-unp-di-cilincing-jakarta/": 1,
+    "/cnp-unp/jual-besi-unp-di-ciluar-bogor/": 1,
+    "/cnp-unp/jual-besi-unp-di-ciwaringin-bogor/": 1,
+    "/cnp-unp/jual-besi-unp-di-duren-mekar-depok/": 1,
+    "/cnp-unp/jual-besi-unp-di-jatijajar-depok/": 1,
+    "/cnp-unp/jual-besi-unp-di-kalimulya-depok/": 1
   }
 }
