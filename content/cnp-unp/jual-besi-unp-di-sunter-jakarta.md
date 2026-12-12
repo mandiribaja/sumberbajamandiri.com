@@ -1,7 +1,7 @@
 ---
 title: "Jual Besi UNP di Sunter Jakarta"
 date: "2024-03-01"
-lastmod: "2026-11-29"
+lastmod: "2026-12-12"
 categories: "cnp-unp"
 toc: true
 draft: false
@@ -10,35 +10,21 @@ description: "Jual Besi UNP di Sunter Jakarta – Sumber Baja Mandiri merupakan 
 meta_title: "Jual Besi UNP di Sunter Jakarta | Sumber Baja Mandiri"
 focus_keyphrase: "jual besi unp di sunter jakarta"
 ---
+**Jual Besi UNP di Sunter Jakarta** – Mencari pemasok besi UNP terpercaya di Sunter Jakarta? Sumber Baja Mandiri hadir sebagai solusi untuk kebutuhan konstruksi Anda. Kami menyediakan beragam pilihan material besi berkualitas, termasuk besi UNP, dengan harga yang kompetitif. Keberhasilan proyek Anda adalah prioritas kami, dan kami berkomitmen memberikan produk dan layanan terbaik.
 
-**Jual Besi UNP di Sunter Jakarta** – Sumber Baja Mandiri merupakan solusi yang tepat untuk kebutuhan material besi Anda. Kami menyediakan barang yang bagus dengan harga terjangkau. Termasuk material besi beton, kami memiliki berbagai jenis material besi yang dapat memenuhi permintaan proyek bangunan Anda.
-
-Kami menyadari bahwa mencari tahu bahan besi yang bagus dan dapat dipercaya tidaklah mudah, namun kami berusaha keras untuk memberikan produk-produk yang memenuhi standar standar kualitas tinggi dan harga terjangkau. Dalam perjalanan bisnis kami, kami telah bekerja sama dengan sejumlah besar kontraktor dan pengembang di seluruh penjuru wilayah, dan juga kami siap membantu Anda dalam memenuhi kebutuhan material besi untuk proyek konstruksi Anda.
+Kami memahami bahwa memilih material konstruksi yang tepat sangat penting untuk kekuatan dan keamanan bangunan Anda. Sumber Baja Mandiri berdedikasi menyediakan produk yang memenuhi standar kualitas tinggi, didukung oleh pengalaman dan reputasi yang telah teruji. Dengan menjalin kerjasama dengan banyak kontraktor dan pengembang di wilayah ini, kami telah membuktikan diri sebagai mitra yang andal.
 
 ![Jual Besi UNP di Sunter Jakarta](/images/cnp-unp/besi-inp-cnp-unp-5.png)
 
-## Beberapa jenis besi yang kami jual di Sunter Jakarta
+## Ragam Pilihan Besi UNP Berkualitas di Sunter Jakarta
 
-Di bawah ini adalah beberapa jenis besi yang tersedia di perusahaan kami dengan stok yang tersedia yang memadai dari berbagai merek beton. Sangat cocok untuk membantu proyek pengerjaan bangunan Anda dan ini deskripsi spesifikasi secara lengkapnya.
+Berikut adalah jenis-jenis besi yang tersedia di perusahaan kami, dilengkapi stok yang memadai dari berbagai merek terkemuka. Material-material ini dirancang untuk mendukung kelancaran dan keberhasilan proyek pengerjaan bangunan Anda. Berikut adalah spesifikasi lengkapnya:
 
 ![Jual Besi UNP di Sunter Jakarta](/images/polos-ulir/besi-polos-ulir-33.png)
 
-### Besi Beton Polos
+### Besi Beton Polos: Fondasi Kokoh Proyek Anda
 
-Besi beton polos adalah varian besi beton yang tanpa memiliki reinforcement atau reinforcement pada sisi-sisinya. Berikut adalah spesifikasi dan spesifikasi besi beton polos yang ada:
-
-| Diameter (mm) | Berat (kg/m) | Panjang (m) |
-| --- | --- | --- |
-| 6 | 0.222 | 6 – 12 |
-| 8 | 0.395 | 6 – 12 |
-| 10 | 0.617 | 6 – 12 |
-| 12 | 0.888 | 6 – 12 |
-| 16 | 1.58 | 6 – 12 |
-| 20 | 2.47 | 6 – 12 |
-
-### Besi Beton Ulir
-
-Besi beton ulir adalah varian besi beton yang memiliki penguatan pada permukaannya. Tulangan ini berbentuk ulir, sehingga meningkatkan kekuatan bangunan beton. Berikut ini adalah ukuran dan spesifikasi besi beton ulir yang tersedia:
+Besi beton polos merupakan jenis tulangan beton yang tidak memiliki permukaannya. Sifatnya yang sederhana menjadikannya pilihan yang efektif untuk aplikasi tertentu. Berikut adalah spesifikasi dan ukuran besi beton polos yang tersedia:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -49,13 +35,26 @@ Besi beton ulir adalah varian besi beton yang memiliki penguatan pada permukaann
 | 16 | 1.58 | 6 – 12 |
 | 20 | 2.47 | 6 – 12 |
 
-Mohon dicatat dimensi dan spesifikasi besi beton polos dan ulir dapat berbeda tergantung pada keperluan pekerjaan pengerjaan Anda. Jangan ragu hubungi kelompok kami di telepon atau e-mail yang tersedia di halaman web kami untuk informasi lebih lanjut mengenai produk kami atau untuk konsultasi mengenai permintaan konstruksi Anda.
+### Besi Beton Ulir: Kekuatan Ekstra untuk Struktur Lebih Aman
 
-### Besi Wiremesh
+Besi beton ulir, dengan tekstur ulir pada permukaannya, menawarkan daya cengkeram yang lebih kuat antara besi dan beton. Peningkatan kekuatan ini menjadikan besi beton ulir ideal untuk aplikasi yang membutuhkan ketahanan tinggi. Berikut adalah ukuran dan spesifikasi besi beton ulir yang tersedia:
+
+| Diameter (mm) | Berat (kg/m) | Panjang (m) |
+| --- | --- | --- |
+| 6 | 0.222 | 6 – 12 |
+| 8 | 0.395 | 6 – 12 |
+| 10 | 0.617 | 6 – 12 |
+| 12 | 0.888 | 6 – 12 |
+| 16 | 1.58 | 6 – 12 |
+| 20 | 2.47 | 6 – 12 |
+
+Perlu diingat bahwa dimensi dan spesifikasi besi beton polos dan ulir dapat disesuaikan dengan kebutuhan proyek Anda. Jangan ragu untuk menghubungi tim kami melalui telepon atau email yang tertera di halaman web kami untuk informasi lebih lanjut atau konsultasi mengenai kebutuhan konstruksi Anda.
+
+### Besi Wiremesh: Penguat Beton Efisien dan Praktis
 
 ![Jual Besi UNP di Sunter Jakarta](/images/wiremesh/wiremesh-ulir-16.png)
 
-Besi wiremesh adalah jenis besi berbentuk lembaran dengan susunan kawat baja yang dihubungkan dengan cara disusun dan dilas membentuk rangkaian. Wiremesh sering digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut adalah dimensi dan detail besi wiremesh yang tersedia:
+Besi wiremesh adalah lembaran kawat baja yang saling terhubung melalui proses pengikatan dan pengelasan. Material ini berperan penting dalam memperkuat struktur beton pada elemen seperti pelat lantai, kolom, dan dinding. Berikut adalah dimensi dan detail besi wiremesh yang tersedia:
 
 | Ukuran (mm) | Berat (kg/m2) | Panjang (m) | Lebar (m) |
 | --- | --- | --- | --- |
@@ -66,35 +65,35 @@ Besi wiremesh adalah jenis besi berbentuk lembaran dengan susunan kawat baja yan
 | 10 x 10 | 16.67 | 2.4 – 5.4 | 1.2 – 2.4 |
 | 12 x 12 | 23.53 | 2.4 – 5.4 | 1.2 – 2.4 |
 
-Harap dicatat bahwa dimensi dan spesifikasi besi wiremesh dapat bervariasi tergantung pada kebutuhan proyek konstruksi Anda. Silakan hubungi tim kami di kontak atau email yang tersedia di website kami untuk kabar tambahan mengenai produk kami atau untuk pertimbangan mengenai kebutuhan konstruksi Anda.
+Dimensi dan spesifikasi besi wiremesh dapat bervariasi sesuai dengan kompleksitas dan kebutuhan proyek konstruksi Anda. Hubungi tim kami melalui kontak atau email yang tersedia di website kami untuk informasi tambahan mengenai produk kami atau untuk mendapatkan rekomendasi yang tepat.
 
-#### Dimensi Besi Wiremesh untuk Cor Dak Lantai
+#### Dimensi Besi Wiremesh untuk Aplikasi Cor Dak Lantai
 
-Besi wiremesh sering digunakan sebagai perkuatan pada konstruksi beton seperti pelat lantai, kolom, dan dinding. Bagi cor dak lantai, dimensi besi wiremesh yang sesuai tergantung pada beban yang akan ditopang oleh lantai tersebut. Di bawah ini adalah beberapa ukuran besi wiremesh yang cocok untuk cor dak lantai:
+Besi wiremesh secara efektif meningkatkan kekuatan dan daya tahan cor dak lantai. Pemilihan ukuran yang tepat bergantung pada beban yang akan ditanggung oleh lantai. Berikut beberapa rekomendasi ukuran besi wiremesh untuk aplikasi cor dak lantai:
 
 - Ukuran 5 x 5 dengan tebal besi 6 mm
 - Ukuran 6 x 6 dengan tebal besi 6 – 7 mm
 - Ukuran 7 x 7 dengan tebal besi 7 – 8 mm
 - Ukuran 8 x 8 dengan tebal besi 8 – 9 mm
 
-Harap dicatat bahwa ukuran besi wiremesh yang cocok untuk cor dak lantai dapat berbeda bergantung pada muatan yang ditopang dan kebutuhan proyek konstruksi Anda. Anda bisa kontak tim kami di nomor telepon atau email yang tersedia di website kami untuk informasi lebih lanjut tentang produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Untuk memastikan kesesuaian ukuran besi wiremesh dengan kebutuhan spesifik proyek Anda, silakan konsultasikan dengan tim kami melalui nomor telepon atau email yang tertera di situs web kami.
 
-#### Ukuran Besi Wiremesh pada Pagar
+#### Ukuran Besi Wiremesh untuk Pembuatan Pagar
 
-Besi wiremesh dapat digunakan sebagai bahan untuk membuat pagar. Dimensi besi wiremesh yang cocok untuk pagar bergantung pada tujuan dan persyaratan pagar tersebut. Di bawah ini adalah beberapa ukuran besi wiremesh yang cocok untuk membuat pagar:
+Besi wiremesh juga merupakan material yang ideal untuk pembuatan pagar yang kuat dan tahan lama. Pemilihan ukuran yang tepat bergantung pada fungsi dan persyaratan keamanan pagar. Berikut adalah beberapa ukuran besi wiremesh yang direkomendasikan untuk pembuatan pagar:
 
 - Ukuran 5 x 5 dengan tebal besi 4 – 5 mm
 - Ukuran 6 x 6 dengan tebal besi 5 – 6 mm
 - Ukuran 7 x 7 dengan tebal besi 6 – 7 mm
 - Ukuran 8 x 8 dengan tebal besi 7 – 8 mm
 
-Harap dicatat bahwa dimensi besi wiremesh yang cocok untuk pagar dapat berbeda tergantung pada tujuan dan kebutuhan pagar Anda. Silakan kontak tim kami di no telp atau surel yang tersedia di situs web kami untuk keteranga tambahan mengenai produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Jangan ragu untuk menghubungi tim kami melalui nomor telepon atau email yang tersedia di situs web kami untuk mendapatkan informasi lebih lanjut atau rekomendasi yang sesuai dengan kebutuhan pagar Anda.
 
-### Material besi Hollow
+### Material Besi Hollow: Solusi Konstruksi Ringan dan Kuat
 
 ![Jual Besi UNP di Sunter Jakarta](/images/hollow/besi-hollow-17.png)
 
-Besi hollow merupakan jenis besi berongga dengan bentuk penampang yang variatif, seperti persegi dan persegi panjang. Material besi hollow sering digunakan sebagai komponen pembangunan untuk struktur bangunan seperti kolom, balok, dan rangka atap. Berikut adalah beberapa ukuran besi hollow yang umum digunakan:
+Besi hollow merupakan jenis besi berongga dengan berbagai bentuk penampang, seperti persegi dan persegi panjang. Sifatnya yang ringan namun kuat menjadikan besi hollow ideal untuk berbagai aplikasi konstruksi, termasuk kolom, balok, dan rangka atap. Berikut adalah beberapa ukuran besi hollow yang umum digunakan:
 
 - Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
@@ -107,7 +106,7 @@ Besi hollow merupakan jenis besi berongga dengan bentuk penampang yang variatif,
 - Besi Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
 
-Harap dicatat bahwa dimensi besi hollow dapat bervariasi bergantung pada persyaratan proyek konstruksi Anda. Anda bisa kontak tim kami di nomor telepon atau email yang tersedia di situs web kami untuk keteranga tambahan tentang produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Dimensi besi hollow dapat disesuaikan dengan kebutuhan proyek konstruksi Anda. Untuk informasi lebih lanjut mengenai produk kami, atau untuk konsultasi mengenai kebutuhan konstruksi Anda di Sunter Jakarta, silakan hubungi tim kami melalui nomor telepon atau email yang tersedia di situs web kami. Untuk mengetahui daftar harga besi UNP dan produk lainnya, silakan lihat [[[PLACEHOLDER_N]]] di website kami atau hubungi tim kami.
 
 ### Besi UNP
 
