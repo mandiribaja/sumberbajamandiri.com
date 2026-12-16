@@ -1,7 +1,7 @@
 ---
 title: "Jual Besi Hollow Hitam di Ciparigi Bogor"
 date: "2023-02-11"
-lastmod: "2026-11-29"
+lastmod: "2026-12-16"
 categories: "hollow"
 toc: true
 draft: false
@@ -10,35 +10,21 @@ description: "Jual Besi Hollow Hitam di Ciparigi Bogor – Selamat datang di Sum
 meta_title: "Jual Besi Hollow Hitam di Ciparigi Bogor"
 focus_keyphrase: "jual besi hollow hitam di ciparigi bogor"
 ---
+**Jual Besi Hollow Hitam di Ciparigi Bogor** – Mencari solusi terpercaya untuk kebutuhan konstruksi Anda di Ciparigi Bogor? Sumber Baja Mandiri hadir sebagai penyedia besi dan baja berkualitas tinggi. Kami memahami pentingnya material yang kokoh dan andal untuk fondasi bangunan Anda. Dengan pengalaman bertahun-tahun, kami siap mendukung kelancaran proyek Anda.
 
-**Jual Besi Hollow Hitam di Ciparigi Bogor** – Selamat datang di Sumber Baja Mandiri Kami ialah penyedia bahan besi berkualitas dengan harga murah. Kami sangat senang dapat memperkenalkan barang kami kepada Anda dan bertindak membantu dalam memenuhi keperluan bahan besi Anda.
-
-Tim kami memahami bahwa sebagai konsumen yang cerdas, Anda biasanya mencari material besi yang handal dan dapat diandalkan dengan biaya yang terjangkau. Untuk itu kami hadir untuk memberikan jawaban terbaik untuk permintaan material besi Anda. Dari beton besi, rebar (baja tulangan)ulir, rebar (baja tulangan)polos, pipa kotak, besi baja, pipa besi, hingga siku besi, kami menyediakan semua tipe material besi yang Anda butuhkan untuk pekerjaan Anda.
+Kami menyadari bahwa Anda, sebagai konsumen yang bijak, mengutamakan kualitas dan harga yang bersaing. Itulah mengapa kami menyediakan berbagai jenis besi, mulai dari besi beton, wiremesh, hingga besi hollow, dengan harga yang kompetitif. Dengan ketersediaan stok yang memadai dan pelayanan yang responsif, kami berkomitmen untuk menjadi mitra terpercaya Anda.
 
 ![Jual Besi Hollow Hitam di Ciparigi Bogor](/images/hollow/besi-hollow-11.png)
 
-## Beberapa jenis besi yang kami jual di Ciparigi Bogor
+## Pilihan Besi Hollow dan Baja Berkualitas di Ciparigi Bogor
 
-Di bawah ini adalah varian besi yang bisa Anda dapatkan dengan ketersediaan stok yang memadai dari macam-macam brand beton. Cocok sekali untuk membantu proyek konstruksi bangunan para konsumen dan berikut ini penjelasan spesifikasi secara detailnya.
+Bersama Sumber Baja Mandiri, Anda akan menemukan beragam varian besi yang sesuai dengan kebutuhan proyek konstruksi Anda di Ciparigi Bogor. Kami menyediakan berbagai merek dan spesifikasi, memastikan Anda mendapatkan material yang tepat untuk struktur bangunan yang kuat dan tahan lama. Berikut adalah detail lengkap mengenai produk-produk unggulan kami:
 
 ![Jual Besi Hollow Hitam di Ciparigi Bogor](/images/polos-ulir/besi-polos-ulir-4.png)
 
-### Besi Beton Polos
+### Besi Beton Polos: Fondasi Kokoh untuk Struktur Anda
 
-Material beton polos adalah jenis besi beton yang tanpa memiliki penguatan atau penguatan pada sisi-sisinya. Berikut adalah dimensi dan keterangan besi beton polos yang tersedia:
-
-| Diameter (mm) | Berat (kg/m) | Panjang (m) |
-| --- | --- | --- |
-| 6 | 0.222 | 6 – 12 |
-| 8 | 0.395 | 6 – 12 |
-| 10 | 0.617 | 6 – 12 |
-| 12 | 0.888 | 6 – 12 |
-| 16 | 1.58 | 6 – 12 |
-| 20 | 2.47 | 6 – 12 |
-
-### Besi Beton Ulir
-
-Besi beton ulir adalah jenis besi beton yang memiliki tulangan pada sisi-sisinya. Tulangan ini berbentuk ulir, sehingga menguatkan konstruksi beton. Berikut ini adalah ukuran dan keterangan besi beton ulir yang ada:
+Besi beton polos adalah material dasar dalam konstruksi beton bertulang. Meskipun tanpa ulir, besi ini tetap memberikan kekuatan tarik yang signifikan. Berikut adalah dimensi dan spesifikasi besi beton polos yang tersedia:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -49,13 +35,26 @@ Besi beton ulir adalah jenis besi beton yang memiliki tulangan pada sisi-sisinya
 | 16 | 1.58 | 6 – 12 |
 | 20 | 2.47 | 6 – 12 |
 
-Mohon dicatat ukuran dan spesifikasi besi beton polos dan ulir dapat berbeda menyesuaikan pada keperluan proyek pengerjaan Anda. Silakan hubungi grup kami di telp atau e-mail yang tersedia di website kami untuk informasi lebih lanjut mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+### Besi Beton Ulir: Kekuatan Optimal dengan Desain Ulir
 
-### Besi Wiremesh
+Besi beton ulir dirancang untuk memberikan cengkeraman yang lebih kuat pada beton. Ulir pada permukaannya meningkatkan daya ikat, menghasilkan struktur yang lebih tahan terhadap beban dan tekanan. Berikut ini adalah ukuran dan keterangan besi beton ulir yang ada:
+
+| Diameter (mm) | Berat (kg/m) | Panjang (m) |
+| --- | --- | --- |
+| 6 | 0.222 | 6 – 12 |
+| 8 | 0.395 | 6 – 12 |
+| 10 | 0.617 | 6 – 12 |
+| 12 | 0.888 | 6 – 12 |
+| 16 | 1.58 | 6 – 12 |
+| 20 | 2.47 | 6 – 12 |
+
+Perlu diingat, ukuran dan spesifikasi besi beton polos dan ulir bisa disesuaikan dengan kebutuhan spesifik proyek Anda. Jangan ragu untuk menghubungi tim kami melalui telepon atau email yang tertera di website kami untuk konsultasi dan informasi lebih lanjut.
+
+### Besi Wiremesh: Penguat Struktur yang Efisien
 
 ![Jual Besi Hollow Hitam di Ciparigi Bogor](/images/wiremesh/wiremesh-ulir-4.png)
 
-Material baja wiremesh adalah jenis besi berbentuk lembaran dengan susunan kawat baja yang dihubungkan dengan cara disusun dan dilas membentuk jaring-jaring. Wiremesh sering digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut adalah dimensi dan keterangan besi wiremesh yang tersedia:
+Wiremesh, atau baja anyam, adalah jaring kawat baja yang dilas menjadi satu kesatuan. Material ini berfungsi memperkuat struktur beton, mencegah retak, dan meningkatkan daya tahan. Berikut adalah dimensi dan keterangan besi wiremesh yang tersedia:
 
 | Ukuran (mm) | Berat (kg/m2) | Panjang (m) | Lebar (m) |
 | --- | --- | --- | --- |
@@ -66,35 +65,35 @@ Material baja wiremesh adalah jenis besi berbentuk lembaran dengan susunan kawat
 | 10 x 10 | 16.67 | 2.4 – 5.4 | 1.2 – 2.4 |
 | 12 x 12 | 23.53 | 2.4 – 5.4 | 1.2 – 2.4 |
 
-Harap dicatat bahwa ukuran dan spesifikasi besi wiremesh dapat bervariasi tergantung pada tuntutan proyek konstruksi Anda. Silakan hubungi tim kami di kontak atau email yang tersedia di situs web kami untuk detail mengenai produk kami atau untuk pertimbangan mengenai permintaan konstruksi Anda.
+Spesifikasi besi wiremesh dapat bervariasi sesuai dengan kebutuhan proyek Anda. Hubungi tim kami melalui kontak atau email di situs web kami untuk detail produk atau konsultasi khusus.
 
-#### Dimensi Material besi Wiremesh pada Cor Dak Lantai
+#### Dimensi Material Besi Wiremesh yang Tepat untuk Cor Dak Lantai
 
-Material besi wiremesh sering digunakan sebagai perkuatan pada struktur beton seperti pelat lantai, kolom, dan dinding. Bagi cor dak lantai, dimensi besi wiremesh yang sesuai bergantung pada beban yang akan dibebankan oleh lantai tersebut. Berikut adalah beberapa dimensi besi wiremesh yang cocok untuk cor dak lantai:
+Penggunaan wiremesh dalam cor dak lantai sangat penting untuk mencegah keretakan dan meningkatkan kekuatan struktur. Pemilihan ukuran yang tepat bergantung pada beban yang akan ditanggung oleh lantai. Berikut adalah beberapa rekomendasi ukuran:
 
 - Ukuran 5 x 5 dengan tebal besi 6 mm
 - Ukuran 6 x 6 dengan tebal besi 6 – 7 mm
 - Ukuran 7 x 7 dengan tebal besi 7 – 8 mm
 - Ukuran 8 x 8 dengan tebal besi 8 – 9 mm
 
-Harap dicatat bahwa dimensi besi wiremesh yang sesuai untuk cor dak lantai dapat bervariasi tergantung pada beban yang ditopang dan kebutuhan proyek konstruksi Anda. Anda bisa hubungi tim kami di no telp atau email yang tersedia di situs web kami untuk keteranga tambahan mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Konsultasikan kebutuhan proyek Anda dengan tim kami untuk mendapatkan rekomendasi ukuran wiremesh yang paling sesuai.
 
-#### Ukuran Besi Wiremesh untuk Pagar
+#### Ukuran Besi Wiremesh Ideal untuk Aplikasi Pagar
 
-Besi wiremesh dapat digunakan sebagai komponen untuk membuat pagar. Ukuran besi wiremesh yang cocok untuk pagar bergantung pada fungsi dan persyaratan pagar tersebut. Berikut adalah beberapa dimensi besi wiremesh yang cocok untuk membuat pagar:
+Wiremesh juga merupakan pilihan populer untuk pembuatan pagar yang kuat dan tahan lama. Pilihan ukuran tergantung pada fungsi dan keamanan pagar yang diinginkan. Berikut adalah beberapa opsi:
 
 - Ukuran 5 x 5 dengan tebal besi 4 – 5 mm
 - Ukuran 6 x 6 dengan tebal besi 5 – 6 mm
 - Ukuran 7 x 7 dengan tebal besi 6 – 7 mm
 - Ukuran 8 x 8 dengan tebal besi 7 – 8 mm
 
-Mohon diingat bahwa dimensi besi wiremesh yang cocok untuk pagar dapat bervariasi bergantung pada tujuan dan persyaratan pagar Anda. Silakan hubungi tim kami di nomor telepon atau email yang tersedia di website kami untuk informasi lebih lanjut mengenai produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Tim kami siap membantu Anda memilih ukuran wiremesh yang paling optimal untuk aplikasi pagar Anda.
 
-### Besi Hollow Hitam
+### Besi Hollow Hitam: Solusi Struktur Ringan dan Kuat
 
 ![Jual Besi Hollow Hitam di Ciparigi Bogor](/images/hollow/besi-hollow-15.png)
 
-Besi hollow merupakan jenis besi kosong dengan bentuk penampang yang variatif, seperti persegi dan persegi panjang. Besi hollow sering digunakan sebagai komponen pembangunan untuk struktur bangunan seperti kolom, balok, dan rangka atap. Di bawah ini adalah beberapa dimensi besi hollow yang umum digunakan:
+Besi hollow adalah profil baja dengan penampang kosong, ideal untuk berbagai aplikasi konstruksi. Tersedia dalam bentuk persegi dan persegi panjang, material ini menawarkan kombinasi kekuatan dan bobot yang ringan. Berikut adalah beberapa dimensi besi hollow yang umum digunakan:
 
 - Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
@@ -107,7 +106,7 @@ Besi hollow merupakan jenis besi kosong dengan bentuk penampang yang variatif, s
 - Besi Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
 
-Mohon diingat bahwa dimensi besi hollow dapat bervariasi bergantung pada persyaratan proyek konstruksi Anda. Anda bisa hubungi tim kami di nomor telepon atau email yang tersedia di website kami untuk informasi lebih lanjut mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Untuk informasi lebih detail mengenai spesifikasi, ketersediaan stok, atau konsultasi kebutuhan proyek Anda di Ciparigi Bogor, silakan hubungi tim kami. Jangan tunda, segera wujudkan impian konstruksi Anda dengan Sumber Baja Mandiri! [[[PLACEHOLDER_N]]]
 
 ### Besi INP, UNP, CNP
 
