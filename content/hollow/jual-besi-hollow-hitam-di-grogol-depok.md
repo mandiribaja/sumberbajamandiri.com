@@ -1,7 +1,7 @@
 ---
 title: "Jual Besi Hollow Hitam di Grogol Depok"
 date: "2023-07-29"
-lastmod: "2026-11-29"
+lastmod: "2026-12-16"
 categories: "hollow"
 toc: true
 draft: false
@@ -10,35 +10,21 @@ description: "Jual Besi Hollow Hitam di Grogol Depok – Sumber Baja Mandiri yai
 meta_title: "Jual Besi Hollow Hitam di Grogol Depok | Sumber Baja Mandiri"
 focus_keyphrase: "jual besi hollow hitam di grogol depok"
 ---
+**Jual Besi Hollow Hitam di Grogol Depok** – Mencari material konstruksi yang andal dan berkualitas di Grogol Depok? Sumber Baja Mandiri hadir sebagai solusi terpercaya untuk kebutuhan besi dan baja Anda. Kami menyediakan beragam pilihan besi, termasuk besi hollow hitam, dengan harga bersaing dan layanan prima. Bangun proyek Anda dengan pondasi yang kokoh bersama kami!
 
-**Jual Besi Hollow Hitam di Grogol Depok** – Sumber Baja Mandiri yaitu pilihan tepat untuk persyaratan bahan besi Anda. Kami memiliki barang yang bagus dengan harga bersaing. Termasuk besi ulir, menyediakan berbagai pilihan bahan besi yang siap memenuhi permintaan proyek bangunan Anda.
-
-Kami menyadari bahwa menemukan bahan besi yang berkualitas tidaklah mudah, namun kami berusaha keras untuk memasok material-material yang memenuhi standar persyaratan kualitas yang tinggi dan harga terjangkau. Dalam pengalaman kami dalam industri, kami telah bermitra dengan sejumlah besar kontraktor dan pengembang di berbagai daerah, dan juga kami siap membantu dalam memasok bahan besi untuk proyek pembangunan Anda.
+Kami memahami betul tantangan dalam mendapatkan material bangunan berkualitas tinggi. Oleh karena itu, Sumber Baja Mandiri berkomitmen untuk menyediakan produk yang memenuhi standar mutu tinggi dan sesuai dengan anggaran Anda. Pengalaman kami yang mapan di industri konstruksi telah menjadikan kami mitra terpercaya bagi banyak kontraktor dan pengembang di berbagai wilayah, dan kini di Grogol Depok.
 
 ![Jual Besi Hollow Hitam di Grogol Depok](/images/hollow/besi-hollow-10.png)
 
-## Beberapa jenis besi yang kami jual di Grogol Depok
+## Pilihan Besi Berkualitas untuk Proyek Anda di Grogol Depok
 
-Di bawah ini adalah jenis-jenis besi yang bisa Anda dapatkan dari ketersediaan stok yang memadai dari beberapa merek beton. Sangat cocok untuk menunjang proyek pengerjaan bangunan Anda dan ini penjelasan spesifikasi secara komplitnya.
+Kami menyediakan berbagai jenis besi untuk memenuhi kebutuhan spesifik proyek konstruksi Anda. Ketersediaan stok yang memadai dari berbagai merek ternama memastikan kelancaran pekerjaan Anda. Berikut adalah beberapa jenis besi yang kami sediakan:
 
 ![Jual Besi Hollow Hitam di Grogol Depok](/images/polos-ulir/besi-polos-ulir-1.png)
 
-### Besi Beton Polos
+### Besi Beton Polos: Fondasi yang Kuat untuk Bangunan Anda
 
-Besi beton polos adalah varian besi beton yang tidak memiliki tulangan atau penguatan pada bagiannya. Di bawah ini adalah spesifikasi dan keterangan besi beton polos yang dijual:
-
-| Diameter (mm) | Berat (kg/m) | Panjang (m) |
-| --- | --- | --- |
-| 6 | 0.222 | 6 – 12 |
-| 8 | 0.395 | 6 – 12 |
-| 10 | 0.617 | 6 – 12 |
-| 12 | 0.888 | 6 – 12 |
-| 16 | 1.58 | 6 – 12 |
-| 20 | 2.47 | 6 – 12 |
-
-### Besi Beton Ulir
-
-Material beton ulir adalah jenis besi beton yang memiliki reinforcement pada sisi-sisinya. Tulangan ini berbentuk ulir, sehingga menguatkan konstruksi beton. Berikut ini adalah ukuran dan keterangan besi beton ulir yang tersedia:
+Besi beton polos adalah jenis tulangan yang umum digunakan dalam konstruksi beton. Material ini memberikan kekuatan tarik pada bangunan. Berikut adalah spesifikasi besi beton polos yang tersedia:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -49,13 +35,26 @@ Material beton ulir adalah jenis besi beton yang memiliki reinforcement pada sis
 | 16 | 1.58 | 6 – 12 |
 | 20 | 2.47 | 6 – 12 |
 
-Silakan dicatat spesifikasi dan spesifikasi besi beton polos dan ulir dapat bervariasi menyesuaikan pada keperluan pekerjaan pengerjaan Anda. Jangan ragu hubungi kelompok kami di telp atau e-mail yang tersedia di website kami untuk informasi lebih lanjut mengenai produk kami atau untuk konsultasi mengenai keperluan konstruksi Anda.
+### Besi Beton Ulir: Meningkatkan Kekuatan dan Daya Tahan Struktur Anda
 
-### Besi Wiremesh
+Besi beton ulir, dengan permukaan bertekstur ulir, memberikan cengkeraman yang lebih baik dalam struktur beton, meningkatkan kekuatan dan daya tahan bangunan. Berikut adalah ukuran dan keterangan besi beton ulir yang tersedia:
+
+| Diameter (mm) | Berat (kg/m) | Panjang (m) |
+| --- | --- | --- |
+| 6 | 0.222 | 6 – 12 |
+| 8 | 0.395 | 6 – 12 |
+| 10 | 0.617 | 6 – 12 |
+| 12 | 0.888 | 6 – 12 |
+| 16 | 1.58 | 6 – 12 |
+| 20 | 2.47 | 6 – 12 |
+
+Perlu diperhatikan bahwa spesifikasi besi beton polos dan ulir dapat disesuaikan dengan kebutuhan proyek Anda. Hubungi tim kami melalui telepon atau email yang tertera di situs web kami untuk informasi lebih lanjut atau konsultasi spesifik.
+
+### Besi Wiremesh: Solusi Penguatan Beton yang Efisien
 
 ![Jual Besi Hollow Hitam di Grogol Depok](/images/wiremesh/wiremesh-ulir-7.png)
 
-Material baja wiremesh adalah jenis besi berbentuk lembaran dengan rangkaian kawat baja yang dihubungkan dengan cara disusun dan dilas membentuk saringan. Wiremesh sering digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut adalah spesifikasi dan keterangan besi wiremesh yang tersedia:
+Besi wiremesh adalah jaringan kawat baja yang dilas menjadi satu lembaran, berfungsi sebagai penguat struktur beton. Material ini ideal untuk pelat lantai, kolom, dan dinding. Berikut adalah spesifikasi dan keterangan besi wiremesh yang tersedia:
 
 | Ukuran (mm) | Berat (kg/m2) | Panjang (m) | Lebar (m) |
 | --- | --- | --- | --- |
@@ -66,35 +65,35 @@ Material baja wiremesh adalah jenis besi berbentuk lembaran dengan rangkaian kaw
 | 10 x 10 | 16.67 | 2.4 – 5.4 | 1.2 – 2.4 |
 | 12 x 12 | 23.53 | 2.4 – 5.4 | 1.2 – 2.4 |
 
-Harap dicatat bahwa ukuran dan detail besi wiremesh dapat bervariasi tergantung pada permintaan proyek konstruksi Anda. Silakan hubungi tim kami di nomor telepon atau email yang tersedia di situs web kami untuk detail mengenai produk kami atau untuk pertimbangan mengenai kebutuhan konstruksi Anda.
+Ukuran dan detail besi wiremesh dapat bervariasi sesuai kebutuhan proyek Anda. Jangan ragu untuk menghubungi tim kami melalui nomor telepon atau email yang tertera di situs web kami untuk informasi lebih lanjut atau konsultasi mendalam.
 
-#### Ukuran Material besi Wiremesh untuk Cor Dak Lantai
+#### Ukuran Besi Wiremesh untuk Cor Dak Lantai: Memastikan Kekuatan Optimal
 
-Besi wiremesh biasanya digunakan sebagai perkuatan pada struktur beton seperti plat lantai, kolom, dan dinding. Untuk cor dak lantai, ukuran besi wiremesh yang cocok tergantung pada muatan yang akan dibebankan oleh lantai tersebut. Di bawah ini adalah beberapa dimensi besi wiremesh yang cocok untuk cor dak lantai:
+Besi wiremesh memainkan peran penting dalam memperkuat struktur dak lantai. Pemilihan ukuran yang tepat bergantung pada beban yang akan ditopang oleh lantai. Berikut adalah beberapa rekomendasi ukuran:
 
 - Ukuran 5 x 5 dengan tebal besi 6 mm
 - Ukuran 6 x 6 dengan tebal besi 6 – 7 mm
 - Ukuran 7 x 7 dengan tebal besi 7 – 8 mm
 - Ukuran 8 x 8 dengan tebal besi 8 – 9 mm
 
-Mohon diingat bahwa ukuran besi wiremesh yang cocok untuk cor dak lantai dapat bervariasi tergantung pada beban yang ditopang dan kebutuhan proyek konstruksi Anda. Anda bisa kontak tim kami di no telp atau surel yang tersedia di situs web kami untuk keteranga tambahan mengenai produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Penting untuk diingat bahwa ukuran besi wiremesh yang paling sesuai akan tergantung pada spesifikasi proyek Anda. Hubungi tim kami untuk mendapatkan rekomendasi yang tepat.
 
-#### Dimensi Besi Wiremesh untuk Pagar
+#### Dimensi Besi Wiremesh untuk Pagar: Keamanan dan Kekuatan yang Terpercaya
 
-Besi wiremesh bisa digunakan sebagai bahan untuk membuat pagar. Ukuran besi wiremesh yang cocok untuk pagar tergantung pada tujuan dan kebutuhan pagar tersebut. Berikut adalah beberapa dimensi besi wiremesh yang cocok untuk membuat pagar:
+Besi wiremesh juga merupakan pilihan yang baik untuk pembuatan pagar yang kuat dan aman. Berikut adalah beberapa dimensi yang umum digunakan:
 
 - Ukuran 5 x 5 dengan tebal besi 4 – 5 mm
 - Ukuran 6 x 6 dengan tebal besi 5 – 6 mm
 - Ukuran 7 x 7 dengan tebal besi 6 – 7 mm
 - Ukuran 8 x 8 dengan tebal besi 7 – 8 mm
 
-Mohon diingat bahwa dimensi besi wiremesh yang cocok untuk pagar dapat berbeda tergantung pada tujuan dan kebutuhan pagar Anda. Anda bisa hubungi tim kami di nomor telepon atau surel yang tersedia di website kami untuk informasi lebih lanjut tentang produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Dimensi besi wiremesh untuk pagar dapat disesuaikan dengan kebutuhan keamanan dan estetika Anda. Konsultasikan kebutuhan Anda dengan tim kami untuk solusi terbaik.
 
-### Besi Hollow Hitam
+### Besi Hollow Hitam: Komponen Struktur yang Serbaguna
 
 ![Jual Besi Hollow Hitam di Grogol Depok](/images/hollow/besi-hollow-10.png)
 
-Besi hollow merupakan jenis besi kosong dengan bentuk penampang yang variatif, seperti persegi dan persegi panjang. Besi hollow sering digunakan sebagai komponen pembangunan untuk struktur bangunan seperti kolom, balok, dan rangka atap. Di bawah ini adalah beberapa dimensi besi hollow yang umum digunakan:
+Besi hollow hitam adalah profil baja berongga yang sering digunakan sebagai rangka bangunan, kolom, balok, dan atap. Material ini dikenal karena kekuatannya dan kemudahan dalam pengelasan. Berikut adalah beberapa dimensi besi hollow yang umum digunakan:
 
 - Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
@@ -107,7 +106,7 @@ Besi hollow merupakan jenis besi kosong dengan bentuk penampang yang variatif, s
 - Besi Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
 
-Harap dicatat bahwa ukuran besi hollow dapat berbeda tergantung pada persyaratan proyek konstruksi Anda. Anda bisa kontak tim kami di no telp atau surel yang tersedia di situs web kami untuk informasi lebih lanjut tentang produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Harap dicatat bahwa ukuran besi hollow dapat disesuaikan dengan kebutuhan proyek Anda. Untuk informasi lebih lanjut mengenai harga dan ketersediaan, silakan merujuk ke [[[PLACEHOLDER_N]]] atau hubungi tim kami untuk mendapatkan penawaran terbaik di Grogol Depok. Kami siap membantu Anda mewujudkan proyek konstruksi yang sukses. [Harga Terbaru Besi Hollow Hitam di Bualan Agustus](/hollow/harga-terbaru-besi-hollow-hitam-di-bualan-agustus/)
 
 ### Besi INP, UNP, CNP
 
