@@ -1,7 +1,7 @@
 ---
 title: "Jual Besi Hollow Hitam di Menteng Bogor"
 date: "2023-04-28"
-lastmod: "2026-11-29"
+lastmod: "2026-12-17"
 categories: "hollow"
 toc: true
 draft: false
@@ -10,22 +10,21 @@ description: "Jual Besi Hollow Hitam di Menteng Bogor – Sumber Baja Mandiri ya
 meta_title: "Jual Besi Hollow Hitam di Menteng Bogor"
 focus_keyphrase: "jual besi hollow hitam di menteng bogor"
 ---
+**Jual Besi Hollow Hitam di Menteng Bogor** – Mencari material konstruksi berkualitas untuk proyek Anda di Menteng Bogor? Sumber Baja Mandiri hadir sebagai solusi terpercaya. Kami menyediakan beragam produk besi, mulai dari besi beton hingga baja profil, dengan harga yang kompetitif. Kekuatan bangunan Anda dimulai dari pemilihan material yang tepat.
 
-**Jual Besi Hollow Hitam di Menteng Bogor** – Sumber Baja Mandiri yaitu jawaban yang tepat bagi Anda yang membutuhkan kebutuhan material besi Anda. Kami memiliki barang yang bagus dengan harga terjangkau. Mulai dari material besi beton, kami memiliki berbagai pilihan bahan besi yang siap memenuhi kebutuhan proyek konstruksi Anda.
-
-Kami mengerti bahwa menemukan bahan besi yang berkualitas tidaklah mudah, tetapi kami berusaha keras untuk menyediakan material-material yang memenuhi persyaratan kualitas yang tinggi dan harga yang wajar. Dalam perjalanan bisnis kami, kami telah bekerja sama dengan banyak kontraktor dan pengembang properti di berbagai daerah, dan juga kami tersedia untuk membantu Anda dalam memasok bahan besi untuk proyek pembangunan Anda.
+Kami memahami betul pentingnya mendapatkan bahan bangunan yang andal. Oleh karena itu, kami berupaya keras menyediakan material yang memenuhi standar kualitas tinggi sekaligus menawarkan harga yang bersaing. Pengalaman kami dalam melayani kontraktor dan pengembang properti di berbagai wilayah menjadi jaminan kepuasan Anda. Kami siap mendukung keberhasilan proyek pembangunan Anda di Menteng Bogor dan sekitarnya.
 
 ![Jual Besi Hollow Hitam di Menteng Bogor](/images/hollow/besi-hollow-19.png)
 
-## Beberapa jenis besi yang kami jual di Menteng Bogor
+## Pilihan Besi Konstruksi Berkualitas di Menteng Bogor
 
-Di bawah ini adalah varian besi yang tersedia di perusahaan kami dari ketersediaan stok yang memadai dari berbagai merk beton. Sangat cocok untuk membantu proyek pengerjaan bangunan Anda dan dibawah ini keterangan spesifikasi secara lengkapnya.
+Berikut adalah daftar varian besi yang kami sediakan, dengan stok yang selalu memadai dari berbagai merek terpercaya. Material-material ini dirancang untuk mendukung kelancaran pengerjaan bangunan Anda. Berikut rincian spesifikasi beserta detailnya:
 
 ![Jual Besi Hollow Hitam di Menteng Bogor](/images/polos-ulir/besi-polos-ulir-21.png)
 
 ### Besi Beton Polos
 
-Besi beton polos adalah jenis besi beton yang tanpa memiliki tulangan atau reinforcement pada sisi-sisinya. Berikut adalah spesifikasi dan spesifikasi besi beton polos yang tersedia:
+Besi beton polos merupakan jenis tulangan yang tidak memiliki profil atau penguatan tambahan pada permukaannya. Berikut detail spesifikasi besi beton polos yang tersedia:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -38,7 +37,7 @@ Besi beton polos adalah jenis besi beton yang tanpa memiliki tulangan atau reinf
 
 ### Besi Beton Ulir
 
-Material beton ulir adalah jenis besi beton yang memiliki penguatan pada permukaannya. Tulangan ini berbentuk kemiringan, sehingga menguatkan bangunan beton. Berikut adalah spesifikasi dan detail besi beton ulir yang dapat diperoleh:
+Besi beton ulir memiliki permukaan berprofil yang memberikan daya rekat lebih kuat dengan beton. Kekuatan inilah yang menjadikannya pilihan utama untuk konstruksi yang membutuhkan daya tahan tinggi. Berikut adalah spesifikasi dan informasi detail mengenai besi beton ulir yang kami sediakan:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -49,13 +48,13 @@ Material beton ulir adalah jenis besi beton yang memiliki penguatan pada permuka
 | 16 | 1.58 | 6 – 12 |
 | 20 | 2.47 | 6 – 12 |
 
-Harap dicatat spesifikasi dan detail besi beton polos dan ulir dapat berubah-ubah menyesuaikan pada permintaan konstruksi pengerjaan Anda. Jangan ragu hubungi kelompok kami di telepon atau email yang tersedia di halaman web kami untuk penjelasan lebih jauh mengenai produk kami atau untuk konsultasi mengenai keperluan konstruksi Anda.
+Perlu diketahui bahwa spesifikasi dan detail besi beton polos maupun ulir dapat disesuaikan dengan kebutuhan proyek Anda. Jangan ragu untuk menghubungi tim kami melalui telepon atau email yang tertera di halaman web kami untuk informasi lebih lanjut, konsultasi, atau penyesuaian produk.
 
 ### Besi Wiremesh
 
 ![Jual Besi Hollow Hitam di Menteng Bogor](/images/wiremesh/wiremesh-ulir-10.png)
 
-Material baja wiremesh adalah jenis besi berbentuk lembaran dengan rangkaian kawat baja yang dihubungkan dengan cara disusun dan dilas membentuk rangkaian. Wiremesh sering digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut adalah spesifikasi dan keterangan besi wiremesh yang tersedia:
+Wiremesh adalah jaringan kawat baja yang saling terhubung melalui proses pengelasan, membentuk lembaran besi berstruktur. Material ini umumnya digunakan sebagai penguat beton pada struktur seperti lantai, kolom, dan dinding. Berikut adalah informasi spesifikasi detail mengenai besi wiremesh yang tersedia: 
 
 | Ukuran (mm) | Berat (kg/m2) | Panjang (m) | Lebar (m) |
 | --- | --- | --- | --- |
@@ -66,48 +65,48 @@ Material baja wiremesh adalah jenis besi berbentuk lembaran dengan rangkaian kaw
 | 10 x 10 | 16.67 | 2.4 – 5.4 | 1.2 – 2.4 |
 | 12 x 12 | 23.53 | 2.4 – 5.4 | 1.2 – 2.4 |
 
-Harap dicatat bahwa spesifikasi dan keterangan besi wiremesh dapat bervariasi tergantung pada tuntutan proyek konstruksi Anda. Silakan hubungi tim kami di nomor telepon atau email yang tersedia di website kami untuk informasi lebih lanjut mengenai produk kami atau untuk diskusi mengenai permintaan konstruksi Anda.
+Spesifikasi dan detail besi wiremesh dapat bervariasi sesuai dengan kebutuhan proyek konstruksi Anda. Silakan hubungi tim kami di nomor telepon atau email yang tersedia di website kami untuk detail produk lebih lanjut atau diskusi terkait kebutuhan proyek Anda.
 
-#### Dimensi Besi Wiremesh untuk Cor Dak Lantai
+#### Dimensi Besi Wiremesh untuk Aplikasi Lantai
 
-Material besi wiremesh biasanya digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Untuk cor dak lantai, ukuran besi wiremesh yang cocok tergantung pada beban yang akan dibebankan oleh lantai tersebut. Berikut adalah beberapa ukuran besi wiremesh yang sesuai untuk cor dak lantai:
+Wiremesh berperan penting dalam memperkuat struktur beton, terutama pada aplikasi lantai. Pemilihan dimensi yang tepat bergantung pada beban yang akan ditanggung oleh lantai tersebut. Beberapa dimensi wiremesh yang umum digunakan untuk lantai adalah:
 
-- Ukuran 5 x 5 dengan tebal besi 6 mm
-- Ukuran 6 x 6 dengan tebal besi 6 – 7 mm
-- Ukuran 7 x 7 dengan tebal besi 7 – 8 mm
-- Ukuran 8 x 8 dengan tebal besi 8 – 9 mm
+- Ukuran 5 x 5 dengan ketebalan kawat 6 mm
+- Ukuran 6 x 6 dengan ketebalan kawat 6 – 7 mm
+- Ukuran 7 x 7 dengan ketebalan kawat 7 – 8 mm
+- Ukuran 8 x 8 dengan ketebalan kawat 8 – 9 mm
 
-Mohon diingat bahwa dimensi besi wiremesh yang cocok untuk cor dak lantai dapat berbeda bergantung pada beban yang dibebankan dan persyaratan proyek konstruksi Anda. Anda bisa hubungi tim kami di telepon atau surel yang tersedia di situs web kami untuk keteranga tambahan tentang produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Perlu diingat bahwa dimensi wiremesh yang optimal dapat berbeda tergantung pada beban dan persyaratan proyek Anda. Hubungi tim kami melalui telepon atau email di website kami untuk mendapatkan rekomendasi terbaik.
 
-#### Dimensi Besi Wiremesh pada Pagar
+#### Dimensi Besi Wiremesh untuk Pagar
 
-Material besi wiremesh bisa digunakan sebagai bahan untuk membuat pagar. Dimensi besi wiremesh yang cocok untuk pagar tergantung pada tujuan dan kebutuhan pagar tersebut. Di bawah ini adalah beberapa dimensi besi wiremesh yang cocok untuk membuat pagar:
+Penggunaan wiremesh pada pembuatan pagar menawarkan solusi yang ekonomis dan kokoh. Dimensi yang tepat perlu disesuaikan dengan fungsi dan kebutuhan pagar. Berikut adalah beberapa pilihan ukuran wiremesh untuk pagar:
 
-- Ukuran 5 x 5 dengan tebal besi 4 – 5 mm
-- Ukuran 6 x 6 dengan tebal besi 5 – 6 mm
-- Ukuran 7 x 7 dengan tebal besi 6 – 7 mm
-- Ukuran 8 x 8 dengan tebal besi 7 – 8 mm
+- Ukuran 5 x 5 dengan ketebalan kawat 4 – 5 mm
+- Ukuran 6 x 6 dengan ketebalan kawat 5 – 6 mm
+- Ukuran 7 x 7 dengan ketebalan kawat 6 – 7 mm
+- Ukuran 8 x 8 dengan ketebalan kawat 7 – 8 mm
 
-Harap dicatat bahwa ukuran besi wiremesh yang cocok untuk pagar dapat berbeda tergantung pada fungsi dan kebutuhan pagar Anda. Silakan kontak tim kami di no telp atau surel yang tersedia di website kami untuk informasi lebih lanjut tentang produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Dimensi wiremesh yang paling sesuai untuk pagar Anda dapat bervariasi. Jangan ragu menghubungi tim kami melalui nomor telepon atau email di website kami.
 
 ### Besi Hollow Hitam
 
 ![Jual Besi Hollow Hitam di Menteng Bogor](/images/hollow/besi-hollow-7.png)
 
-Material besi besi hollow merupakan jenis besi berongga dengan bentuk penampang yang variatif, seperti persegi dan persegi panjang. Material besi hollow sering digunakan sebagai komponen pembangunan untuk struktur bangunan seperti kolom, balok, dan rangka atap. Berikut adalah beberapa dimensi besi hollow yang umum digunakan:
+Besi hollow hitam adalah jenis besi berongga yang tersedia dalam berbagai bentuk penampang, seperti persegi dan persegi panjang. Material ini sering digunakan sebagai komponen struktural untuk kolom, balok, dan rangka atap. Berikut adalah beberapa dimensi besi hollow yang umum digunakan:
 
-- Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Panjang Ukuran 30 x 60 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Panjang Ukuran 40 x 60 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Panjang Ukuran 50 x 100 mm dengan tebal 1.8 – 3.0 mm
-- Besi Hollow Persegi Ukuran 20 x 20 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Ukuran 25 x 25 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Ukuran 30 x 30 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
-- Besi Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
+- Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan ketebalan 1.2 – 2.3 mm
+- Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan ketebalan 1.2 – 2.3 mm
+- Besi Hollow Persegi Panjang Ukuran 30 x 60 mm dengan ketebalan 1.2 – 2.3 mm
+- Besi Hollow Persegi Panjang Ukuran 40 x 60 mm dengan ketebalan 1.2 – 2.3 mm
+- Besi Hollow Persegi Panjang Ukuran 50 x 100 mm dengan ketebalan 1.8 – 3.0 mm
+- Besi Hollow Persegi Ukuran 20 x 20 mm dengan ketebalan 1.2 – 2.3 mm
+- Besi Hollow Persegi Ukuran 25 x 25 mm dengan ketebalan 1.2 – 2.3 mm
+- Besi Hollow Persegi Ukuran 30 x 30 mm dengan ketebalan 1.2 – 2.3 mm
+- Besi Hollow Persegi Ukuran 40 x 40 mm dengan ketebalan 1.2 – 2.3 mm
+- Besi Hollow Persegi Ukuran 50 x 50 mm dengan ketebalan 1.8 – 3.0 mm
 
-Harap dicatat bahwa dimensi besi hollow dapat berbeda bergantung pada kebutuhan proyek konstruksi Anda. Anda bisa kontak tim kami di no telp atau email yang tersedia di situs web kami untuk informasi lebih lanjut tentang produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Dimensi besi hollow yang dibutuhkan untuk proyek Anda dapat bervariasi. Silakan hubungi tim kami melalui telepon atau email yang tersedia di situs web kami untuk informasi detail dan konsultasi. Untuk informasi harga terkini, silakan lihat [[[PLACEHOLDER_N]]] atau hubungi kami langsung. Kami siap menjadi mitra terpercaya Anda dalam pengadaan material konstruksi di Menteng Bogor.
 
 ### Besi INP, UNP, CNP
 

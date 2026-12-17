@@ -1,7 +1,7 @@
 ---
 title: "Jual Besi Hollow Hitam di Pengasinan Depok"
 date: "2023-01-27"
-lastmod: "2026-11-29"
+lastmod: "2026-12-17"
 categories: "hollow"
 toc: true
 draft: false
@@ -10,35 +10,21 @@ description: "Jual Besi Hollow Hitam di Pengasinan Depok – Salam, Kami adalah 
 meta_title: "Jual Besi Hollow Hitam di Pengasinan Depok"
 focus_keyphrase: "jual besi hollow hitam di pengasinan depok"
 ---
+**Jual Besi Hollow Hitam di Pengasinan Depok** – Mencari solusi material konstruksi berkualitas di Pengasinan Depok? Sumber Baja Mandiri hadir sebagai distributor besi dan baja terpercaya. Kami memahami betul kebutuhan Anda akan material yang kuat, tahan lama, dan sesuai anggaran.
 
-**Jual Besi Hollow Hitam di Pengasinan Depok** – Salam, Kami adalah distributor bahan besi terbaik dengan harga murah. Tim kami sangat senang dapat memperkenalkan barang kami kepada Anda dan melayani membantu dalam memenuhi kebutuhan material besi Anda.
-
-Kami memahami bahwa sebagai pelanggan yang cerdas, Anda pasti mencari bahan besi yang baik dan dapat diandalkan dengan harga yang terjangkau. Oleh karena itu kami hadir untuk memberikan jawaban terbaik untuk keperluan material besi Anda. Dari besi beton, besi ulir, rebar (baja tulangan)polos, pipa kotak, besi besi, tabung besi, hingga besi siku, perusahaan kami menyediakan semua jenis material besi yang Anda butuhkan untuk proyek konstruksi Anda.
+Kami menyediakan berbagai macam besi, mulai dari besi beton, wiremesh, hingga baja profil, yang siap mendukung kelancaran proyek konstruksi Anda. Dengan pengalaman bertahun-tahun, kami berkomitmen untuk memberikan pelayanan terbaik dan produk berkualitas tinggi kepada seluruh pelanggan di Pengasinan Depok dan sekitarnya.
 
 ![Jual Besi Hollow Hitam di Pengasinan Depok](/images/hollow/besi-hollow-2.png)
 
-## Beberapa jenis besi yang kami jual di Pengasinan Depok
+## Ragam Pilihan Besi Konstruksi di Pengasinan Depok
 
-Di bawah ini adalah jenis-jenis besi yang tersedia di perusahaan kami dengan stok yang tersedia yang cukup dari beberapa merek beton. Sangat cocok untuk mendukung proyek konstruksi bangunan Anda dan dibawah ini penjelasan spesifikasi secara lengkapnya.
+Sumber Baja Mandiri menawarkan beragam jenis besi untuk memenuhi kebutuhan spesifik proyek Anda. Kami menyediakan stok yang memadai dari berbagai merek terkemuka, memastikan ketersediaan barang untuk kelancaran pekerjaan Anda. Berikut adalah beberapa jenis besi yang tersedia:
 
 ![Jual Besi Hollow Hitam di Pengasinan Depok](/images/polos-ulir/besi-polos-ulir-35.png)
 
-### Besi Beton Polos
+### Besi Beton Polos: Fondasi yang Kuat untuk Bangunan Anda
 
-Material beton polos adalah varian besi beton yang tidak memiliki reinforcement atau reinforcement pada bagiannya. Berikut ini adalah spesifikasi dan detail besi beton polos yang ada:
-
-| Diameter (mm) | Berat (kg/m) | Panjang (m) |
-| --- | --- | --- |
-| 6 | 0.222 | 6 – 12 |
-| 8 | 0.395 | 6 – 12 |
-| 10 | 0.617 | 6 – 12 |
-| 12 | 0.888 | 6 – 12 |
-| 16 | 1.58 | 6 – 12 |
-| 20 | 2.47 | 6 – 12 |
-
-### Besi Beton Ulir
-
-Material beton ulir adalah jenis besi beton yang memiliki reinforcement pada bagian luarnya. Tulangan ini berbentuk spiral, sehingga memperkuat struktur beton. Berikut adalah dimensi dan spesifikasi besi beton ulir yang ada:
+Besi beton polos adalah material dasar dalam konstruksi beton, berfungsi meningkatkan kekuatan tarik pada struktur. Berikut spesifikasi detail besi beton polos yang kami sediakan:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -49,13 +35,26 @@ Material beton ulir adalah jenis besi beton yang memiliki reinforcement pada bag
 | 16 | 1.58 | 6 – 12 |
 | 20 | 2.47 | 6 – 12 |
 
-Mohon dicatat dimensi dan detail besi beton polos dan ulir dapat bervariasi sesuai pada kebutuhan pekerjaan pembangunan Anda. Silakan hubungi kelompok kami di nomor telepon atau surel yang tersedia di situs kami untuk detail informasi mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+### Besi Beton Ulir: Kekuatan Ekstra untuk Struktur Lebih Kokoh
 
-### Besi Wiremesh
+Besi beton ulir, dengan permukaannya yang bergelombang, memberikan daya rekat yang lebih kuat dengan beton. Ini ideal untuk konstruksi yang membutuhkan kekuatan ekstra. Berikut adalah dimensi dan spesifikasi yang tersedia:
+
+| Diameter (mm) | Berat (kg/m) | Panjang (m) |
+| --- | --- | --- |
+| 6 | 0.222 | 6 – 12 |
+| 8 | 0.395 | 6 – 12 |
+| 10 | 0.617 | 6 – 12 |
+| 12 | 0.888 | 6 – 12 |
+| 16 | 1.58 | 6 – 12 |
+| 20 | 2.47 | 6 – 12 |
+
+Dimensi dan spesifikasi besi beton polos dan ulir dapat disesuaikan dengan kebutuhan proyek Anda. Jangan ragu untuk menghubungi tim kami melalui telepon atau email untuk informasi produk lebih lengkap dan konsultasi gratis.
+
+### Besi Wiremesh: Solusi Penguatan Praktis dan Efisien
 
 ![Jual Besi Hollow Hitam di Pengasinan Depok](/images/wiremesh/wiremesh-ulir-11.png)
 
-Material baja wiremesh adalah jenis besi berbentuk lembaran dengan susunan kawat baja yang dihubungkan dengan cara disusun dan dilas membentuk rangkaian. Wiremesh sering digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut adalah ukuran dan spesifikasi besi wiremesh yang tersedia:
+Wiremesh adalah jaringan kawat baja yang dilas menjadi satu kesatuan, sering digunakan untuk memperkuat struktur beton. Berikut ukuran dan spesifikasi besi wiremesh yang tersedia:
 
 | Ukuran (mm) | Berat (kg/m2) | Panjang (m) | Lebar (m) |
 | --- | --- | --- | --- |
@@ -66,35 +65,35 @@ Material baja wiremesh adalah jenis besi berbentuk lembaran dengan susunan kawat
 | 10 x 10 | 16.67 | 2.4 – 5.4 | 1.2 – 2.4 |
 | 12 x 12 | 23.53 | 2.4 – 5.4 | 1.2 – 2.4 |
 
-Harap dicatat bahwa spesifikasi dan keterangan besi wiremesh dapat bervariasi tergantung pada tuntutan proyek konstruksi Anda. Silakan hubungi tim kami di telepon atau email yang tersedia di situs web kami untuk informasi lebih lanjut mengenai produk kami atau untuk diskusi mengenai tuntutan konstruksi Anda.
+Spesifikasi besi wiremesh dapat disesuaikan dengan kebutuhan proyek Anda. Hubungi tim kami untuk informasi lebih lanjut atau konsultasi kebutuhan konstruksi Anda.
 
-#### Ukuran Material besi Wiremesh untuk Cor Dak Lantai
+#### Ukuran Material Besi Wiremesh untuk Cor Dak Lantai
 
-Material besi wiremesh biasanya digunakan sebagai perkuatan pada struktur beton seperti plat lantai, kolom, dan dinding. Bagi cor dak lantai, ukuran besi wiremesh yang sesuai tergantung pada muatan yang akan dibebankan oleh lantai tersebut. Di bawah ini adalah beberapa ukuran besi wiremesh yang sesuai untuk cor dak lantai:
+Penting untuk memilih ukuran wiremesh yang tepat untuk cor dak lantai guna memastikan kekuatan dan ketahanan struktur. Berikut adalah beberapa rekomendasi ukuran:
 
 - Ukuran 5 x 5 dengan tebal besi 6 mm
 - Ukuran 6 x 6 dengan tebal besi 6 – 7 mm
 - Ukuran 7 x 7 dengan tebal besi 7 – 8 mm
 - Ukuran 8 x 8 dengan tebal besi 8 – 9 mm
 
-Harap dicatat bahwa ukuran besi wiremesh yang sesuai untuk cor dak lantai dapat bervariasi tergantung pada beban yang dibebankan dan persyaratan proyek konstruksi Anda. Anda bisa kontak tim kami di nomor telepon atau surel yang tersedia di situs web kami untuk informasi lebih lanjut tentang produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Ukuran yang paling sesuai akan bergantung pada beban yang akan ditanggung lantai. Untuk detail lebih lanjut, hubungi tim kami melalui telepon atau email.
 
 #### Ukuran Besi Wiremesh untuk Pagar
 
-Material besi wiremesh bisa digunakan sebagai komponen untuk membuat pagar. Ukuran besi wiremesh yang cocok untuk pagar tergantung pada tujuan dan kebutuhan pagar tersebut. Di bawah ini adalah beberapa dimensi besi wiremesh yang cocok untuk membuat pagar:
+Wiremesh juga merupakan pilihan populer untuk pembuatan pagar yang kuat dan aman. Berikut adalah beberapa ukuran yang umum digunakan:
 
 - Ukuran 5 x 5 dengan tebal besi 4 – 5 mm
 - Ukuran 6 x 6 dengan tebal besi 5 – 6 mm
 - Ukuran 7 x 7 dengan tebal besi 6 – 7 mm
 - Ukuran 8 x 8 dengan tebal besi 7 – 8 mm
 
-Mohon diingat bahwa ukuran besi wiremesh yang sesuai untuk pagar dapat berbeda bergantung pada fungsi dan kebutuhan pagar Anda. Silakan hubungi tim kami di nomor telepon atau email yang tersedia di situs web kami untuk informasi lebih lanjut mengenai produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Pilihan ukuran akan bergantung pada fungsi dan kebutuhan keamanan pagar Anda. Konsultasikan dengan tim kami untuk mendapatkan rekomendasi terbaik.
 
-### Besi Hollow Hitam
+### Besi Hollow Hitam: Fleksibilitas untuk Berbagai Aplikasi
 
 ![Jual Besi Hollow Hitam di Pengasinan Depok](/images/hollow/besi-hollow-18.png)
 
-Material besi besi hollow merupakan jenis besi berongga dengan bentuk penampang yang berbeda-beda, seperti persegi dan persegi panjang. Material besi hollow sering digunakan sebagai komponen pembangunan untuk struktur bangunan seperti kolom, balok, dan rangka atap. Berikut adalah beberapa ukuran besi hollow yang umum digunakan:
+Besi hollow hitam adalah material berongga yang serbaguna, sering digunakan untuk konstruksi rangka bangunan. Berikut adalah ukuran yang umum kami sediakan:
 
 - Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
@@ -107,7 +106,8 @@ Material besi besi hollow merupakan jenis besi berongga dengan bentuk penampang 
 - Besi Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
 
-Harap dicatat bahwa ukuran besi hollow dapat bervariasi tergantung pada kebutuhan proyek konstruksi Anda. Anda bisa kontak tim kami di telepon atau email yang tersedia di website kami untuk keteranga tambahan mengenai produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Untuk informasi detail mengenai harga dan ketersediaan produk, silakan lihat tabel harga [[[PLACEHOLDER_N]]] atau hubungi tim kami untuk mendapatkan penawaran khusus untuk proyek Anda di Pengasinan Depok. [Harga Terbaru Besi Hollow Hitam di Bualan Agustus](/hollow/harga-terbaru-besi-hollow-hitam-di-bualan-agustus/)\\
+Kami siap membantu mewujudkan proyek konstruksi Anda dengan material besi berkualitas!
 
 ### Besi INP, UNP, CNP
 

@@ -1,7 +1,7 @@
 ---
 title: "Jual Besi Hollow Hitam di Rengasdengklok Karawang"
 date: "2023-07-08"
-lastmod: "2026-11-29"
+lastmod: "2026-12-17"
 categories: "hollow"
 toc: true
 draft: false
@@ -10,37 +10,23 @@ description: "Jual Besi Hollow Hitam di Rengasdengklok Karawang – Selamat data
 meta_title: "Jual Besi Hollow Hitam di Rengasdengklok Karawang"
 focus_keyphrase: "jual besi hollow hitam di rengasdengklok karawang"
 ---
+**Jual Besi Hollow Hitam di Rengasdengklok Karawang** – Mencari solusi material konstruksi berkualitas di Rengasdengklok Karawang? Sumber Baja Mandiri hadir sebagai penyedia besi dan baja terpercaya untuk berbagai kebutuhan proyek Anda. Kami menyediakan berbagai jenis besi, termasuk besi beton, wiremesh, besi hollow, besi siku, baja profil, dan masih banyak lagi.
 
-**Jual Besi Hollow Hitam di Rengasdengklok Karawang** – Selamat datang di supplier besi terpercaya yang memberikan beragam barang besi berkualitas bagi kebutuhan konstruksi Anda. Tim kami menyediakan berbagai macam jenis besi, dari mulai besi tulangan, besi sudut, besi hollow, besi WF, serta banyak lagi.
+Kualitas dan keamanan adalah prioritas utama kami. Setiap produk yang kami jual telah melalui proses seleksi ketat, memastikan Anda mendapatkan material konstruksi yang kuat, tahan lama, dan sesuai standar. Dengan demikian, Anda dapat membangun dengan keyakinan dan keamanan.
 
-Ketika menyajikan komoditas besi, kami senantiasa memperhatikan kualitas dan keselamatannya. Semua barang yang tersedia melewati proses seleksi yang ketat, dengan begitu Anda dapat memperoleh barang besi yang berkualitas tinggi dan awet
-
-Selain itu, tim kami juga menyediakan pelayanan pengiriman menuju seluruh daerah di jabodetabek, wilayah jawa barat dan wilayah banten, dengan honorarium yang ekonomis. Perusahaan kami akan memastikan bahwa barang yang Anda pesan tiba ke lokasi Anda dengan aman dan tidak terlambat.
+Kami juga melayani pengiriman ke seluruh wilayah Jabodetabek, Jawa Barat, dan Banten dengan biaya yang kompetitif. Kami berkomitmen untuk mengantarkan pesanan Anda tepat waktu dan dalam kondisi terbaik.
 
 ![Jual Besi Hollow Hitam di Rengasdengklok Karawang](/images/hollow/besi-hollow-12.png)
 
-## Beberapa jenis besi yang kami jual di Rengasdengklok Karawang
+## Pilihan Besi Berkualitas untuk Proyek Anda di Rengasdengklok Karawang
 
-Di bawah ini adalah varian besi yang kami jual dari ketersediaan stok yang cukup dari berbagai brand beton. Sangat tepat untuk membantu proyek pengerjaan bangunan Anda dan berikut ini keterangan spesifikasi secara lengkapnya.
+Kami menyediakan berbagai jenis besi untuk mendukung kelancaran proyek konstruksi Anda. Berikut adalah daftar lengkap produk besi yang tersedia, dengan spesifikasi detail untuk membantu Anda menentukan pilihan yang tepat.
 
 ![Jual Besi Hollow Hitam di Rengasdengklok Karawang](/images/polos-ulir/besi-polos-ulir-12.png)
 
-### Besi Beton Polos
+### Besi Beton Polos: Fondasi Kuat untuk Bangunan Anda
 
-Besi beton polos adalah jenis besi beton yang tanpa memiliki reinforcement atau penguatan pada permukaannya. Berikut ini adalah ukuran dan detail besi beton polos yang tersedia:
-
-| Diameter (mm) | Berat (kg/m) | Panjang (m) |
-| --- | --- | --- |
-| 6 | 0.222 | 6 – 12 |
-| 8 | 0.395 | 6 – 12 |
-| 10 | 0.617 | 6 – 12 |
-| 12 | 0.888 | 6 – 12 |
-| 16 | 1.58 | 6 – 12 |
-| 20 | 2.47 | 6 – 12 |
-
-### Besi Beton Ulir
-
-Material beton ulir adalah varian besi beton yang memiliki penguatan pada permukaannya. Tulangan ini berbentuk ulir, sehingga meningkatkan kekuatan struktur beton. Di bawah ini adalah ukuran dan detail besi beton ulir yang ada:
+Besi beton polos, tanpa reinforcement pada permukaannya, merupakan pilihan populer untuk berbagai aplikasi konstruksi. Berikut adalah spesifikasi ukuran yang tersedia:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -51,13 +37,26 @@ Material beton ulir adalah varian besi beton yang memiliki penguatan pada permuk
 | 16 | 1.58 | 6 – 12 |
 | 20 | 2.47 | 6 – 12 |
 
-Silakan dicatat dimensi dan keterangan besi beton polos dan ulir dapat berubah-ubah tergantung pada kebutuhan konstruksi pengerjaan Anda. Jangan ragu hubungi kelompok kami di nomor telepon atau surel yang tersedia di website kami untuk detail informasi mengenai produk kami atau untuk konsultasi mengenai keperluan konstruksi Anda.
+### Besi Beton Ulir: Kekuatan Maksimal untuk Struktur Beton
 
-### Besi Wiremesh
+Besi beton ulir, dengan permukaan berulir yang meningkatkan daya ikat dengan beton, ideal untuk aplikasi yang membutuhkan kekuatan tarik tinggi. Berikut adalah ukuran dan detail besi beton ulir yang kami sediakan:
+
+| Diameter (mm) | Berat (kg/m) | Panjang (m) |
+| --- | --- | --- |
+| 6 | 0.222 | 6 – 12 |
+| 8 | 0.395 | 6 – 12 |
+| 10 | 0.617 | 6 – 12 |
+| 12 | 0.888 | 6 – 12 |
+| 16 | 1.58 | 6 – 12 |
+| 20 | 2.47 | 6 – 12 |
+
+Perlu diingat bahwa dimensi dan spesifikasi besi beton polos dan ulir dapat disesuaikan dengan kebutuhan spesifik proyek Anda. Hubungi tim kami melalui telepon atau email yang tertera di website kami untuk informasi detail atau konsultasi teknis.
+
+### Besi Wiremesh: Penguat Struktur yang Efisien
 
 ![Jual Besi Hollow Hitam di Rengasdengklok Karawang](/images/wiremesh/wiremesh-ulir-18.png)
 
-Besi wiremesh adalah jenis besi berbentuk lembaran dengan struktur kawat baja yang dihubungkan dengan cara disusun dan dilas membentuk rangkaian. Wiremesh sering digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut adalah dimensi dan detail besi wiremesh yang tersedia:
+Besi wiremesh, berupa lembaran kawat baja yang dihubungkan melalui pengelasan, berfungsi sebagai penguat struktur beton secara merata. Berikut adalah dimensi dan detail besi wiremesh yang tersedia:
 
 | Ukuran (mm) | Berat (kg/m2) | Panjang (m) | Lebar (m) |
 | --- | --- | --- | --- |
@@ -68,35 +67,35 @@ Besi wiremesh adalah jenis besi berbentuk lembaran dengan struktur kawat baja ya
 | 10 x 10 | 16.67 | 2.4 – 5.4 | 1.2 – 2.4 |
 | 12 x 12 | 23.53 | 2.4 – 5.4 | 1.2 – 2.4 |
 
-Harap dicatat bahwa ukuran dan detail besi wiremesh dapat bervariasi tergantung pada kebutuhan proyek konstruksi Anda. Silakan hubungi tim kami di nomor telepon atau email yang tersedia di halaman web kami untuk informasi lebih lanjut mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Ukuran dan detail besi wiremesh dapat bervariasi tergantung pada keperluan konstruksi Anda. Jangan ragu untuk menghubungi tim kami di nomor telepon atau email yang tercantum di situs web kami untuk informasi lebih lanjut atau untuk berkonsultasi mengenai kebutuhan proyek Anda.
 
-#### Ukuran Material besi Wiremesh untuk Cor Dak Lantai
+#### Ukuran Material Besi Wiremesh untuk Aplikasi Lantai
 
-Material besi wiremesh umumnya digunakan sebagai penguat pada struktur beton seperti plat lantai, kolom, dan dinding. Bagi cor dak lantai, ukuran besi wiremesh yang sesuai bergantung pada beban yang akan ditopang oleh lantai tersebut. Berikut adalah beberapa dimensi besi wiremesh yang sesuai untuk cor dak lantai:
+Besi wiremesh sering digunakan untuk penguatan plat lantai dalam konstruksi. Pilihan ukuran yang tepat bergantung pada beban yang akan ditanggung oleh lantai tersebut:
 
-- Ukuran 5 x 5 dengan tebal besi 6 mm
-- Ukuran 6 x 6 dengan tebal besi 6 – 7 mm
-- Ukuran 7 x 7 dengan tebal besi 7 – 8 mm
-- Ukuran 8 x 8 dengan tebal besi 8 – 9 mm
+- Ukuran 5 x 5 mm dengan tebal besi 6 mm
+- Ukuran 6 x 6 mm dengan tebal besi 6 – 7 mm
+- Ukuran 7 x 7 mm dengan tebal besi 7 – 8 mm
+- Ukuran 8 x 8 mm dengan tebal besi 8 – 9 mm
 
-Harap dicatat bahwa dimensi besi wiremesh yang cocok untuk cor dak lantai dapat bervariasi tergantung pada muatan yang ditopang dan kebutuhan proyek konstruksi Anda. Anda bisa kontak tim kami di nomor telepon atau email yang tersedia di website kami untuk informasi lebih lanjut tentang produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Kami sarankan untuk berkonsultasi dengan tim kami di nomor telepon atau email yang tersedia di website kami untuk memastikan pilihan ukuran yang paling sesuai dengan kebutuhan proyek Anda.
 
-#### Ukuran Besi Wiremesh untuk Pagar
+#### Ukuran Besi Wiremesh untuk Pembuatan Pagar
 
-Besi wiremesh bisa digunakan sebagai komponen untuk membuat pagar. Ukuran besi wiremesh yang cocok untuk pagar tergantung pada fungsi dan persyaratan pagar tersebut. Berikut adalah beberapa dimensi besi wiremesh yang cocok untuk membuat pagar:
+Untuk pembuatan pagar yang kuat dan tahan lama, besi wiremesh dengan ukuran yang tepat sangat penting. Berikut adalah beberapa pilihan ukuran yang sesuai:
 
-- Ukuran 5 x 5 dengan tebal besi 4 – 5 mm
-- Ukuran 6 x 6 dengan tebal besi 5 – 6 mm
-- Ukuran 7 x 7 dengan tebal besi 6 – 7 mm
-- Ukuran 8 x 8 dengan tebal besi 7 – 8 mm
+- Ukuran 5 x 5 mm dengan tebal besi 4 – 5 mm
+- Ukuran 6 x 6 mm dengan tebal besi 5 – 6 mm
+- Ukuran 7 x 7 mm dengan tebal besi 6 – 7 mm
+- Ukuran 8 x 8 mm dengan tebal besi 7 – 8 mm
 
-Mohon diingat bahwa dimensi besi wiremesh yang cocok untuk pagar dapat bervariasi bergantung pada tujuan dan kebutuhan pagar Anda. Silakan kontak tim kami di nomor telepon atau surel yang tersedia di situs web kami untuk informasi lebih lanjut tentang produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Apabila Anda membutuhkan informasi lebih lanjut atau konsultasi khusus, tim kami siap membantu Anda melalui nomor telepon atau email yang tertera di situs web kami.
 
-### Besi Hollow Hitam
+### Besi Hollow Hitam: Solusi Konstruksi Ringan dan Kuat
 
 ![Jual Besi Hollow Hitam di Rengasdengklok Karawang](/images/hollow/besi-hollow-11.png)
 
-Besi hollow merupakan jenis besi kosong dengan bentuk penampang yang berbeda-beda, seperti persegi dan persegi panjang. Besi hollow sering digunakan sebagai bahan konstruksi untuk struktur bangunan seperti kolom, balok, dan rangka atap. Di bawah ini adalah beberapa ukuran besi hollow yang umum digunakan:
+Besi hollow, dengan bentuk penampang persegi atau persegi panjang yang berongga, menawarkan kombinasi ideal antara kekuatan dan bobot ringan. Berbagai ukuran besi hollow tersedia untuk memenuhi kebutuhan konstruksi Anda:
 
 - Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
@@ -109,7 +108,7 @@ Besi hollow merupakan jenis besi kosong dengan bentuk penampang yang berbeda-bed
 - Besi Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
 
-Harap dicatat bahwa dimensi besi hollow dapat berbeda tergantung pada kebutuhan proyek konstruksi Anda. Silakan kontak tim kami di nomor telepon atau email yang tersedia di situs web kami untuk keteranga tambahan tentang produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Silakan hubungi kami melalui nomor telepon atau email yang tertera di situs web kami untuk mendapatkan informasi lebih lanjut mengenai ukuran dan ketersediaan produk. [Harga Terbaru Besi Hollow Hitam di Bualan Agustus](/hollow/harga-terbaru-besi-hollow-hitam-di-bualan-agustus/) [[[PLACEHOLDER_N]]] tersedia pada tabel harga kami. Jangan ragu untuk menghubungi tim kami untuk mendapatkan penawaran terbaik untuk proyek Anda di Rengasdengklok Karawang.
 
 ### Besi INP, UNP, CNP
 
