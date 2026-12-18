@@ -1,7 +1,7 @@
 ---
 title: "Jual Besi Hollow Hitam di Tegal Gundil Bogor"
 date: "2023-01-26"
-lastmod: "2026-11-29"
+lastmod: "2026-12-18"
 categories: "hollow"
 toc: true
 draft: false
@@ -10,22 +10,21 @@ description: "Jual Besi Hollow Hitam di Tegal Gundil Bogor – Selamat datang di
 meta_title: "Jual Besi Hollow Hitam di Tegal Gundil Bogor"
 focus_keyphrase: "jual besi hollow hitam di tegal gundil bogor"
 ---
+**Jual Besi Hollow Hitam di Tegal Gundil Bogor** – Mencari solusi material konstruksi yang tepat di Tegal Gundil Bogor? Sumber Baja Mandiri hadir sebagai pemasok terpercaya, menyediakan berbagai jenis besi berkualitas dengan harga kompetitif. Kami siap mendukung kelancaran proyek pembangunan Anda, mulai dari perumahan hingga infrastruktur besar.
 
-**Jual Besi Hollow Hitam di Tegal Gundil Bogor** – Selamat datang di Sumber Baja Mandiri Kami ialah pemasok material besi berkualitas bagus dengan harga terjangkau. Tim kami sangat senang dapat memperkenalkan barang kami kepada Anda dan melayani membantu dalam memenuhi keperluan bahan besi Anda.
-
-Kami memahami bahwa sebagai konsumen yang cerdas, Anda tentunya mencari material besi yang handal dan dapat diandalkan dengan biaya yang murah. Oleh karena itu kami hadir untuk memberikan alternatif terbaik untuk permintaan material besi Anda. Dari tulangan beton, besi ulir, polos besi, besi hollow, besi baja, pipa besi, hingga siku besi, kami menyediakan semua jenis bahan besi yang Anda butuhkan untuk pekerjaan Anda.
+Sebagai penyedia material besi berpengalaman, kami mengerti betul pentingnya kualitas dan ketepatan waktu. Kami berkomitmen untuk menyediakan produk yang memenuhi standar mutu tinggi dan pengiriman yang efisien.  Dari besi beton hingga hollow, pipa, siku, dan baja profil, semua kebutuhan besi Anda terkabul di sini.
 
 ![Jual Besi Hollow Hitam di Tegal Gundil Bogor](/images/hollow/besi-hollow-5.png)
 
-## Beberapa jenis besi yang kami jual di Tegal Gundil Bogor
+## Pilihan Besi Terbaik untuk Proyek Anda di Tegal Gundil Bogor
 
-Di bawah ini adalah varian besi yang kami jual dengan stok yang tersedia yang banyak dari beberapa brand beton. Sangat cocok untuk membantu proyek pembangunan bangunan Anda dan ini deskripsi spesifikasi secara komplitnya.
+Kami menyediakan beragam jenis besi untuk memenuhi kebutuhan konstruksi di Tegal Gundil Bogor. Pilihan stok yang lengkap dari berbagai merek terkemuka memastikan Anda menemukan material yang sesuai dengan spesifikasi proyek Anda. Berikut adalah beberapa jenis besi yang tersedia:
 
 ![Jual Besi Hollow Hitam di Tegal Gundil Bogor](/images/polos-ulir/besi-polos-ulir-21.png)
 
 ### Besi Beton Polos
 
-Besi beton polos adalah varian besi beton yang tidak memiliki tulangan atau reinforcement pada sisi-sisinya. Berikut adalah dimensi dan keterangan besi beton polos yang ada:
+Besi beton polos merupakan pilihan yang ekonomis dan handal untuk berbagai aplikasi konstruksi. Berikut spesifikasi dimensi yang kami sediakan:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -38,7 +37,7 @@ Besi beton polos adalah varian besi beton yang tidak memiliki tulangan atau rein
 
 ### Besi Beton Ulir
 
-Material beton ulir adalah tipe besi beton yang memiliki reinforcement pada sisi-sisinya. Tulangan ini berbentuk ulir, sehingga menguatkan struktur beton. Di bawah ini adalah dimensi dan spesifikasi besi beton ulir yang dapat diperoleh:
+Dengan kekuatan tarik yang lebih tinggi, besi beton ulir sangat ideal untuk struktur yang membutuhkan daya tahan ekstra. Berikut detail dimensinya:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -49,13 +48,13 @@ Material beton ulir adalah tipe besi beton yang memiliki reinforcement pada sisi
 | 16 | 1.58 | 6 – 12 |
 | 20 | 2.47 | 6 – 12 |
 
-Mohon dicatat ukuran dan detail besi beton polos dan ulir dapat berbeda tergantung pada keperluan proyek pembangunan Anda. Mohon hubungi tim kami di telp atau surel yang tersedia di halaman web kami untuk informasi lebih lanjut mengenai produk kami atau untuk konsultasi mengenai keperluan konstruksi Anda.
+Untuk memastikan kesesuaian dengan kebutuhan proyek Anda, jangan ragu untuk berkonsultasi dengan tim kami. Kami siap memberikan informasi detail mengenai produk atau membantu Anda dalam merencanakan kebutuhan konstruksi di Tegal Gundil Bogor.
 
 ### Besi Wiremesh
 
 ![Jual Besi Hollow Hitam di Tegal Gundil Bogor](/images/wiremesh/wiremesh-ulir-14.png)
 
-Material baja wiremesh adalah jenis besi berbentuk lembaran dengan rangkaian kawat baja yang dihubungkan dengan cara disusun dan dilas membentuk rangkaian. Wiremesh sering digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut adalah ukuran dan keterangan besi wiremesh yang tersedia:
+Wiremesh menawarkan solusi penguatan yang efektif untuk berbagai aplikasi beton. Berikut beragam ukuran yang tersedia:
 
 | Ukuran (mm) | Berat (kg/m2) | Panjang (m) | Lebar (m) |
 | --- | --- | --- | --- |
@@ -66,35 +65,35 @@ Material baja wiremesh adalah jenis besi berbentuk lembaran dengan rangkaian kaw
 | 10 x 10 | 16.67 | 2.4 – 5.4 | 1.2 – 2.4 |
 | 12 x 12 | 23.53 | 2.4 – 5.4 | 1.2 – 2.4 |
 
-Harap dicatat bahwa dimensi dan spesifikasi besi wiremesh dapat bervariasi tergantung pada tuntutan proyek konstruksi Anda. Silakan hubungi tim kami di nomor telepon atau email yang tersedia di website kami untuk detail mengenai produk kami atau untuk konsultasi mengenai permintaan konstruksi Anda.
+Kebutuhan proyek Anda mungkin unik. Tim kami siap membantu Anda memilih dimensi dan spesifikasi besi wiremesh yang paling tepat. Hubungi kami melalui telepon atau email untuk konsultasi mendalam.
 
 #### Dimensi Besi Wiremesh pada Cor Dak Lantai
 
-Material besi wiremesh sering digunakan sebagai penguat pada konstruksi beton seperti pelat lantai, kolom, dan dinding. Untuk cor dak lantai, ukuran besi wiremesh yang cocok tergantung pada beban yang akan ditopang oleh lantai tersebut. Berikut adalah beberapa dimensi besi wiremesh yang cocok untuk cor dak lantai:
+Penggunaan wiremesh pada cor dak lantai sangat penting untuk meningkatkan kekuatan dan ketahanan struktur. Berikut beberapa dimensi yang umum digunakan:
 
 - Ukuran 5 x 5 dengan tebal besi 6 mm
 - Ukuran 6 x 6 dengan tebal besi 6 – 7 mm
 - Ukuran 7 x 7 dengan tebal besi 7 – 8 mm
 - Ukuran 8 x 8 dengan tebal besi 8 – 9 mm
 
-Harap dicatat bahwa dimensi besi wiremesh yang cocok untuk cor dak lantai dapat bervariasi tergantung pada muatan yang ditopang dan persyaratan proyek konstruksi Anda. Anda bisa hubungi tim kami di telepon atau email yang tersedia di website kami untuk informasi lebih lanjut mengenai produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Pilihlah dimensi yang sesuai dengan beban yang akan ditopang oleh lantai.  Konsultasikan dengan tenaga ahli atau tim kami untuk mendapatkan rekomendasi terbaik.
 
 #### Dimensi Besi Wiremesh untuk Pagar
 
-Material besi wiremesh bisa digunakan sebagai bahan untuk membuat pagar. Dimensi besi wiremesh yang cocok untuk pagar tergantung pada tujuan dan persyaratan pagar tersebut. Berikut adalah beberapa ukuran besi wiremesh yang cocok untuk membuat pagar:
+Besi wiremesh juga merupakan pilihan tepat untuk pembuatan pagar yang kuat dan tahan lama. Berikut beberapa ukuran yang bisa Anda pertimbangkan:
 
 - Ukuran 5 x 5 dengan tebal besi 4 – 5 mm
 - Ukuran 6 x 6 dengan tebal besi 5 – 6 mm
 - Ukuran 7 x 7 dengan tebal besi 6 – 7 mm
 - Ukuran 8 x 8 dengan tebal besi 7 – 8 mm
 
-Mohon diingat bahwa ukuran besi wiremesh yang cocok untuk pagar dapat bervariasi tergantung pada tujuan dan persyaratan pagar Anda. Silakan kontak tim kami di no telp atau surel yang tersedia di website kami untuk informasi lebih lanjut tentang produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Pemilihan ukuran yang tepat akan memastikan pagar Anda kokoh dan aman.  Jangan ragu untuk menghubungi kami untuk mendapatkan saran ahli.
 
 ### Besi Hollow Hitam
 
 ![Jual Besi Hollow Hitam di Tegal Gundil Bogor](/images/hollow/besi-hollow-18.png)
 
-Besi hollow merupakan jenis besi kosong dengan bentuk penampang yang berbeda-beda, seperti persegi dan persegi panjang. Besi hollow sering digunakan sebagai bahan konstruksi untuk struktur bangunan seperti kolom, balok, dan rangka atap. Berikut adalah beberapa dimensi besi hollow yang umum digunakan:
+Besi hollow hitam merupakan material serbaguna yang banyak digunakan dalam berbagai proyek konstruksi. Serbaguna dan kuat, hollow sering menjadi pilihan utama untuk struktur bangunan. Berikut adalah berbagai pilihan ukuran yang tersedia:
 
 - Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
@@ -107,7 +106,23 @@ Besi hollow merupakan jenis besi kosong dengan bentuk penampang yang berbeda-bed
 - Besi Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
 
-Harap dicatat bahwa dimensi besi hollow dapat bervariasi bergantung pada kebutuhan proyek konstruksi Anda. Silakan kontak tim kami di no telp atau surel yang tersedia di website kami untuk keteranga tambahan tentang produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Kami memahami bahwa pemilihan dimensi yang tepat sangat penting.  Silakan hubungi tim kami di Tegal Gundil Bogor untuk mendapatkan informasi lebih lanjut atau untuk memperoleh penawaran khusus. [Harga Terbaru Besi Hollow Hitam di Bualan Agustus](/hollow/harga-terbaru-besi-hollow-hitam-di-bualan-agustus/) — cek juga update harga terbaru.  
+<table class="table">
+  <caption>Spesifikasi Besi Hollow</caption>
+  <thead>
+    <tr><th>Ukuran</th><th>Tebal (mm)</th><th>Aplikasi Umum</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>20x40 mm</td><td>1.2-2.3</td><td>Rangka Plafon, Struktur Ringan</td></tr>
+    <tr><td>25x50 mm</td><td>1.2-2.3</td><td>Tiang Pagar, Rangka Kursi</td></tr>
+    <tr><td>30x60 mm</td><td>1.2-2.3</td><td>Konstruksi Bangunan, Rangka Atap</td></tr>
+  </tbody>
+</table>
+
+
+
+
+Untuk informasi lebih lanjut terkait harga dan ketersediaan produk di Tegal Gundil Bogor, silakan hubungi kami. Kami siap membantu Anda menemukan solusi material besi yang paling sesuai dengan proyek Anda dan anggaran yang telah ditetapkan.
 
 ### Besi INP, UNP, CNP
 
