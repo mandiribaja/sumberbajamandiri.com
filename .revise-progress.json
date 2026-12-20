@@ -297,7 +297,20 @@
     "/pipa/harga-terbaru-besi-pipa-hitam-di-bualan-maret/",
     "/pipa/harga-terbaru-besi-pipa-hitam-di-bualan-oktober/",
     "/pipa/harga-terbaru-besi-pipa-hitam-di-bualan-september/",
-    "/pipa/harga-terbaru-besi-pipa-kotak-di-bualan-agustus/"
+    "/pipa/harga-terbaru-besi-pipa-kotak-di-bualan-agustus/",
+    "/pipa/harga-terbaru-besi-pipa-hitam-di-bualan-april/",
+    "/pipa/harga-terbaru-besi-pipa-hitam-di-bualan-juli/",
+    "/pipa/harga-terbaru-besi-pipa-hitam-di-bualan-juni/",
+    "/pipa/harga-terbaru-besi-pipa-kotak-di-bualan-desember/",
+    "/pipa/harga-terbaru-besi-pipa-kotak-di-bualan-februari/",
+    "/pipa/harga-terbaru-besi-pipa-kotak-di-bualan-januari/",
+    "/pipa/harga-terbaru-besi-pipa-kotak-di-bualan-juli/",
+    "/pipa/harga-terbaru-besi-pipa-kotak-di-bualan-maret/",
+    "/pipa/harga-terbaru-besi-pipa-kotak-di-bualan-mei/",
+    "/pipa/harga-terbaru-besi-pipa-kotak-di-bualan-november/",
+    "/pipa/harga-terbaru-besi-pipa-kotak-di-bualan-oktober/",
+    "/pipa/harga-terbaru-besi-pipa-kotak-di-bualan-september/",
+    "/pipa/harga-terbaru-pipa-baja-di-bualan-april/"
   ],
   "failed": {
     "/cnp-unp/harga-terbaru-baja-cnp-di-bualan-januari/": 1,
@@ -438,9 +451,14 @@
     "/pipa/harga-terbaru-besi-pipa-bulat-di-bualan-november/": 2,
     "/pipa/harga-terbaru-besi-pipa-bulat-di-bualan-september/": 2,
     "/pipa/harga-terbaru-besi-pipa-hitam-di-bualan-april/": 1,
-    "/pipa/harga-terbaru-besi-pipa-hitam-di-bualan-februari/": 1,
+    "/pipa/harga-terbaru-besi-pipa-hitam-di-bualan-februari/": 2,
     "/pipa/harga-terbaru-besi-pipa-hitam-di-bualan-juli/": 1,
     "/pipa/harga-terbaru-besi-pipa-hitam-di-bualan-juni/": 1,
-    "/pipa/harga-terbaru-besi-pipa-hitam-di-bualan-mei/": 1
+    "/pipa/harga-terbaru-besi-pipa-hitam-di-bualan-mei/": 2,
+    "/pipa/harga-terbaru-besi-pipa-kotak-di-bualan-april/": 1,
+    "/pipa/harga-terbaru-besi-pipa-kotak-di-bualan-juni/": 1,
+    "/pipa/harga-terbaru-pipa-baja-di-bualan-agustus/": 1,
+    "/pipa/harga-terbaru-pipa-baja-di-bualan-februari/": 1,
+    "/pipa/harga-terbaru-pipa-baja-di-bualan-januari/": 1
   }
 }
