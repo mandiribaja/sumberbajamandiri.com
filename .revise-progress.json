@@ -322,7 +322,17 @@
     "/pipa/harga-terbaru-pipa-galvanis-di-bualan-januari/",
     "/pipa/harga-terbaru-pipa-galvanis-di-bualan-juli/",
     "/pipa/harga-terbaru-pipa-galvanis-di-bualan-juni/",
-    "/pipa/harga-terbaru-pipa-galvanis-di-bualan-maret/"
+    "/pipa/harga-terbaru-pipa-galvanis-di-bualan-maret/",
+    "/pipa/harga-terbaru-pipa-baja-di-bualan-november/",
+    "/pipa/harga-terbaru-pipa-galvanis-di-bualan-desember/",
+    "/pipa/harga-terbaru-pipa-galvanis-di-bualan-februari/",
+    "/pipa/harga-terbaru-pipa-galvanis-di-bualan-mei/",
+    "/pipa/harga-terbaru-pipa-galvanis-di-bualan-oktober/",
+    "/pipa/harga-terbaru-pipa-kotak-galvanis-di-bualan-agustus/",
+    "/pipa/harga-terbaru-pipa-kotak-galvanis-di-bualan-juli/",
+    "/pipa/harga-terbaru-pipa-kotak-galvanis-di-bualan-juni/",
+    "/pipa/harga-terbaru-pipa-kotak-galvanis-di-bualan-maret/",
+    "/pipa/harga-terbaru-pipa-kotak-galvanis-di-bualan-mei/"
   ],
   "failed": {
     "/cnp-unp/harga-terbaru-baja-cnp-di-bualan-januari/": 1,
@@ -472,11 +482,18 @@
     "/pipa/harga-terbaru-pipa-baja-di-bualan-agustus/": 2,
     "/pipa/harga-terbaru-pipa-baja-di-bualan-februari/": 1,
     "/pipa/harga-terbaru-pipa-baja-di-bualan-januari/": 2,
-    "/pipa/harga-terbaru-pipa-baja-di-bualan-juli/": 1,
-    "/pipa/harga-terbaru-pipa-baja-di-bualan-maret/": 1,
-    "/pipa/harga-terbaru-pipa-baja-di-bualan-mei/": 1,
+    "/pipa/harga-terbaru-pipa-baja-di-bualan-juli/": 2,
+    "/pipa/harga-terbaru-pipa-baja-di-bualan-maret/": 2,
+    "/pipa/harga-terbaru-pipa-baja-di-bualan-mei/": 2,
     "/pipa/harga-terbaru-pipa-baja-di-bualan-november/": 1,
     "/pipa/harga-terbaru-pipa-galvanis-di-bualan-desember/": 1,
-    "/pipa/harga-terbaru-pipa-galvanis-di-bualan-februari/": 1
+    "/pipa/harga-terbaru-pipa-galvanis-di-bualan-februari/": 1,
+    "/pipa/harga-terbaru-pipa-galvanis-di-bualan-november/": 1,
+    "/pipa/harga-terbaru-pipa-galvanis-di-bualan-september/": 1,
+    "/pipa/harga-terbaru-pipa-kotak-galvanis-di-bualan-april/": 1,
+    "/pipa/harga-terbaru-pipa-kotak-galvanis-di-bualan-desember/": 1,
+    "/pipa/harga-terbaru-pipa-kotak-galvanis-di-bualan-februari/": 1,
+    "/pipa/harga-terbaru-pipa-kotak-galvanis-di-bualan-januari/": 1,
+    "/pipa/harga-terbaru-pipa-kotak-galvanis-di-bualan-november/": 1
   }
 }
