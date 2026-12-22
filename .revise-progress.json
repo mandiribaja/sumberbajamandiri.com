@@ -310,7 +310,19 @@
     "/pipa/harga-terbaru-besi-pipa-kotak-di-bualan-november/",
     "/pipa/harga-terbaru-besi-pipa-kotak-di-bualan-oktober/",
     "/pipa/harga-terbaru-besi-pipa-kotak-di-bualan-september/",
-    "/pipa/harga-terbaru-pipa-baja-di-bualan-april/"
+    "/pipa/harga-terbaru-pipa-baja-di-bualan-april/",
+    "/pipa/harga-terbaru-besi-pipa-kotak-di-bualan-april/",
+    "/pipa/harga-terbaru-besi-pipa-kotak-di-bualan-juni/",
+    "/pipa/harga-terbaru-pipa-baja-di-bualan-februari/",
+    "/pipa/harga-terbaru-pipa-baja-di-bualan-juni/",
+    "/pipa/harga-terbaru-pipa-baja-di-bualan-oktober/",
+    "/pipa/harga-terbaru-pipa-baja-di-bualan-september/",
+    "/pipa/harga-terbaru-pipa-galvanis-di-bualan-agustus/",
+    "/pipa/harga-terbaru-pipa-galvanis-di-bualan-april/",
+    "/pipa/harga-terbaru-pipa-galvanis-di-bualan-januari/",
+    "/pipa/harga-terbaru-pipa-galvanis-di-bualan-juli/",
+    "/pipa/harga-terbaru-pipa-galvanis-di-bualan-juni/",
+    "/pipa/harga-terbaru-pipa-galvanis-di-bualan-maret/"
   ],
   "failed": {
     "/cnp-unp/harga-terbaru-baja-cnp-di-bualan-januari/": 1,
@@ -457,8 +469,14 @@
     "/pipa/harga-terbaru-besi-pipa-hitam-di-bualan-mei/": 2,
     "/pipa/harga-terbaru-besi-pipa-kotak-di-bualan-april/": 1,
     "/pipa/harga-terbaru-besi-pipa-kotak-di-bualan-juni/": 1,
-    "/pipa/harga-terbaru-pipa-baja-di-bualan-agustus/": 1,
+    "/pipa/harga-terbaru-pipa-baja-di-bualan-agustus/": 2,
     "/pipa/harga-terbaru-pipa-baja-di-bualan-februari/": 1,
-    "/pipa/harga-terbaru-pipa-baja-di-bualan-januari/": 1
+    "/pipa/harga-terbaru-pipa-baja-di-bualan-januari/": 2,
+    "/pipa/harga-terbaru-pipa-baja-di-bualan-juli/": 1,
+    "/pipa/harga-terbaru-pipa-baja-di-bualan-maret/": 1,
+    "/pipa/harga-terbaru-pipa-baja-di-bualan-mei/": 1,
+    "/pipa/harga-terbaru-pipa-baja-di-bualan-november/": 1,
+    "/pipa/harga-terbaru-pipa-galvanis-di-bualan-desember/": 1,
+    "/pipa/harga-terbaru-pipa-galvanis-di-bualan-februari/": 1
   }
 }
