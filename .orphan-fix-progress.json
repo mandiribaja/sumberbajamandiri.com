@@ -8,7 +8,10 @@
     "/cnp-unp/harga-terbaru-baja-cnp-di-bualan-oktober/",
     "/cnp-unp/harga-terbaru-baja-cnp-di-bualan-desember/",
     "/cnp-unp/harga-terbaru-baja-cnp-di-bualan-februari/",
-    "/cnp-unp/harga-terbaru-baja-cnp-di-bualan-september/"
+    "/cnp-unp/harga-terbaru-baja-cnp-di-bualan-september/",
+    "/cnp-unp/harga-terbaru-besi-cnp-di-bualan-februari/",
+    "/cnp-unp/harga-terbaru-besi-cnp-di-bualan-januari/",
+    "/cnp-unp/harga-terbaru-besi-cnp-di-bualan-juli/"
   ],
   "failed": {
     "/cnp-unp/harga-terbaru-baja-cnp-di-bualan-desember/": 1,
@@ -26,10 +29,12 @@
     "/cnp-unp/harga-terbaru-baja-inp-di-bualan-september/": 2,
     "/cnp-unp/harga-terbaru-baja-unp-di-bualan-desember/": 2,
     "/cnp-unp/harga-terbaru-baja-unp-di-bualan-februari/": 2,
-    "/cnp-unp/harga-terbaru-baja-unp-di-bualan-januari/": 1,
-    "/cnp-unp/harga-terbaru-baja-unp-di-bualan-juli/": 1,
-    "/cnp-unp/harga-terbaru-baja-unp-di-bualan-juni/": 1,
-    "/cnp-unp/harga-terbaru-baja-unp-di-bualan-maret/": 1,
-    "/cnp-unp/harga-terbaru-baja-unp-di-bualan-mei/": 1
+    "/cnp-unp/harga-terbaru-baja-unp-di-bualan-januari/": 2,
+    "/cnp-unp/harga-terbaru-baja-unp-di-bualan-juli/": 2,
+    "/cnp-unp/harga-terbaru-baja-unp-di-bualan-juni/": 2,
+    "/cnp-unp/harga-terbaru-baja-unp-di-bualan-maret/": 2,
+    "/cnp-unp/harga-terbaru-baja-unp-di-bualan-mei/": 2,
+    "/cnp-unp/harga-terbaru-baja-unp-di-bualan-oktober/": 1,
+    "/cnp-unp/harga-terbaru-baja-unp-di-bualan-september/": 1
   }
 }

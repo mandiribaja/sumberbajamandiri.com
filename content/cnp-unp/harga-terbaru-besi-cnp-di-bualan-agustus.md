@@ -1,7 +1,7 @@
 ---
 title: "Harga Terbaru Besi CNP di Bualan Agustus"
 date: "2024-07-06"
-lastmod: "2026-11-26"
+lastmod: "2026-12-23"
 categories: "cnp-unp"
 toc: true
 draft: false
@@ -112,7 +112,7 @@ Ukuran besi hollow yang tepat akan bervariasi berdasarkan kebutuhan proyek Anda.
 
 ![Harga Terbaru Besi CNP di Bualan Agustus](/images/cnp-unp/besi-inp-cnp-unp-13.png)
 
-Material besi INP, UNP, dan CNP merupakan jenis besi yang umumnya digunakan sebagai bahan konstruksi untuk bangunan seperti balok, tiang, dan rangka atap. Berikut adalah beberapa dimensi besi INP, UNP, dan CNP yang sering digunakan:
+Material besi INP, UNP, dan CNP merupakan jenis besi yang umumnya digunakan sebagai bahan konstruksi untuk bangunan seperti balok, tiang, dan rangka atap. [Pelajari lebih lanjut tentang harga besi CNP](/cnp-unp/harga-terbaru-besi-cnp-di-bualan-juli/) untuk proyek Anda. [Pelajari lebih lanjut tentang harga besi CNP](/cnp-unp/harga-terbaru-besi-cnp-di-bualan-januari/) untuk proyek Anda. [Informasi lebih lanjut mengenai harga besi CNP](/cnp-unp/harga-terbaru-besi-cnp-di-bualan-februari/) dapat Anda temukan di artikel terbaru kami. Berikut adalah beberapa dimensi besi INP, UNP, dan CNP yang sering digunakan:
 
 #### Besi INP
 
