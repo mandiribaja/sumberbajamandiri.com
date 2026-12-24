@@ -1,7 +1,7 @@
 ---
 title: "Jual Besi Pipa Bulat di Ciwaringin Bogor"
 date: "2024-01-31"
-lastmod: "2026-11-29"
+lastmod: "2026-12-24"
 categories: "pipa"
 toc: true
 draft: false
@@ -10,35 +10,21 @@ description: "Jual Besi Pipa Bulat di Ciwaringin Bogor – Salam, Kami ialah dis
 meta_title: "Jual Besi Pipa Bulat di Ciwaringin Bogor"
 focus_keyphrase: "jual besi pipa bulat di ciwaringin bogor"
 ---
+**Jual Besi Pipa Bulat di Ciwaringin Bogor** – Mencari pasokan besi berkualitas untuk proyek konstruksi Anda di Ciwaringin Bogor? Sumber Baja Mandiri hadir sebagai solusi terpercaya. Kami menyediakan berbagai jenis besi dan baja, mulai dari besi beton hingga pipa besi, dengan harga kompetitif dan layanan yang responsif.
 
-**Jual Besi Pipa Bulat di Ciwaringin Bogor** – Salam, Kami ialah distributor bahan besi berkualitas dengan harga terbaik. Kami sangat senang dapat memperkenalkan produk-produk kami kepada Anda dan siap membantu dalam memenuhi keperluan material besi Anda.
-
-Perusahaan kami memahami bahwa sebagai konsumen yang cerdas, Anda tentunya mencari material besi yang baik dan dapat diandalkan dengan harga yang murah. Untuk itu perusahaan kami eksis untuk memberikan solusi terbaik untuk keperluan bahan besi Anda. Dari beton besi, rebar (baja tulangan)ulir, rebar (baja tulangan)polos, hollow besi, besi besi, pipa besi, hingga siku besi, tim kami menyediakan semua macam bahan besi yang Anda butuhkan untuk proyek Anda.
+Sebagai distributor bahan besi terkemuka, kami memahami pentingnya kualitas dan keandalan material untuk keberhasilan proyek Anda. Itulah mengapa kami hanya menyediakan produk-produk pilihan yang memenuhi standar mutu tinggi. Kami berkomitmen untuk menjadi mitra yang handal dalam memperkuat fondasi setiap struktur yang Anda bangun.
 
 ![Jual Besi Pipa Bulat di Ciwaringin Bogor](/images/pipa/besi-pipa-2.png)
 
-## Beberapa jenis besi yang kami jual di Ciwaringin Bogor
+## Ragam Pilihan Besi untuk Proyek Anda di Ciwaringin Bogor
 
-Di bawah ini adalah varian besi yang bisa Anda dapatkan dengan stok yang tersedia yang banyak dari macam-macam merk beton. Sangat tepat untuk mendukung proyek pembangunan bangunan Anda dan ini keterangan spesifikasi secara detailnya.
+Kami menyediakan berbagai macam besi konstruksi untuk memenuhi kebutuhan spesifik proyek Anda. Stock yang melimpah dari berbagai merk ternama memastikan ketersediaan material sesuai kebutuhan. Berikut adalah beberapa pilihan material besi yang tersedia di Ciwaringin Bogor:
 
 ![Jual Besi Pipa Bulat di Ciwaringin Bogor](/images/polos-ulir/besi-polos-ulir-33.png)
 
-### Besi Beton Polos
+### Besi Beton Polos: Fondasi Kokoh untuk Bangunan Anda
 
-Material beton polos adalah varian besi beton yang tanpa memiliki tulangan atau penguatan pada permukaannya. Berikut adalah ukuran dan spesifikasi besi beton polos yang ada:
-
-| Diameter (mm) | Berat (kg/m) | Panjang (m) |
-| --- | --- | --- |
-| 6 | 0.222 | 6 – 12 |
-| 8 | 0.395 | 6 – 12 |
-| 10 | 0.617 | 6 – 12 |
-| 12 | 0.888 | 6 – 12 |
-| 16 | 1.58 | 6 – 12 |
-| 20 | 2.47 | 6 – 12 |
-
-### Besi Beton Ulir
-
-Material beton ulir adalah jenis besi beton yang memiliki reinforcement pada sisi-sisinya. Tulangan ini berbentuk kemiringan, sehingga memperkuat struktur beton. Di bawah ini adalah ukuran dan keterangan besi beton ulir yang ada:
+Besi beton polos adalah jenis tulangan yang banyak digunakan dalam konstruksi beton. Material ini dikenal karena kemampuannya meningkatkan kekuatan tarik beton. Berikut adalah ukuran dan spesifikasi besi beton polos yang kami sediakan:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -49,13 +35,26 @@ Material beton ulir adalah jenis besi beton yang memiliki reinforcement pada sis
 | 16 | 1.58 | 6 – 12 |
 | 20 | 2.47 | 6 – 12 |
 
-Harap dicatat spesifikasi dan keterangan besi beton polos dan ulir dapat bervariasi tergantung pada permintaan proyek pembangunan Anda. Jangan ragu hubungi grup kami di telp atau surel yang tersedia di website kami untuk detail informasi mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+### Besi Beton Ulir: Kekuatan Ekstra untuk Struktur yang Lebih Aman
 
-### Besi Wiremesh
+Besi beton ulir memiliki permukaan bergelombang yang memberikan daya rekat lebih kuat dengan beton. Hal ini meningkatkan kekuatan dan ketahanan struktur secara signifikan. Berikut adalah ukuran dan spesifikasi besi beton ulir yang tersedia:
+
+| Diameter (mm) | Berat (kg/m) | Panjang (m) |
+| --- | --- | --- |
+| 6 | 0.222 | 6 – 12 |
+| 8 | 0.395 | 6 – 12 |
+| 10 | 0.617 | 6 – 12 |
+| 12 | 0.888 | 6 – 12 |
+| 16 | 1.58 | 6 – 12 |
+| 20 | 2.47 | 6 – 12 |
+
+Spesifikasi besi beton polos dan ulir dapat disesuaikan dengan kebutuhan proyek Anda. Tim kami siap memberikan konsultasi dan rekomendasi terbaik. Hubungi kami melalui telepon atau email untuk informasi lebih detail.
+
+### Besi Wiremesh: Solusi Praktis untuk Penguatan Beton
 
 ![Jual Besi Pipa Bulat di Ciwaringin Bogor](/images/wiremesh/wiremesh-ulir-11.png)
 
-Besi wiremesh adalah jenis besi berbentuk lembaran dengan struktur kawat baja yang dihubungkan dengan cara disusun dan dilas membentuk saringan. Wiremesh sering digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut adalah spesifikasi dan keterangan besi wiremesh yang tersedia:
+Besi wiremesh, atau jaring besi, merupakan solusi efisien untuk memperkuat struktur beton seperti lantai, dinding, dan kolom. Material ini memberikan distribusi beban yang merata dan mengurangi risiko retak. Berikut adalah spesifikasi dan keterangan besi wiremesh yang tersedia:
 
 | Ukuran (mm) | Berat (kg/m2) | Panjang (m) | Lebar (m) |
 | --- | --- | --- | --- |
@@ -66,35 +65,35 @@ Besi wiremesh adalah jenis besi berbentuk lembaran dengan struktur kawat baja ya
 | 10 x 10 | 16.67 | 2.4 – 5.4 | 1.2 – 2.4 |
 | 12 x 12 | 23.53 | 2.4 – 5.4 | 1.2 – 2.4 |
 
-Harap dicatat bahwa dimensi dan keterangan besi wiremesh dapat bervariasi tergantung pada tuntutan proyek konstruksi Anda. Silakan hubungi tim kami di nomor telepon atau email yang tersedia di situs web kami untuk informasi lebih lanjut mengenai produk kami atau untuk diskusi mengenai tuntutan konstruksi Anda.
+Dimensi dan spesifikasi besi wiremesh dapat bervariasi. Untuk informasi lebih lanjut dan kebutuhan khusus, silakan hubungi tim ahli kami.
 
 #### Ukuran Besi Wiremesh untuk Cor Dak Lantai
 
-Material besi wiremesh sering digunakan sebagai perkuatan pada struktur beton seperti plat lantai, kolom, dan dinding. Bagi cor dak lantai, dimensi besi wiremesh yang sesuai tergantung pada muatan yang akan dibebankan oleh lantai tersebut. Di bawah ini adalah beberapa dimensi besi wiremesh yang cocok untuk cor dak lantai:
+Pemilihan ukuran besi wiremesh yang tepat untuk cor dak lantai sangat penting untuk memastikan kekuatan dan keamanan struktur. Berikut adalah beberapa rekomendasi ukuran:
 
 - Ukuran 5 x 5 dengan tebal besi 6 mm
 - Ukuran 6 x 6 dengan tebal besi 6 – 7 mm
 - Ukuran 7 x 7 dengan tebal besi 7 – 8 mm
 - Ukuran 8 x 8 dengan tebal besi 8 – 9 mm
 
-Harap dicatat bahwa dimensi besi wiremesh yang sesuai untuk cor dak lantai dapat berbeda bergantung pada beban yang ditopang dan persyaratan proyek konstruksi Anda. Silakan hubungi tim kami di no telp atau surel yang tersedia di website kami untuk keteranga tambahan mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Konsultasikan dengan tim kami untuk mendapatkan rekomendasi ukuran besi wiremesh yang paling sesuai dengan beban dan persyaratan proyek Anda.
 
 #### Dimensi Besi Wiremesh untuk Pagar
 
-Material besi wiremesh dapat digunakan sebagai komponen untuk membuat pagar. Dimensi besi wiremesh yang cocok untuk pagar tergantung pada tujuan dan persyaratan pagar tersebut. Di bawah ini adalah beberapa ukuran besi wiremesh yang cocok untuk membuat pagar:
+Besi wiremesh juga sering digunakan dalam pembuatan pagar. Ukuran yang tepat akan tergantung pada fungsi dan estetika pagar yang diinginkan. Berikut adalah beberapa pilihan ukuran:
 
 - Ukuran 5 x 5 dengan tebal besi 4 – 5 mm
 - Ukuran 6 x 6 dengan tebal besi 5 – 6 mm
 - Ukuran 7 x 7 dengan tebal besi 6 – 7 mm
 - Ukuran 8 x 8 dengan tebal besi 7 – 8 mm
 
-Mohon diingat bahwa ukuran besi wiremesh yang sesuai untuk pagar dapat berbeda tergantung pada tujuan dan kebutuhan pagar Anda. Silakan hubungi tim kami di telepon atau email yang tersedia di situs web kami untuk keteranga tambahan mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Hubungi kami untuk mendapatkan penawaran dan konsultasi mengenai material besi wiremesh yang optimal untuk kebutuhan pagar Anda di Ciwaringin Bogor.
 
-### Material besi Hollow
+### Material Besi Hollow: Struktur Ringan dengan Kekuatan Tinggi
 
 ![Jual Besi Pipa Bulat di Ciwaringin Bogor](/images/hollow/besi-hollow-17.png)
 
-Besi hollow merupakan jenis besi berongga dengan bentuk penampang yang berbeda-beda, seperti persegi dan persegi panjang. Besi hollow sering digunakan sebagai bahan konstruksi untuk struktur bangunan seperti kolom, balok, dan rangka atap. Di bawah ini adalah beberapa ukuran besi hollow yang umum digunakan:
+Besi hollow, dengan bentuk penampang berongga, menawarkan kombinasi ideal antara kekuatan dan ringan. Material ini sering digunakan untuk rangka bangunan, konstruksi ringan, dan aplikasi lainnya. Berikut adalah beberapa ukuran besi hollow yang umum:
 
 - Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
@@ -107,7 +106,26 @@ Besi hollow merupakan jenis besi berongga dengan bentuk penampang yang berbeda-b
 - Besi Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
 
-Harap dicatat bahwa ukuran besi hollow dapat berbeda tergantung pada kebutuhan proyek konstruksi Anda. Silakan kontak tim kami di telepon atau surel yang tersedia di situs web kami untuk keteranga tambahan tentang produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Ukuran besi hollow yang diperlukan akan tergantung pada desain dan kebutuhan proyek Anda. Silakan hubungi kami untuk mendapatkan penawaran harga dan informasi produk lebih lanjut di wilayah Ciwaringin Bogor.
+
+[[[PLACEHOLDER_N]]]
+
+
+
+
+<table class="table">
+  <caption>Spesifikasi Pipa Besi</caption>
+  <thead>
+    <tr><th>Diameter</th><th>Ketebalan</th><th>Panjang (meter)</th><th>Harga</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1/2 Inch</td><td>2mm</td><td>6</td><td>-</td></tr>
+    <tr><td>3/4 Inch</td><td>2mm</td><td>6</td><td>-</td></tr>
+    <tr><td>1 Inch</td><td>2mm</td><td>6</td><td>-</td></tr>
+    <tr><td>1 1/2 Inch</td><td>2mm</td><td>6</td><td>-</td></tr>
+  </tbody>
+</table>
+
 
 ### Besi INP, UNP, CNP
 
