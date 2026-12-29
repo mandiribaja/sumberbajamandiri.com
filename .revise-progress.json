@@ -388,7 +388,15 @@
     "/pipa/jual-besi-pipa-hitam-di-gunung-sahari-jakarta/",
     "/pipa/jual-besi-pipa-hitam-di-leuwinanggung-depok/",
     "/pipa/jual-besi-pipa-hitam-di-pamoyanan-bogor/",
-    "/pipa/jual-besi-pipa-hitam-di-panaragan-bogor/"
+    "/pipa/jual-besi-pipa-hitam-di-panaragan-bogor/",
+    "/pipa/jual-besi-pipa-hitam-di-mangga-dua-jakarta/",
+    "/pipa/jual-besi-pipa-hitam-di-pondok-bambu-jakarta/",
+    "/pipa/jual-besi-pipa-hitam-di-rawalumbu-bekasi/",
+    "/pipa/jual-besi-pipa-hitam-di-sukatani-bekasi/",
+    "/pipa/jual-besi-pipa-hitam-di-tegalwaru-purwakarta/",
+    "/pipa/jual-besi-pipa-hitam-di-telagasari-karawang/",
+    "/pipa/jual-besi-pipa-hitam-di-tirtajaya-depok/",
+    "/pipa/jual-besi-pipa-kotak-di-abadijaya-depok/"
   ],
   "failed": {
     "/cnp-unp/harga-terbaru-baja-cnp-di-bualan-januari/": 1,
@@ -574,14 +582,20 @@
     "/pipa/jual-besi-pipa-hitam-di-duren-mekar-depok/": 1,
     "/pipa/jual-besi-pipa-hitam-di-gunung-sahari-jakarta/": 1,
     "/pipa/jual-besi-pipa-hitam-di-kedoya-jakarta/": 2,
-    "/pipa/jual-besi-pipa-hitam-di-mampang-prapatan-jakarta/": 1,
+    "/pipa/jual-besi-pipa-hitam-di-mampang-prapatan-jakarta/": 2,
     "/pipa/jual-besi-pipa-hitam-di-mangga-dua-jakarta/": 1,
-    "/pipa/jual-besi-pipa-hitam-di-pasir-putih-depok/": 1,
+    "/pipa/jual-besi-pipa-hitam-di-pasir-putih-depok/": 2,
     "/pipa/jual-besi-pipa-hitam-di-pondok-bambu-jakarta/": 1,
-    "/pipa/jual-besi-pipa-hitam-di-pondok-kopi-jakarta/": 1,
-    "/pipa/jual-besi-pipa-hitam-di-ranggamekar-bogor/": 1,
+    "/pipa/jual-besi-pipa-hitam-di-pondok-kopi-jakarta/": 2,
+    "/pipa/jual-besi-pipa-hitam-di-ranggamekar-bogor/": 2,
     "/pipa/jual-besi-pipa-hitam-di-rawalumbu-bekasi/": 1,
-    "/pipa/jual-besi-pipa-hitam-di-semper-jakarta/": 1,
-    "/pipa/jual-besi-pipa-hitam-di-setiabudi-jakarta/": 1
+    "/pipa/jual-besi-pipa-hitam-di-semper-jakarta/": 2,
+    "/pipa/jual-besi-pipa-hitam-di-setiabudi-jakarta/": 2,
+    "/pipa/jual-besi-pipa-hitam-di-setu-bekasi/": 1,
+    "/pipa/jual-besi-pipa-hitam-di-telukjambe-karawang/": 1,
+    "/pipa/jual-besi-pipa-hitam-di-tempuran-karawang/": 1,
+    "/pipa/jual-besi-pipa-kotak-di-babakan-bogor/": 1,
+    "/pipa/jual-besi-pipa-kotak-di-bintaro-jakarta/": 1,
+    "/pipa/jual-besi-pipa-kotak-di-bojongsari-depok/": 1
   }
 }
