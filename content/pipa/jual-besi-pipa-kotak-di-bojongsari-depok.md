@@ -1,7 +1,7 @@
 ---
 title: "Jual Besi Pipa Kotak di Bojongsari Depok"
 date: "2023-05-17"
-lastmod: "2026-11-29"
+lastmod: "2026-12-29"
 categories: "pipa"
 toc: true
 draft: false
@@ -10,35 +10,21 @@ description: "Jual Besi Pipa Kotak di Bojongsari Depok – Kami merasa bangga bi
 meta_title: "Jual Besi Pipa Kotak di Bojongsari Depok"
 focus_keyphrase: "jual besi pipa kotak di bojongsari depok"
 ---
+**Jual Besi Pipa Kotak di Bojongsari Depok** – Mencari solusi terpercaya untuk kebutuhan material konstruksi Anda? Sumber Baja Mandiri hadir sebagai penyedia besi dan baja terkemuka di Bojongsari Depok, menawarkan berbagai pilihan produk berkualitas dengan harga kompetitif. Kami memahami pentingnya fondasi yang kokoh dalam setiap proyek, dan berkomitmen untuk menyediakan material yang andal dan sesuai standar. Dengan pengalaman bertahun-tahun, kami siap mendukung kesuksesan pembangunan Anda.
 
-**Jual Besi Pipa Kotak di Bojongsari Depok** – Kami merasa bangga bisa dapat menyuplai material besi berkualitas tinggi dengan harga yang wajar. Sumber Baja Mandiri menjadi tempat yang tepat dalam mencari bahan besi yang baik, dengan harga terjangkau, dan terpercaya. Kami menawarkan berbagai jenis material besi yang sesuai dalam proyek pembangunan apa pun yang Anda miliki.
-
-Kami memiliki pengalaman yang baik dalam menyediakan bahan besi untuk proyek konstruksi besar maupun kecil. Termasuk besi beton, kami memasok semua jenis material besi yang mampu memenuhi persyaratan pembangunan Anda. Kami senantiasa siap membantu dalam memberikan support pada setiap klien dan membantu Anda memilih material logam yang sesuai dengan permintaan Anda.
+Kami melayani kebutuhan besi untuk beragam skala proyek, dari konstruksi perumahan hingga proyek komersial besar di Bojongsari Depok dan sekitarnya.  Keahlian kami mencakup penyediaan besi beton, wiremesh, besi hollow, dan baja profil yang dibutuhkan untuk membangun struktur yang tahan lama.  Kualitas produk adalah prioritas utama kami, dan kami hanya bekerja sama dengan produsen terpercaya. 
 
 ![Jual Besi Pipa Kotak di Bojongsari Depok](/images/hollow/besi-hollow-11.png)
 
-## Beberapa jenis besi yang kami jual di Bojongsari Depok
+## Pilihan Besi Konstruksi Lengkap di Bojongsari Depok
 
-Di bawah ini adalah beberapa jenis besi yang kami jual dari stok yang tersedia yang memadai dari macam-macam merk beton. Sangat cocok untuk menunjang proyek pembangunan bangunan para konsumen dan berikut ini deskripsi spesifikasi secara lengkapnya.
+Kami menyediakan beragam jenis besi yang siap mendukung proyek konstruksi Anda di Bojongsari Depok. Berikut adalah beberapa produk unggulan kami, lengkap dengan spesifikasinya:
 
 ![Jual Besi Pipa Kotak di Bojongsari Depok](/images/polos-ulir/besi-polos-ulir-15.png)
 
-### Besi Beton Polos
+### Besi Beton Polos: Fondasi yang Kuat untuk Bangunan Anda
 
-Material beton polos adalah tipe besi beton yang tidak memiliki tulangan atau reinforcement pada bagiannya. Berikut adalah spesifikasi dan spesifikasi besi beton polos yang tersedia:
-
-| Diameter (mm) | Berat (kg/m) | Panjang (m) |
-| --- | --- | --- |
-| 6 | 0.222 | 6 – 12 |
-| 8 | 0.395 | 6 – 12 |
-| 10 | 0.617 | 6 – 12 |
-| 12 | 0.888 | 6 – 12 |
-| 16 | 1.58 | 6 – 12 |
-| 20 | 2.47 | 6 – 12 |
-
-### Besi Beton Ulir
-
-Besi beton ulir adalah varian besi beton yang memiliki tulangan pada permukaannya. Tulangan ini berbentuk spiral, sehingga memperkuat bangunan beton. Berikut ini adalah spesifikasi dan spesifikasi besi beton ulir yang tersedia:
+Besi beton polos, tanpa permukaan berulir, merupakan pilihan yang sering digunakan dalam berbagai aplikasi konstruksi. Berikut detail spesifikasinya:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -49,13 +35,26 @@ Besi beton ulir adalah varian besi beton yang memiliki tulangan pada permukaanny
 | 16 | 1.58 | 6 – 12 |
 | 20 | 2.47 | 6 – 12 |
 
-Mohon dicatat ukuran dan detail besi beton polos dan ulir dapat bervariasi sesuai pada permintaan proyek pengerjaan Anda. Silakan hubungi kelompok kami di nomor telepon atau email yang tersedia di website kami untuk penjelasan lebih jauh mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+### Besi Beton Ulir: Kekuatan Ekstra untuk Struktur yang Lebih Aman
 
-### Besi Wiremesh
+Besi beton ulir, dengan permukaan berulir yang memberikan daya rekat lebih kuat dengan beton, ideal untuk konstruksi yang membutuhkan kekuatan tarik tinggi. Berikut spesifikasi yang tersedia:
+
+| Diameter (mm) | Berat (kg/m) | Panjang (m) |
+| --- | --- | --- |
+| 6 | 0.222 | 6 – 12 |
+| 8 | 0.395 | 6 – 12 |
+| 10 | 0.617 | 6 – 12 |
+| 12 | 0.888 | 6 – 12 |
+| 16 | 1.58 | 6 – 12 |
+| 20 | 2.47 | 6 – 12 |
+
+Untuk informasi lebih detail mengenai ukuran dan ketersediaan besi beton polos dan ulir yang sesuai dengan kebutuhan spesifik proyek Anda di Bojongsari Depok, jangan ragu untuk menghubungi tim kami melalui telepon atau email yang tertera di website. Kami siap memberikan konsultasi teknis dan penawaran terbaik.
+
+### Besi Wiremesh: Penguat Beton yang Efisien
 
 ![Jual Besi Pipa Kotak di Bojongsari Depok](/images/wiremesh/wiremesh-ulir-17.png)
 
-Material baja wiremesh adalah jenis besi berbentuk lembaran dengan susunan kawat baja yang dihubungkan dengan cara disusun dan dilas membentuk jaring-jaring. Wiremesh sering digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut adalah ukuran dan spesifikasi besi wiremesh yang tersedia:
+Besi wiremesh, berupa lembaran kawat baja yang saling terhubung, adalah solusi efektif untuk memperkuat struktur beton. Produk ini banyak diaplikasikan pada pelat lantai, kolom, dan dinding. Berikut adalah spesifikasi besi wiremesh yang kami sediakan:
 
 | Ukuran (mm) | Berat (kg/m2) | Panjang (m) | Lebar (m) |
 | --- | --- | --- | --- |
@@ -66,35 +65,35 @@ Material baja wiremesh adalah jenis besi berbentuk lembaran dengan susunan kawat
 | 10 x 10 | 16.67 | 2.4 – 5.4 | 1.2 – 2.4 |
 | 12 x 12 | 23.53 | 2.4 – 5.4 | 1.2 – 2.4 |
 
-Harap dicatat bahwa dimensi dan spesifikasi besi wiremesh dapat bervariasi tergantung pada tuntutan proyek konstruksi Anda. Silakan hubungi tim kami di telepon atau email yang tersedia di halaman web kami untuk informasi lebih lanjut mengenai produk kami atau untuk pertimbangan mengenai tuntutan konstruksi Anda.
+Silakan hubungi kami melalui telepon atau email yang tercantum di situs web kami untuk penawaran harga terbaru dan informasi lebih lanjut mengenai ukuran dan spesifikasi besi wiremesh yang paling sesuai dengan kebutuhan proyek konstruksi Anda.
 
-#### Dimensi Besi Wiremesh untuk Cor Dak Lantai
+#### Aplikasi Wiremesh untuk Cor Dak Lantai
 
-Besi wiremesh biasanya digunakan sebagai penguat pada struktur beton seperti plat lantai, kolom, dan dinding. Bagi cor dak lantai, dimensi besi wiremesh yang cocok bergantung pada beban yang akan dibebankan oleh lantai tersebut. Berikut adalah beberapa ukuran besi wiremesh yang sesuai untuk cor dak lantai:
+Besi wiremesh menjadi pilihan utama dalam penguatan cor dak lantai. Pemilihan ukuran yang tepat sangat krusial untuk memastikan kekuatan dan keamanan lantai. Rekomendasi ukuran untuk cor dak lantai antara lain:
 
 - Ukuran 5 x 5 dengan tebal besi 6 mm
 - Ukuran 6 x 6 dengan tebal besi 6 – 7 mm
 - Ukuran 7 x 7 dengan tebal besi 7 – 8 mm
 - Ukuran 8 x 8 dengan tebal besi 8 – 9 mm
 
-Harap dicatat bahwa dimensi besi wiremesh yang cocok untuk cor dak lantai dapat berbeda tergantung pada muatan yang dibebankan dan persyaratan proyek konstruksi Anda. Anda bisa kontak tim kami di no telp atau surel yang tersedia di website kami untuk informasi lebih lanjut tentang produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Penting untuk menyesuaikan ukuran wiremesh dengan beban yang akan ditanggung lantai.  Konsultasikan kebutuhan proyek Anda dengan tim ahli kami untuk mendapatkan rekomendasi terbaik.
 
-#### Dimensi Besi Wiremesh pada Pagar
+#### Penggunaan Wiremesh untuk Pembuatan Pagar
 
-Material besi wiremesh dapat digunakan sebagai bahan untuk membuat pagar. Dimensi besi wiremesh yang cocok untuk pagar tergantung pada fungsi dan persyaratan pagar tersebut. Di bawah ini adalah beberapa ukuran besi wiremesh yang cocok untuk membuat pagar:
+Selain untuk cor dak, besi wiremesh juga ideal untuk pembuatan pagar yang kuat dan tahan lama. Berikut adalah pilihan ukuran yang umum digunakan:
 
 - Ukuran 5 x 5 dengan tebal besi 4 – 5 mm
 - Ukuran 6 x 6 dengan tebal besi 5 – 6 mm
 - Ukuran 7 x 7 dengan tebal besi 6 – 7 mm
 - Ukuran 8 x 8 dengan tebal besi 7 – 8 mm
 
-Harap dicatat bahwa dimensi besi wiremesh yang sesuai untuk pagar dapat berbeda bergantung pada tujuan dan persyaratan pagar Anda. Silakan kontak tim kami di no telp atau email yang tersedia di situs web kami untuk keteranga tambahan tentang produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Pemilihan ukuran bergantung pada fungsi dan tingkat keamanan yang diinginkan untuk pagar Anda. 
 
-### Besi Pipa Kotak
+### Besi Pipa Kotak: Solusi Konstruksi yang Serbaguna
 
 ![Jual Besi Pipa Kotak di Bojongsari Depok](/images/hollow/besi-hollow-14.png)
 
-Besi hollow merupakan jenis besi berongga dengan bentuk penampang yang berbeda-beda, seperti persegi dan persegi panjang. Besi hollow sering digunakan sebagai bahan konstruksi untuk struktur bangunan seperti kolom, balok, dan rangka atap. Di bawah ini adalah beberapa dimensi besi hollow yang umum digunakan:
+Besi hollow, berbentuk pipa dengan penampang persegi atau persegi panjang, adalah material konstruksi serbaguna yang populer digunakan untuk kolom, balok, dan rangka atap.  Berikut adalah ukuran besi hollow yang tersedia:
 
 - Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
@@ -107,7 +106,7 @@ Besi hollow merupakan jenis besi berongga dengan bentuk penampang yang berbeda-b
 - Besi Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
 
-Mohon diingat bahwa ukuran besi hollow dapat bervariasi bergantung pada kebutuhan proyek konstruksi Anda. Anda bisa hubungi tim kami di no telp atau email yang tersedia di website kami untuk informasi lebih lanjut mengenai produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Untuk mendapatkan informasi harga produk besi hollow dan baja lainnya, silakan merujuk pada [[[PLACEHOLDER_N]]] atau hubungi tim kami untuk penawaran khusus. Kami siap melayani kebutuhan konstruksi Anda di Bojongsari Depok dengan pelayanan terbaik. [Harga Terbaru Besi Pipa Kotak di Bualan Agustus](/pipa/harga-terbaru-besi-pipa-kotak-di-bualan-agustus/) dapat menjadi referensi awal informasi.
 
 ### Besi INP, UNP, CNP
 

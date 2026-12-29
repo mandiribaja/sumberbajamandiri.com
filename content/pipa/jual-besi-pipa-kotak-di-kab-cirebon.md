@@ -1,7 +1,7 @@
 ---
 title: "Jual Besi Pipa Kotak di Kab Cirebon"
 date: "2023-07-16"
-lastmod: "2026-11-29"
+lastmod: "2026-12-29"
 categories: "pipa"
 toc: true
 draft: false
@@ -10,37 +10,23 @@ description: "Jual Besi Pipa Kotak di Kab Cirebon – Selamat datang di Sumber B
 meta_title: "Jual Besi Pipa Kotak di Kab Cirebon | Sumber Baja Mandiri"
 focus_keyphrase: "jual besi pipa kotak di kab cirebon"
 ---
+**Jual Besi Pipa Kotak di Kab Cirebon** – Mencari solusi terpercaya untuk kebutuhan besi bangunan di Kab Cirebon? Sumber Baja Mandiri adalah penyedia besi dan baja berkualitas tinggi, siap mendukung proyek konstruksi Anda. Kami menyediakan beragam produk, meliputi besi beton, wiremesh, besi hollow, baja profil, dan masih banyak lagi.
 
-**Jual Besi Pipa Kotak di Kab Cirebon** – Selamat datang di Sumber Baja Mandiri, supplier besi terpercaya yang memberikan aneka macam produk besi bermutu bagi kebutuhan konstruksi Anda. Perusahaan kami menjual berbagai macam jenis besi, mulai dari besi tulangan, besi L, besi hollow, balk WF, dan masih banyak lagi.
+Kualitas adalah prioritas utama kami. Setiap produk yang kami tawarkan melalui proses seleksi yang ketat, memastikan kekuatan dan daya tahan optimal untuk bangunan Anda. Dengan memilih Sumber Baja Mandiri, Anda berinvestasi pada fondasi yang kokoh dan tahan lama.
 
-Dalam menyediakan barang besi, kami senantiasa mengutamakan kualitas dan ketahanannya. Semua komoditas yang dijual melewati pemilihan yang ketat dan cermat, dengan begitu Anda memperolehkan komoditas besi yang bermutu tinggi dan dapat bertahan lama
-
-Tidak hanya itu, perusahaan kami juga menyediakan jasa pengiriman menuju keseluruhan daerah di jabodetabek, daerah jawa barat dan banten, dengan biaya yang ekonomis. Perusahaan kami akan memperhatikan bahwa komoditas yang Anda pesan akan sampai ke lokasi Anda dengan terlindungi dan sesuai jadwal.
+Kami melayani pengiriman ke seluruh wilayah Kab Cirebon dan sekitarnya. Kami berkomitmen memberikan solusi pengiriman yang efisien dan terjangkau, memastikan material Anda tiba tepat waktu dan dalam kondisi prima.
 
 ![Jual Besi Pipa Kotak di Kab Cirebon](/images/hollow/besi-hollow-17.png)
 
-## Beberapa jenis besi yang kami jual di Kab Cirebon
+## Pilihan Besi Berkualitas untuk Proyek Anda di Kab Cirebon
 
-Di bawah ini adalah jenis-jenis besi yang bisa Anda dapatkan dengan stok yang tersedia yang banyak dari berbagai merek beton. Cocok sekali untuk menunjang proyek konstruksi bangunan para konsumen dan berikut ini keterangan spesifikasi secara detailnya.
+Berikut adalah daftar jenis besi yang tersedia di stok kami, dari berbagai merek terpercaya. Ideal untuk beragam kebutuhan konstruksi, dengan spesifikasi detail yang kami sajikan untuk membantu Anda memilih:
 
 ![Jual Besi Pipa Kotak di Kab Cirebon](/images/polos-ulir/besi-polos-ulir-28.png)
 
-### Besi Beton Polos
+### Besi Beton Polos: Fondasi Kuat untuk Bangunan Anda
 
-Material beton polos adalah jenis besi beton yang tanpa memiliki penguatan atau tulangan pada bagiannya. Berikut ini adalah spesifikasi dan detail besi beton polos yang tersedia:
-
-| Diameter (mm) | Berat (kg/m) | Panjang (m) |
-| --- | --- | --- |
-| 6 | 0.222 | 6 – 12 |
-| 8 | 0.395 | 6 – 12 |
-| 10 | 0.617 | 6 – 12 |
-| 12 | 0.888 | 6 – 12 |
-| 16 | 1.58 | 6 – 12 |
-| 20 | 2.47 | 6 – 12 |
-
-### Besi Beton Ulir
-
-Material beton ulir adalah tipe besi beton yang memiliki penguatan pada bagian luarnya. Tulangan ini berbentuk kemiringan, sehingga menguatkan konstruksi beton. Di bawah ini adalah ukuran dan detail besi beton ulir yang tersedia:
+Besi beton polos, tanpa tulangan tambahan, tetap menjadi pilihan penting dalam banyak aplikasi konstruksi. Berikut spesifikasi produk yang tersedia:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -51,13 +37,26 @@ Material beton ulir adalah tipe besi beton yang memiliki penguatan pada bagian l
 | 16 | 1.58 | 6 – 12 |
 | 20 | 2.47 | 6 – 12 |
 
-Silakan dicatat spesifikasi dan spesifikasi besi beton polos dan ulir dapat berbeda sesuai pada kebutuhan proyek konstruksi Anda. Mohon hubungi grup kami di telepon atau e-mail yang tersedia di halaman web kami untuk detail informasi mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+### Besi Beton Ulir: Kekuatan Ekstra untuk Struktur Lebih Kokoh
 
-### Besi Wiremesh
+Besi beton ulir, dengan permukaannya yang bergelombang, menawarkan daya ikat yang lebih kuat dengan beton. Spesifikasi ukuran yang tersedia:
+
+| Diameter (mm) | Berat (kg/m) | Panjang (m) |
+| --- | --- | --- |
+| 6 | 0.222 | 6 – 12 |
+| 8 | 0.395 | 6 – 12 |
+| 10 | 0.617 | 6 – 12 |
+| 12 | 0.888 | 6 – 12 |
+| 16 | 1.58 | 6 – 12 |
+| 20 | 2.47 | 6 – 12 |
+
+Penting untuk diingat bahwa spesifikasi besi beton polos dan ulir dapat disesuaikan dengan kebutuhan spesifik proyek Anda. Jangan ragu untuk menghubungi tim kami melalui telepon atau email yang tertera di situs web kami untuk mendapatkan informasi lebih lanjut atau konsultasi teknis.
+
+### Besi Wiremesh: Penguatan Optimal untuk Elemen Beton
 
 ![Jual Besi Pipa Kotak di Kab Cirebon](/images/wiremesh/wiremesh-ulir-13.png)
 
-Besi wiremesh adalah jenis besi berbentuk lembaran dengan susunan kawat baja yang dihubungkan dengan cara disusun dan dilas membentuk saringan. Wiremesh sering digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut adalah spesifikasi dan keterangan besi wiremesh yang tersedia:
+Besi wiremesh, berupa lembaran kawat baja yang saling terhubung, secara efektif meningkatkan kekuatan tarik beton. Anda dapat menemukan spesifikasi produk yang tersedia di bawah ini:
 
 | Ukuran (mm) | Berat (kg/m2) | Panjang (m) | Lebar (m) |
 | --- | --- | --- | --- |
@@ -68,35 +67,35 @@ Besi wiremesh adalah jenis besi berbentuk lembaran dengan susunan kawat baja yan
 | 10 x 10 | 16.67 | 2.4 – 5.4 | 1.2 – 2.4 |
 | 12 x 12 | 23.53 | 2.4 – 5.4 | 1.2 – 2.4 |
 
-Harap dicatat bahwa dimensi dan spesifikasi besi wiremesh dapat bervariasi tergantung pada permintaan proyek konstruksi Anda. Silakan hubungi tim kami di telepon atau email yang tersedia di website kami untuk kabar tambahan mengenai produk kami atau untuk diskusi mengenai permintaan konstruksi Anda.
+Harap diperhatikan bahwa dimensi dan spesifikasi besi wiremesh dapat bervariasi tergantung pada kebutuhan proyek Anda. Hubungi tim kami via telepon atau email untuk informasi tambahan atau konsultasi.
 
-#### Dimensi Besi Wiremesh untuk Cor Dak Lantai
+#### Dimensi Besi Wiremesh untuk Lantai Cor: Presisi untuk Kekuatan Maksimal
 
-Material besi wiremesh umumnya digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Untuk cor dak lantai, dimensi besi wiremesh yang cocok bergantung pada muatan yang akan ditopang oleh lantai tersebut. Di bawah ini adalah beberapa dimensi besi wiremesh yang cocok untuk cor dak lantai:
+Pilihan dimensi besi wiremesh yang tepat untuk lantai cor sangat penting. Kami menyediakan beberapa pilihan yang umum digunakan:
 
 - Ukuran 5 x 5 dengan tebal besi 6 mm
 - Ukuran 6 x 6 dengan tebal besi 6 – 7 mm
 - Ukuran 7 x 7 dengan tebal besi 7 – 8 mm
 - Ukuran 8 x 8 dengan tebal besi 8 – 9 mm
 
-Mohon diingat bahwa dimensi besi wiremesh yang cocok untuk cor dak lantai dapat berbeda tergantung pada beban yang dibebankan dan persyaratan proyek konstruksi Anda. Silakan hubungi tim kami di telepon atau surel yang tersedia di website kami untuk keteranga tambahan mengenai produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Dimensi yang ideal bergantung pada beban yang akan ditopang lantai.  Konsultasikan dengan tim kami untuk menentukan pilihan yang paling sesuai untuk kebutuhan Anda.
 
-#### Dimensi Besi Wiremesh pada Pagar
+#### Dimensi Besi Wiremesh untuk Pagar: Keamanan dan Estetika
 
-Besi wiremesh bisa digunakan sebagai bahan untuk membuat pagar. Dimensi besi wiremesh yang cocok untuk pagar tergantung pada fungsi dan kebutuhan pagar tersebut. Di bawah ini adalah beberapa dimensi besi wiremesh yang cocok untuk membuat pagar:
+Besi wiremesh juga merupakan pilihan populer untuk pembuatan pagar. Berikut panduan dimensi yang umum digunakan:
 
 - Ukuran 5 x 5 dengan tebal besi 4 – 5 mm
 - Ukuran 6 x 6 dengan tebal besi 5 – 6 mm
 - Ukuran 7 x 7 dengan tebal besi 6 – 7 mm
 - Ukuran 8 x 8 dengan tebal besi 7 – 8 mm
 
-Mohon diingat bahwa ukuran besi wiremesh yang cocok untuk pagar dapat bervariasi tergantung pada fungsi dan persyaratan pagar Anda. Anda bisa hubungi tim kami di nomor telepon atau email yang tersedia di situs web kami untuk informasi lebih lanjut mengenai produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Pemilihan ukuran yang tepat bergantung pada fungsi dan persyaratan keamanan pagar Anda. Tim kami siap memberikan saran profesional.
 
-### Besi Pipa Kotak
+### Besi Pipa Kotak (Hollow): Fleksibilitas dan Kekuatan untuk Berbagai Aplikasi
 
 ![Jual Besi Pipa Kotak di Kab Cirebon](/images/hollow/besi-hollow-12.png)
 
-Material besi besi hollow merupakan jenis besi berongga dengan bentuk penampang yang berbeda-beda, seperti persegi dan persegi panjang. Besi hollow sering digunakan sebagai bahan konstruksi untuk struktur bangunan seperti kolom, balok, dan rangka atap. Berikut adalah beberapa dimensi besi hollow yang umum digunakan:
+Besi hollow, dengan bentuk penampang persegi atau persegi panjang, merupakan material serbaguna untuk konstruksi. Berikut adalah beberapa pilihan dimensi yang umum:
 
 - Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
@@ -109,7 +108,20 @@ Material besi besi hollow merupakan jenis besi berongga dengan bentuk penampang 
 - Besi Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
 
-Mohon diingat bahwa dimensi besi hollow dapat berbeda bergantung pada persyaratan proyek konstruksi Anda. Silakan hubungi tim kami di no telp atau surel yang tersedia di website kami untuk informasi lebih lanjut mengenai produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Dimensi besi hollow yang tepat bergantung pada persyaratan spesifik proyek Anda. Hubungi tim kami untuk mendapatkan rekomendasi yang tepat. 
+<table class="table">
+  <caption>Daftar Harga</caption>
+  <thead>
+    <tr><th>Produk</th><th>Ukuran</th><th>Harga</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Besi Beton Polos</td><td>D10</td><td>Cek Harga</td></tr>
+    <tr><td>Besi Beton Ulir</td><td>D13</td><td>Cek Harga</td></tr>
+  </tbody>
+</table>
+
+
+Dapatkan penawaran terbaik dan konsultasi gratis untuk proyek konstruksi Anda di Kab Cirebon. Hubungi kami sekarang juga untuk informasi lebih lanjut!  [Harga Terbaru Besi Pipa Kotak di Bualan Agustus](/pipa/harga-terbaru-besi-pipa-kotak-di-bualan-agustus/)
 
 ### Besi INP, UNP, CNP
 
