@@ -409,7 +409,20 @@
     "/pipa/jual-besi-pipa-kotak-di-kab-bandung-barat/",
     "/pipa/jual-besi-pipa-kotak-di-kab-cirebon/",
     "/pipa/jual-besi-pipa-kotak-di-kab-sukabumi/",
-    "/pipa/jual-besi-pipa-kotak-di-kemayoran-jakarta/"
+    "/pipa/jual-besi-pipa-kotak-di-kemayoran-jakarta/",
+    "/pipa/jual-besi-pipa-kotak-di-cimahpar-bogor/",
+    "/pipa/jual-besi-pipa-kotak-di-cipaku-bogor/",
+    "/pipa/jual-besi-pipa-kotak-di-karet-jakarta/",
+    "/pipa/jual-besi-pipa-kotak-di-kembangan-jakarta/",
+    "/pipa/jual-besi-pipa-kotak-di-kotabaru-karawang/",
+    "/pipa/jual-besi-pipa-kotak-di-limo-depok/",
+    "/pipa/jual-besi-pipa-kotak-di-menteng-jakarta/",
+    "/pipa/jual-besi-pipa-kotak-di-muarasari-bogor/",
+    "/pipa/jual-besi-pipa-kotak-di-pancoran-mas-depok/",
+    "/pipa/jual-besi-pipa-kotak-di-petukangan-jakarta/",
+    "/pipa/jual-besi-pipa-kotak-di-pondok-petir-depok/",
+    "/pipa/jual-besi-pipa-kotak-di-serang-baru-bekasi/",
+    "/pipa/jual-besi-pipa-kotak-di-sindangsari/"
   ],
   "failed": {
     "/cnp-unp/harga-terbaru-baja-cnp-di-bualan-januari/": 1,
@@ -612,7 +625,13 @@
     "/pipa/jual-besi-pipa-kotak-di-bojongsari-depok/": 1,
     "/pipa/jual-besi-pipa-kotak-di-cimahpar-bogor/": 1,
     "/pipa/jual-besi-pipa-kotak-di-cipaku-bogor/": 1,
-    "/pipa/jual-besi-pipa-kotak-di-darangdan-purwakarta/": 1,
-    "/pipa/jual-besi-pipa-kotak-di-karet-jakarta/": 1
+    "/pipa/jual-besi-pipa-kotak-di-darangdan-purwakarta/": 2,
+    "/pipa/jual-besi-pipa-kotak-di-karet-jakarta/": 1,
+    "/pipa/jual-besi-pipa-kotak-di-klender-jakarta/": 1,
+    "/pipa/jual-besi-pipa-kotak-di-petamburan-jakarta/": 1,
+    "/pipa/jual-besi-pipa-kotak-di-pondok-pinang-jakarta/": 1,
+    "/pipa/jual-besi-pipa-kotak-di-sawangan-depok/": 1,
+    "/pipa/jual-besi-pipa-kotak-di-sempur-bogor/": 1,
+    "/pipa/jual-besi-pipa-kotak-di-sindang-barang-bogor/": 1
   }
 }

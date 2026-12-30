@@ -1,7 +1,7 @@
 ---
 title: "Jual Besi Pipa Kotak di Limo Depok"
 date: "2023-05-07"
-lastmod: "2026-11-29"
+lastmod: "2026-12-30"
 categories: "pipa"
 toc: true
 draft: false
@@ -10,35 +10,21 @@ description: "Jual Besi Pipa Kotak di Limo Depok – Sumber Baja Mandiri adalah 
 meta_title: "Jual Besi Pipa Kotak di Limo Depok | Sumber Baja Mandiri"
 focus_keyphrase: "jual besi pipa kotak di limo depok"
 ---
+**Jual Besi Pipa Kotak di Limo Depok** – Mencari solusi lengkap untuk kebutuhan material konstruksi di Limo Depok? Sumber Baja Mandiri hadir sebagai distributor besi dan baja terpercaya. Kami menyediakan beragam produk berkualitas tinggi, mulai dari besi beton, wiremesh, hingga baja profil, yang siap mendukung kesuksesan proyek Anda. Fokus kami adalah memberikan material yang andal dengan harga kompetitif.
 
-**Jual Besi Pipa Kotak di Limo Depok** – Sumber Baja Mandiri adalah solusi yang tepat bagi Anda yang membutuhkan persyaratan bahan besi Anda. Kami menyediakan produk berkualitas tinggi dengan harga bersaing. Termasuk material besi beton, menyediakan berbagai jenis material besi yang dapat memenuhi kebutuhan proyek konstruksi Anda.
-
-Kami menyadari bahwa mencari tahu material besi yang berkualitas dan dapat diandalkan tidaklah mudah, tetapi kami bertekad untuk menyediakan produk-produk yang memenuhi standar kualitas tinggi dan harga yang bersaing. Dalam pengalaman kami dalam industri, kami telah bekerja sama dengan banyak kontraktor dan pengembang properti di berbagai wilayah, dan juga kami siap membantu dalam memenuhi kebutuhan material besi untuk proyek konstruksi Anda.
+Kami memahami tantangan dalam memilih material besi yang tepat. Itulah mengapa Sumber Baja Mandiri berkomitmen untuk menyediakan produk yang memenuhi standar mutu tinggi dan didukung oleh layanan konsultasi profesional. Pengalaman kami dalam melayani berbagai proyek konstruksi di wilayah Depok dan sekitarnya menjadi jaminan kualitas dan keandalan.
 
 ![Jual Besi Pipa Kotak di Limo Depok](/images/hollow/besi-hollow-4.png)
 
-## Beberapa jenis besi yang kami jual di Limo Depok
+## Ragam Pilihan Besi Konstruksi di Limo Depok
 
-Di bawah ini adalah varian besi yang tersedia di perusahaan kami dengan ketersediaan stok yang memadai dari berbagai merek beton. Sangat cocok untuk menunjang proyek pengerjaan bangunan Anda dan dibawah ini penjelasan spesifikasi secara lengkapnya.
+Kami menyediakan berbagai jenis besi yang siap memenuhi kebutuhan proyek Anda di Limo Depok. Ketersediaan stok yang memadai dari berbagai merek ternama menjamin kelancaran pengadaan material. Berikut adalah beberapa produk unggulan kami yang dilengkapi dengan spesifikasi lengkap:
 
 ![Jual Besi Pipa Kotak di Limo Depok](/images/polos-ulir/besi-polos-ulir-28.png)
 
-### Besi Beton Polos
+### Besi Beton Polos: Fondasi Kokoh untuk Bangunan Anda
 
-Material beton polos adalah tipe besi beton yang tanpa memiliki reinforcement atau reinforcement pada sisi-sisinya. Di bawah ini adalah ukuran dan keterangan besi beton polos yang ada:
-
-| Diameter (mm) | Berat (kg/m) | Panjang (m) |
-| --- | --- | --- |
-| 6 | 0.222 | 6 – 12 |
-| 8 | 0.395 | 6 – 12 |
-| 10 | 0.617 | 6 – 12 |
-| 12 | 0.888 | 6 – 12 |
-| 16 | 1.58 | 6 – 12 |
-| 20 | 2.47 | 6 – 12 |
-
-### Besi Beton Ulir
-
-Besi beton ulir adalah varian besi beton yang memiliki penguatan pada bagian luarnya. Tulangan ini berbentuk spiral, sehingga memperkuat bangunan beton. Berikut ini adalah spesifikasi dan detail besi beton ulir yang dapat diperoleh:
+Besi beton polos adalah pilihan tepat untuk aplikasi yang tidak memerlukan daya rekat tinggi. Material ini sering digunakan dalam konstruksi yang lebih sederhana. Berikut detail spesifikasinya:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -49,13 +35,26 @@ Besi beton ulir adalah varian besi beton yang memiliki penguatan pada bagian lua
 | 16 | 1.58 | 6 – 12 |
 | 20 | 2.47 | 6 – 12 |
 
-Silakan dicatat spesifikasi dan keterangan besi beton polos dan ulir dapat berbeda tergantung pada permintaan proyek pembangunan Anda. Silakan hubungi kelompok kami di telp atau surel yang tersedia di halaman web kami untuk penjelasan lebih jauh mengenai produk kami atau untuk konsultasi mengenai permintaan konstruksi Anda.
+### Besi Beton Ulir: Kekuatan Optimal untuk Struktur Tahan Lama
 
-### Besi Wiremesh
+Besi beton ulir, dengan tekstur ulirnya yang khas, menawarkan daya rekat yang lebih kuat dengan beton. Ini menjadikannya ideal untuk struktur yang membutuhkan kekuatan dan stabilitas tinggi. Detail spesifikasi:
+
+| Diameter (mm) | Berat (kg/m) | Panjang (m) |
+| --- | --- | --- |
+| 6 | 0.222 | 6 – 12 |
+| 8 | 0.395 | 6 – 12 |
+| 10 | 0.617 | 6 – 12 |
+| 12 | 0.888 | 6 – 12 |
+| 16 | 1.58 | 6 – 12 |
+| 20 | 2.47 | 6 – 12 |
+
+Spesifikasi besi beton polos dan ulir dapat disesuaikan dengan kebutuhan spesifik proyek Anda. Hubungi tim kami melalui telepon atau email yang tertera di situs web kami untuk mendapatkan konsultasi lebih lanjut atau penawaran harga.
+
+### Besi Wiremesh: Penguat Beton yang Efisien dan Praktis
 
 ![Jual Besi Pipa Kotak di Limo Depok](/images/wiremesh/wiremesh-ulir-16.png)
 
-Besi wiremesh adalah jenis besi berbentuk lembaran dengan susunan kawat baja yang dihubungkan dengan cara disusun dan dilas membentuk rangkaian. Wiremesh sering digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut adalah dimensi dan spesifikasi besi wiremesh yang tersedia:
+Besi wiremesh adalah jaringan kawat baja yang diikat menjadi satu lembaran, sering digunakan sebagai tulangan tambahan dalam konstruksi beton. Produk ini memberikan kekuatan dan ketahanan terhadap retak pada struktur. Berikut spesifikasi besi wiremesh yang kami sediakan:
 
 | Ukuran (mm) | Berat (kg/m2) | Panjang (m) | Lebar (m) |
 | --- | --- | --- | --- |
@@ -66,35 +65,35 @@ Besi wiremesh adalah jenis besi berbentuk lembaran dengan susunan kawat baja yan
 | 10 x 10 | 16.67 | 2.4 – 5.4 | 1.2 – 2.4 |
 | 12 x 12 | 23.53 | 2.4 – 5.4 | 1.2 – 2.4 |
 
-Harap dicatat bahwa ukuran dan spesifikasi besi wiremesh dapat bervariasi tergantung pada tuntutan proyek konstruksi Anda. Silakan hubungi tim kami di telepon atau email yang tersedia di situs web kami untuk kabar tambahan mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Ukuran dan spesifikasi besi wiremesh dapat disesuaikan dengan kebutuhan proyek Anda. Jangan ragu untuk menghubungi tim kami melalui telepon atau email di situs web kami untuk mendapatkan informasi lebih lanjut atau konsultasi kebutuhan konstruksi Anda.
 
-#### Dimensi Material besi Wiremesh pada Cor Dak Lantai
+#### Dimensi Material besi Wiremesh untuk Cor Dak Lantai
 
-Besi wiremesh sering digunakan sebagai perkuatan pada konstruksi beton seperti plat lantai, kolom, dan dinding. Untuk cor dak lantai, dimensi besi wiremesh yang cocok tergantung pada muatan yang akan dibebankan oleh lantai tersebut. Berikut adalah beberapa ukuran besi wiremesh yang cocok untuk cor dak lantai:
+Penggunaan besi wiremesh pada cor dak lantai sangat penting untuk memastikan kekuatan dan keamanan struktur. Pemilihan ukuran yang tepat bergantung pada beban yang akan ditanggung. Berikut beberapa rekomendasi ukuran:
 
 - Ukuran 5 x 5 dengan tebal besi 6 mm
 - Ukuran 6 x 6 dengan tebal besi 6 – 7 mm
 - Ukuran 7 x 7 dengan tebal besi 7 – 8 mm
 - Ukuran 8 x 8 dengan tebal besi 8 – 9 mm
 
-Mohon diingat bahwa ukuran besi wiremesh yang sesuai untuk cor dak lantai dapat bervariasi bergantung pada beban yang dibebankan dan kebutuhan proyek konstruksi Anda. Anda bisa hubungi tim kami di no telp atau email yang tersedia di situs web kami untuk informasi lebih lanjut mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Pastikan untuk mempertimbangkan beban dan spesifikasi proyek Anda. Hubungi tim kami di telepon atau email yang tersedia di website kami untuk informasi lebih lanjut atau konsultasi mengenai kebutuhan konstruksi Anda.
 
 #### Dimensi Besi Wiremesh untuk Pagar
 
-Besi wiremesh dapat digunakan sebagai komponen untuk membuat pagar. Ukuran besi wiremesh yang cocok untuk pagar bergantung pada tujuan dan kebutuhan pagar tersebut. Di bawah ini adalah beberapa ukuran besi wiremesh yang cocok untuk membuat pagar:
+Besi wiremesh juga dapat dimanfaatkan sebagai material utama dalam pembuatan pagar yang kuat dan aman. Pemilihan ukuran yang tepat bergantung pada tujuan dan tingkat keamanan yang diinginkan. Berikut adalah beberapa pilihan ukuran:
 
 - Ukuran 5 x 5 dengan tebal besi 4 – 5 mm
 - Ukuran 6 x 6 dengan tebal besi 5 – 6 mm
 - Ukuran 7 x 7 dengan tebal besi 6 – 7 mm
 - Ukuran 8 x 8 dengan tebal besi 7 – 8 mm
 
-Harap dicatat bahwa ukuran besi wiremesh yang sesuai untuk pagar dapat bervariasi tergantung pada tujuan dan kebutuhan pagar Anda. Silakan kontak tim kami di no telp atau surel yang tersedia di website kami untuk keteranga tambahan mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Harap diingat bahwa ukuran besi wiremesh yang paling sesuai dapat bervariasi tergantung pada kebutuhan spesifik pagar Anda. Silakan hubungi tim kami di nomor telepon atau email yang tersedia di situs web kami untuk mendapatkan informasi lebih lanjut atau konsultasi kebutuhan konstruksi Anda.
 
-### Besi Pipa Kotak
+### Besi Pipa Kotak: Material Serbaguna untuk Berbagai Aplikasi
 
 ![Jual Besi Pipa Kotak di Limo Depok](/images/hollow/besi-hollow-14.png)
 
-Besi hollow merupakan jenis besi berongga dengan bentuk penampang yang berbeda-beda, seperti persegi dan persegi panjang. Material besi hollow sering digunakan sebagai bahan konstruksi untuk struktur bangunan seperti kolom, balok, dan rangka atap. Berikut adalah beberapa dimensi besi hollow yang umum digunakan:
+Besi hollow, dengan bentuk penampang persegi atau persegi panjang, adalah material konstruksi yang ringan namun kuat. Material ini banyak digunakan untuk struktur bangunan seperti kolom, balok, dan rangka atap. Berikut adalah beberapa dimensi besi hollow yang umum digunakan:
 
 - Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
@@ -107,7 +106,30 @@ Besi hollow merupakan jenis besi berongga dengan bentuk penampang yang berbeda-b
 - Besi Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
 
-Mohon diingat bahwa dimensi besi hollow dapat berbeda bergantung pada persyaratan proyek konstruksi Anda. Anda bisa kontak tim kami di telepon atau email yang tersedia di website kami untuk keteranga tambahan mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Untuk informasi lebih detail mengenai dimensi besi hollow yang tepat untuk proyek Anda, jangan ragu untuk menghubungi tim kami melalui telepon atau email yang tertera di situs web kami.
+
+
+<table class="table">
+  <caption>Ukuran Besi Hollow</caption>
+  <thead>
+    <tr><th>Ukuran</th><th>Tebal (mm)</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>20 x 40 mm</td><td>1.2 – 2.3</td></tr>
+    <tr><td>25 x 50 mm</td><td>1.2 – 2.3</td></tr>
+    <tr><td>30 x 60 mm</td><td>1.2 – 2.3</td></tr>
+    <tr><td>40 x 60 mm</td><td>1.2 – 2.3</td></tr>
+    <tr><td>50 x 100 mm</td><td>1.8 – 3.0</td></tr>
+    <tr><td>20 x 20 mm</td><td>1.2 – 2.3</td></tr>
+    <tr><td>25 x 25 mm</td><td>1.2 – 2.3</td></tr>
+    <tr><td>30 x 30 mm</td><td>1.2 – 2.3</td></tr>
+    <tr><td>40 x 40 mm</td><td>1.2 – 2.3</td></tr>
+    <tr><td>50 x 50 mm</td><td>1.8 – 3.0</td></tr>
+  </tbody>
+</table>
+
+
+Untuk informasi lengkap mengenai [[[PLACEHOLDER_N]]] dan penawaran khusus, segera hubungi kami. Kami siap melayani kebutuhan material besi Anda di Limo Depok dan area sekitarnya.
 
 ### Besi INP, UNP, CNP
 
