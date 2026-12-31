@@ -1,7 +1,7 @@
 ---
 title: "Jual Pipa Baja di Batujaya Karawang"
 date: "2024-03-28"
-lastmod: "2026-11-29"
+lastmod: "2026-12-31"
 categories: "pipa"
 toc: true
 draft: false
@@ -10,35 +10,21 @@ description: "Jual Pipa Baja di Batujaya Karawang – Selamat datang di Sumber B
 meta_title: "Jual Pipa Baja di Batujaya Karawang | Sumber Baja Mandiri"
 focus_keyphrase: "jual pipa baja di batujaya karawang"
 ---
+**Jual Pipa Baja di Batujaya Karawang** – Mencari pasokan pipa baja berkualitas untuk proyek Anda di Batujaya Karawang? Sumber Baja Mandiri hadir sebagai solusi terpercaya. Kami menyediakan beragam jenis besi dan baja, mulai dari besi beton hingga pipa baja, dengan harga kompetitif dan layanan terbaik. Keberhasilan proyek Anda adalah prioritas kami.
 
-**Jual Pipa Baja di Batujaya Karawang** – Selamat datang di Sumber Baja Mandiri Kami yaitu pemasok material besi terbaik dengan biaya murah. Kami sangat senang dapat memperkenalkan barang kami kepada Anda dan bertindak membantu dalam memenuhi keperluan bahan besi Anda.
-
-Tim kami memahami bahwa sebagai pelanggan yang cerdas, Anda tentunya mencari material besi yang baik dan dapat diandalkan dengan harga yang murah. Untuk itu perusahaan kami eksis untuk memberikan alternatif terbaik untuk permintaan material besi Anda. Dari beton besi, rebar (baja tulangan)ulir, rebar (baja tulangan)polos, besi hollow, besi baja, pipa baja, hingga siku besi, kami menyediakan semua macam material besi yang Anda butuhkan untuk proyek konstruksi Anda.
+Kami memahami betul kebutuhan Anda akan material konstruksi yang andal dan terjangkau. Sumber Baja Mandiri berkomitmen untuk menyediakan solusi terbaik bagi setiap proyek Anda. Dengan stok yang selalu tersedia, kami siap memenuhi pesanan dalam jumlah besar maupun kecil. Kami melayani kebutuhan besi dan baja untuk berbagai aplikasi, termasuk pembangunan rumah, gedung, infrastruktur, dan proyek komersial di Batujaya Karawang dan sekitarnya.
 
 ![Jual Pipa Baja di Batujaya Karawang](/images/pipa/besi-pipa-15.png)
 
-## Beberapa jenis besi yang kami jual di Batujaya Karawang
+## Ragam Pilihan Besi dan Baja di Batujaya Karawang
 
-Di bawah ini adalah varian besi yang bisa Anda dapatkan dengan stok yang melimpah yang memadai dari macam-macam brand beton. Cocok sekali untuk membantu proyek konstruksi bangunan para konsumen dan ini penjelasan spesifikasi secara komplitnya.
+Berikut adalah daftar lengkap material besi dan baja yang tersedia di Sumber Baja Mandiri Batujaya Karawang. Kami senantiasa memastikan ketersediaan stok dari berbagai merek terkemuka, sehingga Anda dapat memilih sesuai kebutuhan spesifik proyek Anda.
 
 ![Jual Pipa Baja di Batujaya Karawang](/images/polos-ulir/besi-polos-ulir-22.png)
 
-### Besi Beton Polos
+### Besi Beton Polos: Fondasi Kokoh untuk Struktur Anda
 
-Besi beton polos adalah tipe besi beton yang tidak memiliki tulangan atau penguatan pada permukaannya. Di bawah ini adalah dimensi dan keterangan besi beton polos yang ada:
-
-| Diameter (mm) | Berat (kg/m) | Panjang (m) |
-| --- | --- | --- |
-| 6 | 0.222 | 6 – 12 |
-| 8 | 0.395 | 6 – 12 |
-| 10 | 0.617 | 6 – 12 |
-| 12 | 0.888 | 6 – 12 |
-| 16 | 1.58 | 6 – 12 |
-| 20 | 2.47 | 6 – 12 |
-
-### Besi Beton Ulir
-
-Material beton ulir adalah varian besi beton yang memiliki tulangan pada permukaannya. Tulangan ini berbentuk kemiringan, sehingga memperkuat konstruksi beton. Di bawah ini adalah dimensi dan spesifikasi besi beton ulir yang tersedia:
+Besi beton polos merupakan material esensial dalam konstruksi beton bertulang. Walaupun tanpa tulangan permukaan, besi ini tetap memberikan kekuatan tarik yang signifikan pada struktur. Berikut dimensi dan informasi lainnya mengenai besi beton polos yang kami sediakan:
 
 | Diameter (mm) | Berat (kg/m) | Panjang (m) |
 | --- | --- | --- |
@@ -49,13 +35,26 @@ Material beton ulir adalah varian besi beton yang memiliki tulangan pada permuka
 | 16 | 1.58 | 6 – 12 |
 | 20 | 2.47 | 6 – 12 |
 
-Mohon dicatat ukuran dan spesifikasi besi beton polos dan ulir dapat berubah-ubah sesuai pada keperluan konstruksi pengerjaan Anda. Mohon hubungi grup kami di telp atau surel yang tersedia di situs kami untuk informasi lebih lanjut mengenai produk kami atau untuk konsultasi mengenai permintaan konstruksi Anda.
+### Besi Beton Ulir: Kekuatan dan Ketahanan Optimal
 
-### Besi Wiremesh
+Besi beton ulir, dengan permukaannya yang bergelombang, menawarkan daya rekat yang lebih kuat dengan beton. Hal ini meningkatkan kekuatan dan ketahanan struktur secara keseluruhan. Berikut adalah spesifikasi besi beton ulir yang tersedia:
+
+| Diameter (mm) | Berat (kg/m) | Panjang (m) |
+| --- | --- | --- |
+| 6 | 0.222 | 6 – 12 |
+| 8 | 0.395 | 6 – 12 |
+| 10 | 0.617 | 6 – 12 |
+| 12 | 0.888 | 6 – 12 |
+| 16 | 1.58 | 6 – 12 |
+| 20 | 2.47 | 6 – 12 |
+
+Perlu diperhatikan bahwa dimensi dan spesifikasi besi beton polos dan ulir dapat disesuaikan dengan kebutuhan proyek Anda. Jangan ragu untuk menghubungi tim kami melalui telepon atau email yang tertera di situs web kami untuk konsultasi dan informasi lebih lanjut.
+
+### Besi Wiremesh: Penguatan Efisien untuk Berbagai Aplikasi
 
 ![Jual Pipa Baja di Batujaya Karawang](/images/wiremesh/wiremesh-ulir-16.png)
 
-Besi wiremesh adalah jenis besi berbentuk lembaran dengan struktur kawat baja yang dihubungkan dengan cara disusun dan dilas membentuk rangkaian. Wiremesh sering digunakan sebagai penguat pada struktur beton seperti pelat lantai, kolom, dan dinding. Berikut adalah spesifikasi dan keterangan besi wiremesh yang tersedia:
+Besi wiremesh, atau jaring kawat baja, adalah solusi penguatan yang efektif untuk berbagai struktur beton. Dengan pola anyaman yang rapat, wiremesh mendistribusikan beban secara merata dan mencegah keretakan. Berikut adalah spesifikasi detail besi wiremesh yang kami tawarkan:
 
 | Ukuran (mm) | Berat (kg/m2) | Panjang (m) | Lebar (m) |
 | --- | --- | --- | --- |
@@ -66,35 +65,35 @@ Besi wiremesh adalah jenis besi berbentuk lembaran dengan struktur kawat baja ya
 | 10 x 10 | 16.67 | 2.4 – 5.4 | 1.2 – 2.4 |
 | 12 x 12 | 23.53 | 2.4 – 5.4 | 1.2 – 2.4 |
 
-Harap dicatat bahwa spesifikasi dan spesifikasi besi wiremesh dapat bervariasi tergantung pada tuntutan proyek konstruksi Anda. Silakan hubungi tim kami di nomor telepon atau email yang tersedia di situs web kami untuk detail mengenai produk kami atau untuk konsultasi mengenai permintaan konstruksi Anda.
+Harap diingat bahwa spesifikasi besi wiremesh dapat bervariasi sesuai dengan kebutuhan proyek Anda. Hubungi tim kami di nomor telepon atau alamat email yang tertera di situs web kami untuk mendapatkan informasi lengkap dan konsultasi khusus.
 
-#### Ukuran Besi Wiremesh pada Cor Dak Lantai
+#### Ukuran Wiremesh untuk Lantai Cor: Memastikan Kekuatan dan Keamanan
 
-Material besi wiremesh biasanya digunakan sebagai perkuatan pada struktur beton seperti plat lantai, kolom, dan dinding. Bagi cor dak lantai, ukuran besi wiremesh yang sesuai bergantung pada muatan yang akan dibebankan oleh lantai tersebut. Berikut adalah beberapa dimensi besi wiremesh yang sesuai untuk cor dak lantai:
+Pemilihan ukuran wiremesh yang tepat sangat penting untuk memastikan kekuatan dan keamanan lantai cor. Berikut adalah rekomendasi ukuran wiremesh yang umum digunakan untuk aplikasi lantai cor:
 
-- Ukuran 5 x 5 dengan tebal besi 6 mm
-- Ukuran 6 x 6 dengan tebal besi 6 – 7 mm
-- Ukuran 7 x 7 dengan tebal besi 7 – 8 mm
-- Ukuran 8 x 8 dengan tebal besi 8 – 9 mm
+- Ukuran 5 x 5 dengan ketebalan besi 6 mm
+- Ukuran 6 x 6 dengan ketebalan besi 6 – 7 mm
+- Ukuran 7 x 7 dengan ketebalan besi 7 – 8 mm
+- Ukuran 8 x 8 dengan ketebalan besi 8 – 9 mm
 
-Harap dicatat bahwa dimensi besi wiremesh yang sesuai untuk cor dak lantai dapat bervariasi bergantung pada beban yang dibebankan dan persyaratan proyek konstruksi Anda. Anda bisa hubungi tim kami di nomor telepon atau email yang tersedia di situs web kami untuk keteranga tambahan mengenai produk kami atau untuk konsultasi mengenai kebutuhan konstruksi Anda.
+Kami sarankan untuk berkonsultasi dengan tim ahli kami untuk menentukan ukuran wiremesh yang paling sesuai dengan beban dan persyaratan proyek Anda.
 
-#### Ukuran Besi Wiremesh pada Pagar
+#### Ukuran Wiremesh untuk Pagar: Keamanan dan Estetika Optimal
 
-Material besi wiremesh bisa digunakan sebagai komponen untuk membuat pagar. Dimensi besi wiremesh yang cocok untuk pagar tergantung pada fungsi dan persyaratan pagar tersebut. Di bawah ini adalah beberapa ukuran besi wiremesh yang cocok untuk membuat pagar:
+Wiremesh juga merupakan pilihan populer untuk pembuatan pagar yang kuat dan tahan lama. Pilihlah ukuran wiremesh yang sesuai dengan tingkat keamanan dan tampilan estetika yang Anda inginkan:
 
-- Ukuran 5 x 5 dengan tebal besi 4 – 5 mm
-- Ukuran 6 x 6 dengan tebal besi 5 – 6 mm
-- Ukuran 7 x 7 dengan tebal besi 6 – 7 mm
-- Ukuran 8 x 8 dengan tebal besi 7 – 8 mm
+- Ukuran 5 x 5 dengan ketebalan besi 4 – 5 mm
+- Ukuran 6 x 6 dengan ketebalan besi 5 – 6 mm
+- Ukuran 7 x 7 dengan ketebalan besi 6 – 7 mm
+- Ukuran 8 x 8 dengan ketebalan besi 7 – 8 mm
 
-Harap dicatat bahwa dimensi besi wiremesh yang cocok untuk pagar dapat berbeda tergantung pada tujuan dan kebutuhan pagar Anda. Anda bisa kontak tim kami di no telp atau email yang tersedia di website kami untuk informasi lebih lanjut mengenai produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Tim kami siap membantu Anda memilih ukuran wiremesh yang tepat untuk kebutuhan pagar Anda.
 
-### Besi Hollow
+### Besi Hollow: Material Serbaguna untuk Berbagai Konstruksi
 
 ![Jual Pipa Baja di Batujaya Karawang](/images/hollow/besi-hollow-9.png)
 
-Material besi besi hollow merupakan jenis besi kosong dengan bentuk penampang yang variatif, seperti persegi dan persegi panjang. Besi hollow sering digunakan sebagai komponen pembangunan untuk struktur bangunan seperti kolom, balok, dan rangka atap. Berikut adalah beberapa ukuran besi hollow yang umum digunakan:
+Besi hollow adalah material baja berongga yang ringan namun kuat, ideal untuk berbagai aplikasi konstruksi. Tersedia dalam berbagai bentuk dan ukuran, besi hollow sering digunakan untuk rangka bangunan, pagar, dan elemen struktural lainnya. Berikut adalah beberapa ukuran besi hollow yang umumnya tersedia:
 
 - Besi Hollow Persegi Panjang Ukuran 20 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Panjang Ukuran 25 x 50 mm dengan tebal 1.2 – 2.3 mm
@@ -107,7 +106,23 @@ Material besi besi hollow merupakan jenis besi kosong dengan bentuk penampang ya
 - Besi Hollow Persegi Ukuran 40 x 40 mm dengan tebal 1.2 – 2.3 mm
 - Besi Hollow Persegi Ukuran 50 x 50 mm dengan tebal 1.8 – 3.0 mm
 
-Mohon diingat bahwa ukuran besi hollow dapat berbeda bergantung pada kebutuhan proyek konstruksi Anda. Silakan kontak tim kami di no telp atau surel yang tersedia di situs web kami untuk informasi lebih lanjut tentang produk kami atau untuk sarana berkonsultasi mengenai kebutuhan konstruksi Anda.
+Untuk informasi lebih lanjut mengenai ketersediaan dan harga besi hollow di Batujaya Karawang, silakan hubungi tim kami. Kami akan dengan senang hati membantu Anda menemukan solusi yang tepat untuk proyek Anda.
+
+
+<table class="table">
+  <caption>Spesifikasi Pipa Baja</caption>
+  <thead>
+    <tr><th>Diameter (mm)</th><th>Ketebalan (mm)</th><th>Panjang (m)</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>21.3</td><td>2.6</td><td>6</td></tr>
+    <tr><td>48.3</td><td>3.2</td><td>6</td></tr>
+    <tr><td>60.3</td><td>3.6</td><td>6</td></tr>
+  </tbody>
+</table>
+
+
+Kami, Sumber Baja Mandiri, siap menjadi mitra terpercaya Anda dalam menyediakan material besi dan baja berkualitas di Batujaya Karawang. Jangan ragu untuk menghubungi kami untuk mendapatkan penawaran terbaik dan layanan konsultasi gratis. Dapatkan harga terbaik dan solusi yang tepat untuk kebutuhan konstruksi Anda! Silakan klik tombol Telepon/WhatsApp untuk informasi lebih lanjut.
 
 ### Besi INP, UNP, CNP
 
